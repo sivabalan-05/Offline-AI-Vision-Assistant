@@ -13,7 +13,7 @@ Status key: ✅ done · 🔄 in progress · ⬜ not started
 | 1.2 | Baseline scripts: labels, run model, score (transformers + MLX + dummy) | Claude | ✅ |
 | 1.3 | Pipeline self-test with a dummy model | Claude | ✅ |
 | 1.4 | Data collection guide + labels template | Claude | ✅ |
-| 1.5 | GitHub repo `vision-assist` (private) | Sivabalan creates empty repo → Claude pushes | ⬜ |
+| 1.5 | GitHub repo `sivabalan-05/Offline-AI-Vision-Assistant` | Sivabalan created → Claude pushed | ✅ |
 | 1.6 | Install Python packages on Mac, run self-test | Sivabalan | ⬜ |
 | 1.7 | Take 20–30 test photos, fill labels.csv | Sivabalan | ⬜ |
 | 1.8 | Run base models (256M, 500M, base paper) and score | Sivabalan | ⬜ |
