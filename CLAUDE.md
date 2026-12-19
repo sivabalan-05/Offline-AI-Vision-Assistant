@@ -34,6 +34,7 @@ confidence check, hazard alerts, medicine reminders.
 
 ## Repository layout
 - `docs/PLAN.md` — phases and task status (keep it updated)
+- `docs/DESIGN_NOTES.md` — reasoning behind the design (guided capture, camera range, dataset strategy, modules, device tiers, safety). Read before changing architecture.
 - `docs/SETUP_MAC.md` — install/run commands for the Mac
 - `docs/DATA_COLLECTION_GUIDE.md` — test/training photo rules, labels.csv keyword format
 - `ml/baseline/` — `make_labels.py`, `run_baseline.py` (backends: transformers / mlx / dummy), `score.py`, `prompts.py`
