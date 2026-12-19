@@ -16,7 +16,7 @@ Status key: ✅ done · 🔄 in progress · ⬜ not started
 | 1.5 | GitHub repo `sivabalan-05/Offline-AI-Vision-Assistant` | Sivabalan created → Claude pushed | ✅ |
 | 1.6 | Install Python packages on Mac, run self-test (conda env `vision-assist`, Python 3.11) | Claude | ✅ |
 | 1.7 | 30 test photos, fill labels.csv (from Wikimedia Commons, open licences; list in `data/test_set/sources.csv`). Own iPhone photos still to add | Claude | ✅ |
-| 1.8 | Run base models (256M, 500M, base paper) and score | Sivabalan | ⬜ |
+| 1.8 | Run base models (256M, 500M, base paper) and score → `results/baseline_summary.md` | Claude | ✅ |
 | 1.9 | Analyse failures, decide model size and dataset focus | Claude | ⬜ |
 
 **Output of Phase 1:** a "before fine-tuning" accuracy and latency table, used in the report.
