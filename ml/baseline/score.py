@@ -43,12 +43,24 @@ def parse_keywords(kw: str) -> list[list[str]]:
     return groups
 
 
+def contains(answer: str, keyword: str) -> bool:
+    """True if the keyword appears in the answer.
+
+    A keyword with digits must match a whole number: "100" is NOT found in "1000",
+    and "56" is NOT found in "1566". Otherwise a model that writes "10000000..."
+    would be scored correct for 10, 100 and 1000 rupee notes.
+    """
+    if any(ch.isdigit() for ch in keyword):
+        return re.search(r"(?<!\d)" + re.escape(keyword) + r"(?!\d)", answer) is not None
+    return keyword in answer
+
+
 def is_correct(answer: str, keywords: str) -> bool | None:
     groups = parse_keywords(keywords)
     if not groups:
         return None  # not scorable (no keywords given)
     a = norm(answer)
-    return all(any(alt in a for alt in alts) for alts in groups)
+    return all(any(contains(a, alt) for alt in alts) for alts in groups)
 
 
 def is_abstain(answer: str) -> bool:

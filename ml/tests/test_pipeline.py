@@ -73,6 +73,15 @@ def main():
         assert cells[4] == "66.7%", cells   # 4 of 6 correct
         assert cells[5] == "16.7%", cells   # 1 abstained
         assert cells[6] == "16.7%", cells   # 1 wrong
+
+    # numbers must match whole numbers, not parts of longer numbers
+    sys.path.insert(0, str(BASE))
+    from score import is_correct
+    assert is_correct("100 rupees", "100|one hundred")
+    assert not is_correct("1000000000 rupees", "100|one hundred"), "100 matched inside 1000..."
+    assert not is_correct("Route: 1566", "56; ennore|vallalar"), "56 matched inside 1566"
+    assert is_correct("Route 21G to Tambaram", "21g; tambaram")
+    assert is_correct("two scooters on the right", "scooter|bike")   # words still match plurals
     print("ALL CHECKS PASSED")
 
 
