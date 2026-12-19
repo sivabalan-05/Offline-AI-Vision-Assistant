@@ -1,0 +1,2 @@
+# Optional: Apple MLX backend (Apple Silicon Macs only), usually faster than PyTorch on Mac
+mlx-vlm

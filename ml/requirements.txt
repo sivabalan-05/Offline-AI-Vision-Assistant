@@ -1,0 +1,8 @@
+# Core packages for the baseline and later fine-tuning (Mac, Kaggle or Colab)
+torch>=2.3
+torchvision
+transformers>=4.51
+accelerate>=1.0
+num2words          # needed by the SmolVLM processor
+pillow>=10.0
+pillow-heif        # reads iPhone .HEIC photos

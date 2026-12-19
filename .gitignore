@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Models and large files (kept out of git)
+models/
+*.gguf
+*.safetensors
+*.bin
+*.mlmodel
+*.mlpackage/
+*.tflite
+*.onnx
+
+# Raw photos (too big for git; labels.csv is kept)
+data/test_set/images/**/*.HEIC
+data/test_set/images/**/*.heic
+data/raw/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Flutter (Phase 4)
+app/build/
+app/.dart_tool/

@@ -1,0 +1,60 @@
+# Project Plan
+
+**Split of work:** Claude writes the code, scripts, notebooks and documents. Sivabalan runs things that need
+real hardware (Mac GPU, Kaggle, phones, camera), takes photos, tests, and learns the code for the viva.
+
+Status key: ✅ done · 🔄 in progress · ⬜ not started
+
+## Phase 1 — Setup and baseline (Weeks 1–2) 🔄
+
+| # | Task | Who | Status |
+|---|---|---|---|
+| 1.1 | Project folder, README, plan, setup guide | Claude | ✅ |
+| 1.2 | Baseline scripts: labels, run model, score (transformers + MLX + dummy) | Claude | ✅ |
+| 1.3 | Pipeline self-test with a dummy model | Claude | ✅ |
+| 1.4 | Data collection guide + labels template | Claude | ✅ |
+| 1.5 | GitHub repo `vision-assist` (private) | Sivabalan creates empty repo → Claude pushes | ⬜ |
+| 1.6 | Install Python packages on Mac, run self-test | Sivabalan | ⬜ |
+| 1.7 | Take 20–30 test photos, fill labels.csv | Sivabalan | ⬜ |
+| 1.8 | Run base models (256M, 500M, base paper) and score | Sivabalan | ⬜ |
+| 1.9 | Analyse failures, decide model size and dataset focus | Claude | ⬜ |
+
+**Output of Phase 1:** a "before fine-tuning" accuracy and latency table, used in the report.
+
+## Phase 2 — Dataset (Weeks 3–6) ⬜
+- Collection guidelines per category; augmentation (blur, low light, tilt, crop, finger occlusion).
+- Download public datasets (Indian currency, Tamil scene text, VizWiz) and convert to one format.
+- Auto-label photos with a cloud vision model → Sivabalan verifies and corrects.
+- Train / validation / test split with no overlap.
+
+## Phase 3 — Fine-tuning (Weeks 7–9) ⬜
+- QLoRA notebook for Kaggle (free GPU) + MLX LoRA script for the Mac.
+- Evaluate: base vs fine-tuned vs base-paper model, per mode.
+- Export: merge LoRA → 4-bit GGUF (llama.cpp) for phones.
+- Small fast classifier for currency (instant answers even on the M31).
+
+## Phase 4 — Flutter app, core (Weeks 10–13) ⬜
+- One Flutter codebase for Android (Samsung M31) and iPhone (17 Pro, 12).
+- Live camera, tiny detector + quality check, beep/vibration guidance, auto-capture.
+- Mode router, on-device VLM (llama.cpp), confidence/safety check, Tamil/English TTS.
+- Triggers: voice, double-tap, volume button; TalkBack/VoiceOver support.
+- Device-tier check: smaller VLM on weaker phones.
+
+## Phase 5 — New modules (Weeks 14–16) ⬜
+- **Obstacle & hazard alert:** detector + Depth Anything V2 (Small) → distance warnings, priority, no repeats.
+- **Medicine reminder & verification:** voice scheduling, notifications, scan-and-match, expiry check, dose log.
+
+## Phase 6 — Evaluation, report, demo (Weeks 17–20) ⬜
+- Accuracy per mode, latency per device, accuracy vs distance, hazard warning range.
+- Comparison table vs base paper (~27 s/frame on a phone CPU).
+- Report chapters, slides, demo script, viva Q&A.
+
+## Decisions so far
+| Decision | Choice | Why |
+|---|---|---|
+| Base model | SmolVLM2 family (256M / 500M) | Small enough for phones; same family as base paper |
+| Fine-tuning | QLoRA | Trains on free GPUs; standard, citable method |
+| App framework | Flutter | One codebase for Android + iPhone |
+| On-device VLM runtime | llama.cpp (GGUF) | Runs on both Android and iOS |
+| Detector / depth | YOLO + Depth Anything V2 Small via LiteRT/ONNX/Core ML | Fast, runs on phone GPU/NPU |
+| Voice | Phone's built-in TTS (Tamil + English) | Offline, no extra model |
