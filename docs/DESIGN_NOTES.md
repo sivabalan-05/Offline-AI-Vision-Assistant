@@ -7,6 +7,8 @@ Decisions and reasoning agreed during planning. Read this before changing the ar
 - Stage 2, on demand: the fine-tuned VLM runs only on the one best captured frame.
 - Simple tasks get fast paths: currency uses a small classifier (target < 1 s even on Samsung M31);
   medicine/text try fast OCR first and use the VLM only when needed.
+- **Tamil is always read by OCR, never by the VLM** (baseline, Dec 2026): SmolVLM2's tokenizer has no Tamil
+  vocabulary (~2 tokens per Tamil character vs ~0.3 for English) and no base model read one Tamil word.
 - Base paper (Smol-VL-BLV) runs the full VLM on every frame: ~27 s/frame on a Samsung A55 CPU.
 
 ## 2. How a blind user "takes a photo" (guided capture)
@@ -69,7 +71,8 @@ Report experiment: accuracy vs distance, with and without crop, day vs night.
 
 ## 7. Safety rules
 - Confidence score on every answer; low confidence → "not sure, please verify / recapture".
-- Medicines: verify name, strength and expiry separately before speaking.
+- Medicines: verify name, strength and expiry separately before speaking. Never speak an expiry date or strength
+  that OCR did not also read: every base VLM invented expiry dates in the baseline.
 - Most important info first (note value, bus number, hazard).
 - Everything on-device; images never leave the phone (except the optional, consented cloud fallback).
 

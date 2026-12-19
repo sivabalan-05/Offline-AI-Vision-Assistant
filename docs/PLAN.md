@@ -5,7 +5,7 @@ real hardware (Mac GPU, Kaggle, phones, camera), takes photos, tests, and learns
 
 Status key: ✅ done · 🔄 in progress · ⬜ not started
 
-## Phase 1 — Setup and baseline (Weeks 1–2) 🔄
+## Phase 1 — Setup and baseline (Weeks 1–2) ✅
 
 | # | Task | Who | Status |
 |---|---|---|---|
@@ -17,18 +17,22 @@ Status key: ✅ done · 🔄 in progress · ⬜ not started
 | 1.6 | Install Python packages on Mac, run self-test (conda env `vision-assist`, Python 3.11) | Claude | ✅ |
 | 1.7 | 30 test photos, fill labels.csv (from Wikimedia Commons, open licences; list in `data/test_set/sources.csv`). Own iPhone photos still to add | Claude | ✅ |
 | 1.8 | Run base models (256M, 500M, base paper) and score → `results/baseline_summary.md` | Claude | ✅ |
-| 1.9 | Analyse failures, decide model size and dataset focus | Claude | ⬜ |
+| 1.9 | Analyse failures, decide model size and dataset focus → `results/baseline_analysis.md` | Claude | ✅ |
+| 1.10 | Add ~20 own iPhone photos (imperfect, like a blind user) to the test set | Sivabalan | ⬜ |
 
 **Output of Phase 1:** a "before fine-tuning" accuracy and latency table, used in the report.
+Result: all base models 23–33 % on 30 photos; none reads Tamil or bus route numbers (see `results/baseline_analysis.md`).
 
 ## Phase 2 — Dataset (Weeks 3–6) ⬜
+- Priority order (from baseline): Tamil text → bus route boards → medicine strips (incl. no visible expiry) → rupee notes → scenes.
+- Test offline Tamil OCR on the phone (PaddleOCR Tamil, Tesseract `tam`) on the Tamil test photos.
 - Collection guidelines per category; augmentation (blur, low light, tilt, crop, finger occlusion).
 - Download public datasets (Indian currency, Tamil scene text, VizWiz) and convert to one format.
 - Auto-label photos with a cloud vision model → Sivabalan verifies and corrects.
 - Train / validation / test split with no overlap.
 
 ## Phase 3 — Fine-tuning (Weeks 7–9) ⬜
-- QLoRA notebook for Kaggle (free GPU) + MLX LoRA script for the Mac.
+- QLoRA notebook for Kaggle (free GPU) + MLX LoRA script for the Mac. Fine-tune 256M first, then 500M on the same data.
 - Evaluate: base vs fine-tuned vs base-paper model, per mode.
 - Export: merge LoRA → 4-bit GGUF (llama.cpp) for phones.
 - Small fast classifier for currency (instant answers even on the M31).
@@ -58,3 +62,7 @@ Status key: ✅ done · 🔄 in progress · ⬜ not started
 | On-device VLM runtime | llama.cpp (GGUF) | Runs on both Android and iOS |
 | Detector / depth | YOLO + Depth Anything V2 Small via LiteRT/ONNX/Core ML | Fast, runs on phone GPU/NPU |
 | Voice | Phone's built-in TTS (Tamil + English) | Offline, no extra model |
+| Tamil reading | Offline Tamil OCR, not the VLM | SmolVLM2 tokenizer has no Tamil (~2 tokens/char); 0 Tamil words read in baseline |
+| Fine-tuning order | 256M first, then 500M | 256M as accurate as 500M at base and ~30 % faster; device choice made after fine-tuning |
+| Medicine expiry/strength | Speak only if OCR confirms | Every base model invented expiry dates |
+| Test-set source (Phase 1) | 30 Wikimedia Commons photos + own iPhone photos later | Start without waiting for photos; open licences recorded |

@@ -44,10 +44,11 @@ confidence check, hazard alerts, medicine reminders.
 - `app/` — Flutter app (Phase 4)
 
 ## Current status
-Phase 1 (setup + baseline): scripts, docs and self-test done.
-Waiting on Sivabalan: install packages, take 20–30 test photos, fill labels.csv, run base models
-(SmolVLM2-256M, SmolVLM2-500M, base-paper model) and share `results/baseline_summary.md`.
-Next: analyse baseline failures → Phase 2 dataset.
+Phase 1 done (Dec 2026): Python env = conda `vision-assist` (Python 3.11). Test set = 30 Wikimedia Commons
+photos (`data/test_set/sources.csv`; photos not in git). Baselines: all models 23–33 %; analysis and decisions in
+`results/baseline_analysis.md` (Tamil via OCR, fine-tune 256M first, medicine expiry only if OCR confirms).
+Waiting on Sivabalan: ~20 own iPhone test photos (task 1.10).
+Next: Phase 2 dataset, starting with Tamil text and bus route boards.
 
 ## Working rules
 - Run `python ml/tests/test_pipeline.py` after changing anything in `ml/baseline/`.

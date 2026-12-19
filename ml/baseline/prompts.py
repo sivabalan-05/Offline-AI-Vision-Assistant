@@ -15,7 +15,7 @@ MODE_PROMPTS = {
     ),
     "medicine": (
         "This photo shows a medicine strip or box. "
-        "Read the medicine name, the strength (for example 650 mg) and the expiry date. "
+        "Read the medicine name, the strength (in mg) and the expiry date, exactly as printed. "
         "Answer in this format: Name: ...; Strength: ...; Expiry: ... "
         "Write 'not visible' for anything you cannot read."
     ),
