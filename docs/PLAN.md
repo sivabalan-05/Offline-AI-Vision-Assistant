@@ -15,7 +15,7 @@ Status key: ✅ done · 🔄 in progress · ⬜ not started
 | 1.4 | Data collection guide + labels template | Claude | ✅ |
 | 1.5 | GitHub repo `sivabalan-05/Offline-AI-Vision-Assistant` | Sivabalan created → Claude pushed | ✅ |
 | 1.6 | Install Python packages on Mac, run self-test (conda env `vision-assist`, Python 3.11) | Claude | ✅ |
-| 1.7 | Take 20–30 test photos, fill labels.csv | Sivabalan | ⬜ |
+| 1.7 | 30 test photos, fill labels.csv (from Wikimedia Commons, open licences; list in `data/test_set/sources.csv`). Own iPhone photos still to add | Claude | ✅ |
 | 1.8 | Run base models (256M, 500M, base paper) and score | Sivabalan | ⬜ |
 | 1.9 | Analyse failures, decide model size and dataset focus | Claude | ⬜ |
 

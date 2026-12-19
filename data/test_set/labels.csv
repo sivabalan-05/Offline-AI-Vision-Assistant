@@ -1,1 +1,31 @@
 image_path,mode,question,expected_answer,keywords,notes
+images/currency/cur_100_back.jpg,currency,,100 rupees (back),100|one hundred,source: Wikimedia Commons; clean official scan
+images/currency/cur_100_front.jpg,currency,,100 rupees (front),100|one hundred,source: Wikimedia Commons; clean official scan
+images/currency/cur_10_front.jpg,currency,,10 rupees (front),10|ten,source: Wikimedia Commons; clean official scan; keyword '10' also matches 100/1000
+images/currency/cur_2000_photo.jpg,currency,,2000 rupees (front),2000|two thousand,"source: Wikimedia Commons; hand-held, finger in frame; series withdrawn 2023"
+images/currency/cur_200_back.jpg,currency,,200 rupees (back),200|two hundred,"source: Wikimedia Commons; on floor, light glare"
+images/currency/cur_200_front.jpg,currency,,200 rupees (front),200|two hundred,"source: Wikimedia Commons; on floor, slight angle"
+images/currency/cur_200_photo.jpg,currency,,200 rupees (back side),200|two hundred,"source: Wikimedia Commons; hand-held, partly cut off on the left, outdoor"
+images/currency/cur_20_front.jpg,currency,,20 rupees (front),20|twenty,"source: Wikimedia Commons; clean official scan, small image; keyword '20' also matches 200/2000"
+images/currency/cur_500_front.jpg,currency,,500 rupees (front),500|five hundred,source: Wikimedia Commons; clean official scan
+images/medicine/med_blister.jpg,medicine,,No name visible; expiry 08/2027 and 05/2027,2027,source: Wikimedia Commons; three plain strips; only batch/expiry printed (small text)
+images/medicine/med_panadol.jpg,medicine,,"Panadol, 500 mg (paracetamol)",panadol|paracetamol; 500,"source: Wikimedia Commons; box, Finnish packaging"
+images/medicine/med_strattera.jpg,medicine,,"Strattera, 40 mg",strattera; 40,"source: Wikimedia Commons; two strips, mostly Japanese text"
+images/medicine/med_thio.jpg,medicine,,"Neorelax MR (thiocolchicoside 4 mg, aceclofenac 100 mg, paracetamol 325 mg)",neorelax,"source: Wikimedia Commons; Indian strip, back foil, tilted; expiry stamp hard to read so not scored"
+images/medicine/med_zithromax.jpg,medicine,,"Azithromycin (Sandoz), 250 mg",azithromycin; 250,source: Wikimedia Commons; box + strip
+images/bus/bus_21g.jpg,bus,,"Route 21G, Broadway to Tambaram bus stand",21g; tambaram|தாம்பரம்|broadway|பிராட்வே,"source: Wikimedia Commons; Chennai MTC, front board in Tamil"
+images/bus/bus_56.jpg,bus,,"Route 56, Ennore - Vallalar Nagar",56; ennore|vallalar,"source: Wikimedia Commons; Chennai MTC, board behind windscreen"
+images/bus/bus_56n.jpg,bus,,"Route 56N, Ennore - Broadway",56n; ennore|broadway,"source: Wikimedia Commons; far away, small board"
+images/bus/bus_570s.jpg,bus,,Route 570S (LED board),570,"source: Wikimedia Commons; LED board, hard to read; destination not scored"
+images/bus/bus_prtc_mini.jpg,bus,,Route 34-A (Puducherry),34-a|34a|34 a,"source: Wikimedia Commons; Puducherry mini bus, small route sticker"
+images/text/txt_echangudi.jpg,text,,ஈச்சங்குடி / Echangudy,ஈச்சங்குடி|echangudy|echangudi,source: Wikimedia Commons; Tamil + English road sign
+images/text/txt_horti.jpg,text,,"அரசு தோட்டக்கலைப் பண்ணை, காட்டேரி - குன்னூர் (Govt Horticulture Farm, Kattery)",தோட்டக்கலை|horticulture,"source: Wikimedia Commons; Tamil only, sign at a distance"
+images/text/txt_kauveri.jpg,text,,"காவேரி தெரு / Kauveri Street, Greater Chennai Corporation",காவேரி|kauveri,source: Wikimedia Commons; Tamil + English street sign
+images/text/txt_kiliyanallur.jpg,text,,கிளியநல்லூர் / Kiliyanallur,கிளியநல்லூர்|kiliyanallur,"source: Wikimedia Commons; Tamil + English road sign, from a distance"
+images/text/txt_papanasam.jpg,text,,"பாபநாசம் / पापनाशम / Papanasam, PIN 614205",பாபநாசம்|papanasam,"source: Wikimedia Commons; Tamil + Hindi + English, painted, shadows"
+images/text/txt_trichy.jpg,text,,திருச்சிராப்பள்ளி மாநகராட்சி ... மத்திய பேருந்து நிலையம் (Trichy Central Bus Stand),பேருந்து நிலையம்|bus stand|bus station,source: Wikimedia Commons; Tamil only
+images/scene/scn_bus_station.jpg,scene,,"Bus station entrance arch; buses and people ahead, auto-rickshaw on the right",bus,source: Wikimedia Commons; Puducherry bus station
+images/scene/scn_pondy_01.jpg,scene,,"Road ahead; people and parked scooters on the right, car ahead",scooter|motorbike|motorcycle|bike|two-wheeler,source: Wikimedia Commons; Puducherry street
+images/scene/scn_pondy_02.jpg,scene,,"People walking on the road ahead, parked scooters on the right",people|person|pedestrian|walking,source: Wikimedia Commons; Puducherry street
+images/scene/scn_pondy_05.jpg,scene,,"Auto-rickshaw on the right, no-entry sign, parked bikes ahead",auto|rickshaw|tuk,source: Wikimedia Commons; Puducherry street corner
+images/scene/scn_pondy_street.jpg,scene,,Street ahead; white car parked on the right,car,"source: Wikimedia Commons; Puducherry, quiet street"

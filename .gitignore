@@ -17,6 +17,8 @@ models/
 # Raw photos (too big for git; labels.csv is kept)
 data/test_set/images/**/*.HEIC
 data/test_set/images/**/*.heic
+data/test_set/images/**/*.jpg
+data/test_set/images/**/*.png
 data/raw/
 
 # OS / editors
