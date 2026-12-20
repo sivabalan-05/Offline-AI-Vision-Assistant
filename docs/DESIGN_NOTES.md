@@ -9,6 +9,9 @@ Decisions and reasoning agreed during planning. Read this before changing the ar
   medicine/text try fast OCR first and use the VLM only when needed.
 - **Tamil is always read by OCR, never by the VLM** (baseline, Dec 2026): SmolVLM2's tokenizer has no Tamil
   vocabulary (~2 tokens per Tamil character vs ~0.3 for English) and no base model read one Tamil word.
+  OCR engine: PaddleOCR PP-OCRv5 mobile (Tamil recogniser), ~12.5 MB; Tesseract fails on photos of signs.
+  OCR words are fuzzy-matched to a list of place names / bus stops to fix 1–2 letter mistakes
+  (see `results/ocr_tamil_analysis.md`).
 - Base paper (Smol-VL-BLV) runs the full VLM on every frame: ~27 s/frame on a Samsung A55 CPU.
 
 ## 2. How a blind user "takes a photo" (guided capture)

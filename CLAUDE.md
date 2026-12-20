@@ -48,7 +48,9 @@ Phase 1 done (Dec 2026): Python env = conda `vision-assist` (Python 3.11). Test 
 photos (`data/test_set/sources.csv`; photos not in git). Baselines: all models 23–33 %; analysis and decisions in
 `results/baseline_analysis.md` (Tamil via OCR, fine-tune 256M first, medicine expiry only if OCR confirms).
 Waiting on Sivabalan: ~20 own iPhone test photos (task 1.10).
-Next: Phase 2 dataset, starting with Tamil text and bus route boards.
+Phase 2 started: Tamil OCR test done (`results/ocr_tamil_analysis.md`): PaddleOCR PP-OCRv5 mobile chosen
+(4/7 Tamil keywords exact vs 1/7 Tesseract); near misses to be fixed with a place-name list.
+Next: place-name list, then Tamil text and bus route board data collection.
 
 ## Working rules
 - Run `python ml/tests/test_pipeline.py` after changing anything in `ml/baseline/`.

@@ -90,6 +90,19 @@ Send Claude `results/baseline_summary.md` (or paste the table) and any error mes
 
 ---
 
+## 7. Tamil OCR test (Phase 2)
+
+```bash
+brew install tesseract
+pip install -r ml/requirements-ocr.txt
+mkdir -p models/tessdata_fast models/tessdata_best
+for v in fast best; do for l in tam eng; do
+  curl -L -o models/tessdata_$v/$l.traineddata https://github.com/tesseract-ocr/tessdata_$v/raw/main/$l.traineddata
+done; done
+python ml/ocr/tamil_ocr_test.py --md results/ocr_tamil_summary.md
+```
+PaddleOCR downloads its models (~12.5 MB) to `~/.paddlex/` on the first run.
+
 ## Later phases (install when we reach them, not now)
 
 | Tool | When | How |

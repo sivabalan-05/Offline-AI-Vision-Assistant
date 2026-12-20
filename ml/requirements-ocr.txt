@@ -1,0 +1,4 @@
+# Phase 2: offline Tamil OCR test (ml/ocr/tamil_ocr_test.py)
+# Tesseract itself is installed with Homebrew: brew install tesseract (see docs/SETUP_MAC.md)
+paddlepaddle
+paddleocr

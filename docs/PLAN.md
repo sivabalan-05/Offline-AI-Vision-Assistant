@@ -25,7 +25,8 @@ Result: all base models 23–33 % on 30 photos; none reads Tamil or bus route nu
 
 ## Phase 2 — Dataset (Weeks 3–6) ⬜
 - Priority order (from baseline): Tamil text → bus route boards → medicine strips (incl. no visible expiry) → rupee notes → scenes.
-- Test offline Tamil OCR on the phone (PaddleOCR Tamil, Tesseract `tam`) on the Tamil test photos.
+- ✅ Test offline Tamil OCR (PaddleOCR Tamil, Tesseract `tam`) on the Tamil test photos → `results/ocr_tamil_analysis.md`. PaddleOCR mobile wins (4/7 exact, 5/7 near; Tesseract 1/7).
+- Make a list of Tamil Nadu / Puducherry place names and bus stops (Tamil + English) to correct OCR near misses.
 - Collection guidelines per category; augmentation (blur, low light, tilt, crop, finger occlusion).
 - Download public datasets (Indian currency, Tamil scene text, VizWiz) and convert to one format.
 - Auto-label photos with a cloud vision model → Sivabalan verifies and corrects.
@@ -62,7 +63,8 @@ Result: all base models 23–33 % on 30 photos; none reads Tamil or bus route nu
 | On-device VLM runtime | llama.cpp (GGUF) | Runs on both Android and iOS |
 | Detector / depth | YOLO + Depth Anything V2 Small via LiteRT/ONNX/Core ML | Fast, runs on phone GPU/NPU |
 | Voice | Phone's built-in TTS (Tamil + English) | Offline, no extra model |
-| Tamil reading | Offline Tamil OCR, not the VLM | SmolVLM2 tokenizer has no Tamil (~2 tokens/char); 0 Tamil words read in baseline |
+| Tamil reading | Offline Tamil OCR (PaddleOCR PP-OCRv5 mobile), not the VLM | SmolVLM2 tokenizer has no Tamil (~2 tokens/char); 0 Tamil words read in baseline |
 | Fine-tuning order | 256M first, then 500M | 256M as accurate as 500M at base and ~30 % faster; device choice made after fine-tuning |
 | Medicine expiry/strength | Speak only if OCR confirms | Every base model invented expiry dates |
+| Tamil OCR correction | Fuzzy-match OCR words to a place-name / bus-stop list | PaddleOCR misses were 1–2 letters off (e.g. தாமிபர்ம் → தாம்பரம்) |
 | Test-set source (Phase 1) | 30 Wikimedia Commons photos + own iPhone photos later | Start without waiting for photos; open licences recorded |
