@@ -1,0 +1,455 @@
+image_path,mode,question,expected_answer,keywords,notes,source,use
+public/images/currency/note_10_039.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1891.jpg,notes,vlm
+public/images/currency/note_10_040.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1853.jpg,notes,vlm
+public/images/currency/note_10_041.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025195742.jpg,notes,vlm
+public/images/currency/note_10_042.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1886.jpg,notes,vlm
+public/images/currency/note_10_043.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1887.jpg,notes,vlm
+public/images/currency/note_10_044.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1878.jpg,notes,vlm
+public/images/currency/note_20_039.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220901124230.jpg,notes,vlm
+public/images/currency/note_20_040.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929101746.jpg,notes,vlm
+public/images/currency/note_20_041.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929102128.jpg,notes,vlm
+public/images/currency/note_20_042.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929101805.jpg,notes,vlm
+public/images/currency/note_20_043.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005137.jpg,notes,vlm
+public/images/currency/note_20_044.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005650.jpg,notes,vlm
+public/images/currency/note_50_039.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20230110195109.jpg,notes,vlm
+public/images/currency/note_50_040.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20230110195451.jpg,notes,vlm
+public/images/currency/note_50_041.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220929125346.jpg,notes,vlm
+public/images/currency/note_50_042.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20230110195524.jpg,notes,vlm
+public/images/currency/note_50_043.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220929125344.jpg,notes,vlm
+public/images/currency/note_50_044.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220929125807.jpg,notes,vlm
+public/images/currency/note_100_039.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20230110194819.jpg,notes,vlm
+public/images/currency/note_100_040.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220901133201.jpg,notes,vlm
+public/images/currency/note_100_041.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20221010134039.jpg,notes,vlm
+public/images/currency/note_100_042.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20230110194613.jpg,notes,vlm
+public/images/currency/note_100_043.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220929002128.jpg,notes,vlm
+public/images/currency/note_100_044.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220927121100.jpg,notes,vlm
+public/images/currency/note_200_039.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG_2354.jpg,notes,vlm
+public/images/currency/note_200_040.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG_2355.jpg,notes,vlm
+public/images/currency/note_200_041.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929000925.jpg,notes,vlm
+public/images/currency/note_200_042.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929000501.jpg,notes,vlm
+public/images/currency/note_200_043.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220927124131.jpg,notes,vlm
+public/images/currency/note_200_044.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929000926.jpg,notes,vlm
+public/images/currency/note_500_039.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0066.jpg,notes,vlm
+public/images/currency/note_500_040.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0106.jpg,notes,vlm
+public/images/currency/note_500_041.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0110.jpg,notes,vlm
+public/images/currency/note_500_042.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0059.jpg,notes,vlm
+public/images/currency/note_500_043.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0071.jpg,notes,vlm
+public/images/currency/note_500_044.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133755.jpg,notes,vlm
+public/images/currency/note_2000_039.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111125129.jpg,notes,vlm
+public/images/currency/note_2000_040.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124237.jpg,notes,vlm
+public/images/currency/note_2000_041.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124421.jpg,notes,vlm
+public/images/currency/note_2000_042.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124540.jpg,notes,vlm
+public/images/currency/note_2000_043.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111125112.jpg,notes,vlm
+public/images/currency/note_2000_044.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124746_01.jpg,notes,vlm
+public/images/text/tamil_word_0060.jpg,text,,கண்டி,கண்டி,IndicSTR12-Tamil; word crop; photo=4,words,ocr
+public/images/text/tamil_word_0061.jpg,text,,கட்டுநாயக்க,கட்டுநாயக்க,IndicSTR12-Tamil; word crop; photo=4,words,ocr
+public/images/text/tamil_word_0067.jpg,text,,பக்கிங்ஹாம்,பக்கிங்ஹாம்,IndicSTR12-Tamil; word crop; photo=7,words,ocr
+public/images/text/tamil_word_0068.jpg,text,,வீதி,வீதி,IndicSTR12-Tamil; word crop; photo=7,words,ocr
+public/images/text/tamil_word_0196.jpg,text,,வாணியம்பாடி,வாணியம்பாடி,IndicSTR12-Tamil; word crop; photo=33,words,ocr
+public/images/text/tamil_word_0197.jpg,text,,மும்பை,மும்பை,IndicSTR12-Tamil; word crop; photo=33,words,ocr
+public/images/text/tamil_word_0198.jpg,text,,காஞ்சிபுரம்,காஞ்சிபுரம்,IndicSTR12-Tamil; word crop; photo=33,words,ocr
+public/images/text/tamil_word_0258.jpg,text,,வது,வது,IndicSTR12-Tamil; word crop; photo=46,words,ocr
+public/images/text/tamil_word_0259.jpg,text,,மண்ட,மண்ட,IndicSTR12-Tamil; word crop; photo=46,words,ocr
+public/images/text/tamil_word_0260.jpg,text,,வார்டு,வார்டு,IndicSTR12-Tamil; word crop; photo=46,words,ocr
+public/images/text/tamil_word_0261.jpg,text,,சீ,சீ,IndicSTR12-Tamil; word crop; photo=46,words,ocr
+public/images/text/tamil_word_0262.jpg,text,,அன்புடன்வர,அன்புடன்வர,IndicSTR12-Tamil; word crop; photo=46,words,ocr
+public/images/text/tamil_word_0263.jpg,text,,சாலை,சாலை,IndicSTR12-Tamil; word crop; photo=46,words,ocr
+public/images/text/tamil_word_0264.jpg,text,,வால்மிகிநகர்,வால்மிகிநகர்,IndicSTR12-Tamil; word crop; photo=46,words,ocr
+public/images/text/tamil_word_0295.jpg,text,,சாலை,சாலை,IndicSTR12-Tamil; word crop; photo=55,words,ocr
+public/images/text/tamil_word_0296.jpg,text,,கிராங்கூன்,கிராங்கூன்,IndicSTR12-Tamil; word crop; photo=55,words,ocr
+public/images/text/tamil_word_0328.jpg,text,,பிரான்,பிரான்,IndicSTR12-Tamil; word crop; photo=59,words,ocr
+public/images/text/tamil_word_0329.jpg,text,,முப்பெரும்,முப்பெரும்,IndicSTR12-Tamil; word crop; photo=59,words,ocr
+public/images/text/tamil_word_0330.jpg,text,,மற்றும்,மற்றும்,IndicSTR12-Tamil; word crop; photo=59,words,ocr
+public/images/text/tamil_word_0331.jpg,text,,அண்ணா,அண்ணா,IndicSTR12-Tamil; word crop; photo=59,words,ocr
+public/images/text/tamil_word_0332.jpg,text,,விழாவிற்கு,விழாவிற்கு,IndicSTR12-Tamil; word crop; photo=59,words,ocr
+public/images/text/tamil_word_0333.jpg,text,,தரும்,தரும்,IndicSTR12-Tamil; word crop; photo=59,words,ocr
+public/images/text/tamil_word_0334.jpg,text,,அவர்களே,அவர்களே,IndicSTR12-Tamil; word crop; photo=59,words,ocr
+public/images/text/tamil_word_0335.jpg,text,,சன்,சன்,IndicSTR12-Tamil; word crop; photo=59,words,ocr
+public/images/text/tamil_word_0336.jpg,text,,கோவிந்தன்,கோவிந்தன்,IndicSTR12-Tamil; word crop; photo=59,words,ocr
+public/images/text/tamil_word_0337.jpg,text,,கன்ன,கன்ன,IndicSTR12-Tamil; word crop; photo=59,words,ocr
+public/images/text/tamil_word_0338.jpg,text,,மல்லபுரம்,மல்லபுரம்,IndicSTR12-Tamil; word crop; photo=59,words,ocr
+public/images/text/tamil_word_0339.jpg,text,,நாள்,நாள்,IndicSTR12-Tamil; word crop; photo=59,words,ocr
+public/images/text/tamil_word_0340.jpg,text,,காஞ்சி,காஞ்சி,IndicSTR12-Tamil; word crop; photo=59,words,ocr
+public/images/text/tamil_word_0341.jpg,text,,நகர,நகர,IndicSTR12-Tamil; word crop; photo=59,words,ocr
+public/images/text/tamil_word_0342.jpg,text,,செயலாளர்,செயலாளர்,IndicSTR12-Tamil; word crop; photo=59,words,ocr
+public/images/text/tamil_word_0343.jpg,text,,அன்,அன்,IndicSTR12-Tamil; word crop; photo=59,words,ocr
+public/images/text/tamil_word_0344.jpg,text,,சதீஷ்குமார்,சதீஷ்குமார்,IndicSTR12-Tamil; word crop; photo=59,words,ocr
+public/images/text/tamil_word_0345.jpg,text,,மாவட்ட,மாவட்ட,IndicSTR12-Tamil; word crop; photo=59,words,ocr
+public/images/text/tamil_word_0346.jpg,text,,மோ,மோ,IndicSTR12-Tamil; word crop; photo=59,words,ocr
+public/images/text/tamil_word_0518.jpg,text,,ப,ப,IndicSTR12-Tamil; word crop; photo=84,words,ocr
+public/images/text/tamil_word_0519.jpg,text,,அஞ்சல்,அஞ்சல்,IndicSTR12-Tamil; word crop; photo=84,words,ocr
+public/images/text/tamil_word_0520.jpg,text,,நினைவே,நினைவே,IndicSTR12-Tamil; word crop; photo=84,words,ocr
+public/images/text/tamil_word_0521.jpg,text,,உமக்கு,உமக்கு,IndicSTR12-Tamil; word crop; photo=84,words,ocr
+public/images/text/tamil_word_0522.jpg,text,,எங்கள்,எங்கள்,IndicSTR12-Tamil; word crop; photo=84,words,ocr
+public/images/text/tamil_word_0523.jpg,text,,தெ,தெ,IndicSTR12-Tamil; word crop; photo=84,words,ocr
+public/images/text/tamil_word_0524.jpg,text,,உமக்கு,உமக்கு,IndicSTR12-Tamil; word crop; photo=84,words,ocr
+public/images/text/tamil_word_0525.jpg,text,,காந்தி,காந்தி,IndicSTR12-Tamil; word crop; photo=84,words,ocr
+public/images/text/tamil_word_0526.jpg,text,,கனி,கனி,IndicSTR12-Tamil; word crop; photo=84,words,ocr
+public/images/text/tamil_word_0527.jpg,text,,௨தயகுமார்,௨தயகுமார்,IndicSTR12-Tamil; word crop; photo=84,words,ocr
+public/images/text/tamil_word_0528.jpg,text,,காந்தி,காந்தி,IndicSTR12-Tamil; word crop; photo=84,words,ocr
+public/images/text/tamil_word_0584.jpg,text,,காவல்,காவல்,IndicSTR12-Tamil; word crop; photo=93,words,ocr
+public/images/text/tamil_word_0585.jpg,text,,எல்லை,எல்லை,IndicSTR12-Tamil; word crop; photo=93,words,ocr
+public/images/text/tamil_word_0607.jpg,text,,மணக்குள,மணக்குள,IndicSTR12-Tamil; word crop; photo=103,words,ocr
+public/images/text/tamil_word_0608.jpg,text,,விநாயகர்,விநாயகர்,IndicSTR12-Tamil; word crop; photo=103,words,ocr
+public/images/text/tamil_word_0609.jpg,text,,திருக்கோயில்,திருக்கோயில்,IndicSTR12-Tamil; word crop; photo=103,words,ocr
+public/images/text/tamil_word_0644.jpg,text,,கேப்டன்,கேப்டன்,IndicSTR12-Tamil; word crop; photo=112,words,ocr
+public/images/text/tamil_word_0648.jpg,text,,நேரு,நேரு,IndicSTR12-Tamil; word crop; photo=115,words,ocr
+public/images/text/tamil_word_0649.jpg,text,,பூங்கா,பூங்கா,IndicSTR12-Tamil; word crop; photo=115,words,ocr
+public/images/text/tamil_word_0650.jpg,text,,டு,டு,IndicSTR12-Tamil; word crop; photo=115,words,ocr
+public/images/text/tamil_word_0651.jpg,text,,பரம்,பரம்,IndicSTR12-Tamil; word crop; photo=115,words,ocr
+public/images/text/tamil_word_0652.jpg,text,,பலர்,பலர்,IndicSTR12-Tamil; word crop; photo=115,words,ocr
+public/images/text/tamil_word_0683.jpg,text,,புரட்சித்,புரட்சித்,IndicSTR12-Tamil; word crop; photo=119,words,ocr
+public/images/text/tamil_word_0684.jpg,text,,ரயில்,ரயில்,IndicSTR12-Tamil; word crop; photo=119,words,ocr
+public/images/text/tamil_word_0685.jpg,text,,ச்சந்திரன்,ச்சந்திரன்,IndicSTR12-Tamil; word crop; photo=119,words,ocr
+public/images/text/tamil_word_0686.jpg,text,,இ,இ,IndicSTR12-Tamil; word crop; photo=119,words,ocr
+public/images/text/tamil_word_0687.jpg,text,,தலைவா,தலைவா,IndicSTR12-Tamil; word crop; photo=119,words,ocr
+public/images/text/tamil_word_0688.jpg,text,,ஜி,ஜி,IndicSTR12-Tamil; word crop; photo=119,words,ocr
+public/images/text/tamil_word_0689.jpg,text,,டாக்டர்,டாக்டர்,IndicSTR12-Tamil; word crop; photo=119,words,ocr
+public/images/text/tamil_word_0690.jpg,text,,எம்,எம்,IndicSTR12-Tamil; word crop; photo=119,words,ocr
+public/images/text/tamil_word_0691.jpg,text,,மத்திய,மத்திய,IndicSTR12-Tamil; word crop; photo=119,words,ocr
+public/images/text/tamil_word_0697.jpg,text,,மீனாட்சி,மீனாட்சி,IndicSTR12-Tamil; word crop; photo=121,words,ocr
+public/images/text/tamil_word_0698.jpg,text,,அம்மன்,அம்மன்,IndicSTR12-Tamil; word crop; photo=121,words,ocr
+public/images/text/tamil_word_0699.jpg,text,,கோவில்,கோவில்,IndicSTR12-Tamil; word crop; photo=121,words,ocr
+public/images/text/tamil_word_0744.jpg,text,,கா,கா,IndicSTR12-Tamil; word crop; photo=128,words,ocr
+public/images/text/tamil_word_0745.jpg,text,,இல்லத்தே,இல்லத்தே,IndicSTR12-Tamil; word crop; photo=128,words,ocr
+public/images/text/tamil_word_0746.jpg,text,,நெல்லை,நெல்லை,IndicSTR12-Tamil; word crop; photo=128,words,ocr
+public/images/text/tamil_word_0747.jpg,text,,பாரத,பாரத,IndicSTR12-Tamil; word crop; photo=129,words,ocr
+public/images/text/tamil_word_0748.jpg,text,,ஜனநாயக,ஜனநாயக,IndicSTR12-Tamil; word crop; photo=129,words,ocr
+public/images/text/tamil_word_0749.jpg,text,,கூட்டணி,கூட்டணி,IndicSTR12-Tamil; word crop; photo=129,words,ocr
+public/images/text/tamil_word_0750.jpg,text,,வைகோ,வைகோ,IndicSTR12-Tamil; word crop; photo=129,words,ocr
+public/images/text/tamil_word_0751.jpg,text,,சின்னத்தில்,சின்னத்தில்,IndicSTR12-Tamil; word crop; photo=129,words,ocr
+public/images/text/tamil_word_0752.jpg,text,,சின்னம்,சின்னம்,IndicSTR12-Tamil; word crop; photo=129,words,ocr
+public/images/text/tamil_word_0753.jpg,text,,ஒழிப்போம்,ஒழிப்போம்,IndicSTR12-Tamil; word crop; photo=129,words,ocr
+public/images/text/tamil_word_0754.jpg,text,,அய்யா,அய்யா,IndicSTR12-Tamil; word crop; photo=129,words,ocr
+public/images/text/tamil_word_0755.jpg,text,,எல்,எல்,IndicSTR12-Tamil; word crop; photo=129,words,ocr
+public/images/text/tamil_word_0756.jpg,text,,கே,கே,IndicSTR12-Tamil; word crop; photo=129,words,ocr
+public/images/text/tamil_word_0757.jpg,text,,தேசிய,தேசிய,IndicSTR12-Tamil; word crop; photo=129,words,ocr
+public/images/text/tamil_word_0758.jpg,text,,கேப்டன்,கேப்டன்,IndicSTR12-Tamil; word crop; photo=129,words,ocr
+public/images/text/tamil_word_0759.jpg,text,,நரேந்திரமோடி,நரேந்திரமோடி,IndicSTR12-Tamil; word crop; photo=129,words,ocr
+public/images/text/tamil_word_0760.jpg,text,,வாக்களித்து,வாக்களித்து,IndicSTR12-Tamil; word crop; photo=129,words,ocr
+public/images/text/tamil_word_0761.jpg,text,,ஊழலை,ஊழலை,IndicSTR12-Tamil; word crop; photo=129,words,ocr
+public/images/text/tamil_word_0762.jpg,text,,ஒன்றுபடுவோம்,ஒன்றுபடுவோம்,IndicSTR12-Tamil; word crop; photo=129,words,ocr
+public/images/text/tamil_word_0867.jpg,text,,தமிழ்நாடு,தமிழ்நாடு,IndicSTR12-Tamil; word crop; photo=156,words,ocr
+public/images/text/tamil_word_0868.jpg,text,,டிரை,டிரை,IndicSTR12-Tamil; word crop; photo=156,words,ocr
+public/images/text/tamil_word_0869.jpg,text,,சில்க்ஸ்,சில்க்ஸ்,IndicSTR12-Tamil; word crop; photo=156,words,ocr
+public/images/text/tamil_word_0870.jpg,text,,கிளீனர்ஸ்,கிளீனர்ஸ்,IndicSTR12-Tamil; word crop; photo=156,words,ocr
+public/images/text/tamil_word_0871.jpg,text,,சென்டர்,சென்டர்,IndicSTR12-Tamil; word crop; photo=156,words,ocr
+public/images/text/tamil_word_0872.jpg,text,,டிரைவாஸ்,டிரைவாஸ்,IndicSTR12-Tamil; word crop; photo=156,words,ocr
+public/images/text/tamil_word_0899.jpg,text,,துப்ப,துப்ப,IndicSTR12-Tamil; word crop; photo=161,words,ocr
+public/images/text/tamil_word_0901.jpg,text,,நீச்சல்,நீச்சல்,IndicSTR12-Tamil; word crop; photo=163,words,ocr
+public/images/text/tamil_word_0902.jpg,text,,அபாயம்,அபாயம்,IndicSTR12-Tamil; word crop; photo=163,words,ocr
+public/images/text/tamil_word_0923.jpg,text,,அ,அ,IndicSTR12-Tamil; word crop; photo=170,words,ocr
+public/images/text/tamil_word_0936.jpg,text,,ஓய்வு,ஓய்வு,IndicSTR12-Tamil; word crop; photo=172,words,ocr
+public/images/text/tamil_word_0937.jpg,text,,பயணச்சீட்டு,பயணச்சீட்டு,IndicSTR12-Tamil; word crop; photo=172,words,ocr
+public/images/text/tamil_word_0938.jpg,text,,கெ,கெ,IndicSTR12-Tamil; word crop; photo=172,words,ocr
+public/images/text/tamil_word_1018.jpg,text,,கல்,கல்,IndicSTR12-Tamil; word crop; photo=188,words,ocr
+public/images/text/tamil_word_1019.jpg,text,,கற்கள்,கற்கள்,IndicSTR12-Tamil; word crop; photo=188,words,ocr
+public/images/text/tamil_word_1020.jpg,text,,கோவளம்,கோவளம்,IndicSTR12-Tamil; word crop; photo=188,words,ocr
+public/images/text/tamil_word_1021.jpg,text,,அகஸ்தீஸ்வரம்,அகஸ்தீஸ்வரம்,IndicSTR12-Tamil; word crop; photo=188,words,ocr
+public/images/text/tamil_word_1022.jpg,text,,திருநெல்வேலி,திருநெல்வேலி,IndicSTR12-Tamil; word crop; photo=188,words,ocr
+public/images/text/tamil_word_1023.jpg,text,,மதுரை,மதுரை,IndicSTR12-Tamil; word crop; photo=188,words,ocr
+public/images/text/tamil_word_1024.jpg,text,,டிரேடர்ஸ்,டிரேடர்ஸ்,IndicSTR12-Tamil; word crop; photo=188,words,ocr
+public/images/text/tamil_word_1025.jpg,text,,எல்லை,எல்லை,IndicSTR12-Tamil; word crop; photo=188,words,ocr
+public/images/text/tamil_word_1026.jpg,text,,கன்னியாகுமரி,கன்னியாகுமரி,IndicSTR12-Tamil; word crop; photo=188,words,ocr
+public/images/text/tamil_word_1027.jpg,text,,ஜெகன்,ஜெகன்,IndicSTR12-Tamil; word crop; photo=188,words,ocr
+public/images/text/tamil_word_1028.jpg,text,,தரை,தரை,IndicSTR12-Tamil; word crop; photo=188,words,ocr
+public/images/text/tamil_word_1029.jpg,text,,கடப்பா,கடப்பா,IndicSTR12-Tamil; word crop; photo=188,words,ocr
+public/images/text/tamil_word_1030.jpg,text,,கிடைக்கும்,கிடைக்கும்,IndicSTR12-Tamil; word crop; photo=188,words,ocr
+public/images/text/tamil_word_1032.jpg,text,,புகை,புகை,IndicSTR12-Tamil; word crop; photo=190,words,ocr
+public/images/text/tamil_word_1033.jpg,text,,பிடிக்காதீர்,பிடிக்காதீர்,IndicSTR12-Tamil; word crop; photo=190,words,ocr
+public/images/text/tamil_word_1102.jpg,text,,குடியாத்தம்,குடியாத்தம்,IndicSTR12-Tamil; word crop; photo=198,words,ocr
+public/images/text/tamil_word_1105.jpg,text,,வால,வால,IndicSTR12-Tamil; word crop; photo=201,words,ocr
+public/images/text/tamil_word_1106.jpg,text,,பய,பய,IndicSTR12-Tamil; word crop; photo=201,words,ocr
+public/images/text/tamil_word_1133.jpg,text,,நாளைய,நாளைய,IndicSTR12-Tamil; word crop; photo=208,words,ocr
+public/images/text/tamil_word_1134.jpg,text,,பாரதத்தை,பாரதத்தை,IndicSTR12-Tamil; word crop; photo=208,words,ocr
+public/images/text/tamil_word_1135.jpg,text,,செல்லூர்,செல்லூர்,IndicSTR12-Tamil; word crop; photo=208,words,ocr
+public/images/text/tamil_word_1136.jpg,text,,போஸ்,போஸ்,IndicSTR12-Tamil; word crop; photo=208,words,ocr
+public/images/text/tamil_word_1180.jpg,text,,வெல்லிங்டன்,வெல்லிங்டன்,IndicSTR12-Tamil; word crop; photo=218,words,ocr
+public/images/text/tamil_word_1181.jpg,text,,பனை,பனை,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1182.jpg,text,,சாமி,சாமி,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1183.jpg,text,,த்தியநாதன்,த்தியநாதன்,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1184.jpg,text,,கீ,கீ,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1185.jpg,text,,நினைவு,நினைவு,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1186.jpg,text,,இல்லம்,இல்லம்,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1187.jpg,text,,பார்வையாளர்கள்,பார்வையாளர்கள்,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1188.jpg,text,,காலை,காலை,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1189.jpg,text,,மணி,மணி,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1190.jpg,text,,மாலை,மாலை,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1191.jpg,text,,மணி,மணி,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1192.jpg,text,,நாள்,நாள்,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1193.jpg,text,,ரங்க,ரங்க,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1194.jpg,text,,கருப்பை,கருப்பை,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1195.jpg,text,,சிவாஜி,சிவாஜி,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1196.jpg,text,,மி,மி,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1197.jpg,text,,ராஜா,ராஜா,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1198.jpg,text,,ரி,ரி,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1199.jpg,text,,வரை,வரை,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1200.jpg,text,,எம்,எம்,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1201.jpg,text,,ஆர்,ஆர்,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1202.jpg,text,,செவ்வாய்,செவ்வாய்,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1203.jpg,text,,சாலை,சாலை,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1204.jpg,text,,நேரம்,நேரம்,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1205.jpg,text,,வார,வார,IndicSTR12-Tamil; word crop; photo=219,words,ocr
+public/images/text/tamil_word_1247.jpg,text,,பிரைஸ்,பிரைஸ்,IndicSTR12-Tamil; word crop; photo=228,words,ocr
+public/images/text/tamil_word_1251.jpg,text,,கோபாலகிருஷ்ணன்,கோபாலகிருஷ்ணன்,IndicSTR12-Tamil; word crop; photo=231,words,ocr
+public/images/text/tamil_word_1252.jpg,text,,தெரு,தெரு,IndicSTR12-Tamil; word crop; photo=231,words,ocr
+public/images/text/tamil_word_1253.jpg,text,,மண்டலம்,மண்டலம்,IndicSTR12-Tamil; word crop; photo=231,words,ocr
+public/images/text/tamil_word_1254.jpg,text,,பகுதி,பகுதி,IndicSTR12-Tamil; word crop; photo=231,words,ocr
+public/images/text/tamil_word_1260.jpg,text,,ப,ப,IndicSTR12-Tamil; word crop; photo=233,words,ocr
+public/images/text/tamil_word_1261.jpg,text,,விஜய்,விஜய்,IndicSTR12-Tamil; word crop; photo=233,words,ocr
+public/images/text/tamil_word_1262.jpg,text,,ம,ம,IndicSTR12-Tamil; word crop; photo=233,words,ocr
+public/images/text/tamil_word_1263.jpg,text,,நாங்கள்,நாங்கள்,IndicSTR12-Tamil; word crop; photo=233,words,ocr
+public/images/text/tamil_word_1264.jpg,text,,காப்பாற்றி,காப்பாற்றி,IndicSTR12-Tamil; word crop; photo=233,words,ocr
+public/images/text/tamil_word_1265.jpg,text,,விட்டோம்,விட்டோம்,IndicSTR12-Tamil; word crop; photo=233,words,ocr
+public/images/text/tamil_word_1266.jpg,text,,தமிழ்நாட்டை,தமிழ்நாட்டை,IndicSTR12-Tamil; word crop; photo=233,words,ocr
+public/images/text/tamil_word_1267.jpg,text,,நீங்கள்,நீங்கள்,IndicSTR12-Tamil; word crop; photo=233,words,ocr
+public/images/text/tamil_word_1268.jpg,text,,தான்,தான்,IndicSTR12-Tamil; word crop; photo=233,words,ocr
+public/images/text/tamil_word_1269.jpg,text,,மக்கள்,மக்கள்,IndicSTR12-Tamil; word crop; photo=233,words,ocr
+public/images/text/tamil_word_1270.jpg,text,,களமிறங்குங்கள்,களமிறங்குங்கள்,IndicSTR12-Tamil; word crop; photo=233,words,ocr
+public/images/text/tamil_word_1271.jpg,text,,ஜோசப்,ஜோசப்,IndicSTR12-Tamil; word crop; photo=233,words,ocr
+public/images/text/tamil_word_1272.jpg,text,,சுவ,சுவ,IndicSTR12-Tamil; word crop; photo=233,words,ocr
+public/images/text/tamil_word_1273.jpg,text,,கலங்கிநிற்கும்,கலங்கிநிற்கும்,IndicSTR12-Tamil; word crop; photo=233,words,ocr
+public/images/text/tamil_word_1274.jpg,text,,ஆந்திராவை,ஆந்திராவை,IndicSTR12-Tamil; word crop; photo=233,words,ocr
+public/images/text/tamil_word_1275.jpg,text,,ப,ப,IndicSTR12-Tamil; word crop; photo=233,words,ocr
+public/images/text/tamil_word_1276.jpg,text,,நலன்,நலன்,IndicSTR12-Tamil; word crop; photo=233,words,ocr
+public/images/text/tamil_word_1277.jpg,text,,சுசந்த,சுசந்த,IndicSTR12-Tamil; word crop; photo=234,words,ocr
+public/images/text/tamil_word_1278.jpg,text,,மாவத்தை,மாவத்தை,IndicSTR12-Tamil; word crop; photo=234,words,ocr
+public/images/text/tamil_word_1340.jpg,text,,அணியக்,அணியக்,IndicSTR12-Tamil; word crop; photo=244,words,ocr
+public/images/text/tamil_word_1341.jpg,text,,நுகர்பொருள்,நுகர்பொருள்,IndicSTR12-Tamil; word crop; photo=244,words,ocr
+public/images/text/tamil_word_1342.jpg,text,,தலைமை,தலைமை,IndicSTR12-Tamil; word crop; photo=244,words,ocr
+public/images/text/tamil_word_1343.jpg,text,,அலுவலகம்,அலுவலகம்,IndicSTR12-Tamil; word crop; photo=244,words,ocr
+public/images/text/tamil_word_1344.jpg,text,,கழகம்,கழகம்,IndicSTR12-Tamil; word crop; photo=244,words,ocr
+public/images/text/tamil_word_1383.jpg,text,,சாய்,சாய்,IndicSTR12-Tamil; word crop; photo=253,words,ocr
+public/images/text/tamil_word_1384.jpg,text,,லட்சுமி,லட்சுமி,IndicSTR12-Tamil; word crop; photo=253,words,ocr
+public/images/text/tamil_word_1392.jpg,text,,கலனீ,கலனீ,IndicSTR12-Tamil; word crop; photo=256,words,ocr
+public/images/text/tamil_word_1393.jpg,text,,நில்,நில்,IndicSTR12-Tamil; word crop; photo=256,words,ocr
+public/images/text/tamil_word_1523.jpg,text,,வே,வே,IndicSTR12-Tamil; word crop; photo=277,words,ocr
+public/images/text/tamil_word_1524.jpg,text,,இரயில்வண்டி,இரயில்வண்டி,IndicSTR12-Tamil; word crop; photo=277,words,ocr
+public/images/text/tamil_word_1565.jpg,text,,அண்ணாநகர்,அண்ணாநகர்,IndicSTR12-Tamil; word crop; photo=281,words,ocr
+public/images/text/tamil_word_1566.jpg,text,,கோயம்பேடு,கோயம்பேடு,IndicSTR12-Tamil; word crop; photo=281,words,ocr
+public/images/text/tamil_word_1571.jpg,text,,பிரைவேட்,பிரைவேட்,IndicSTR12-Tamil; word crop; photo=283,words,ocr
+public/images/text/tamil_word_1572.jpg,text,,லிமிடெட்,லிமிடெட்,IndicSTR12-Tamil; word crop; photo=283,words,ocr
+public/images/text/tamil_word_1573.jpg,text,,டெக்னாலஜிஸ்,டெக்னாலஜிஸ்,IndicSTR12-Tamil; word crop; photo=283,words,ocr
+public/images/text/tamil_word_1574.jpg,text,,டிஜிட்டல்,டிஜிட்டல்,IndicSTR12-Tamil; word crop; photo=283,words,ocr
+public/images/text/tamil_word_1631.jpg,text,,வியூ,வியூ,IndicSTR12-Tamil; word crop; photo=298,words,ocr
+public/images/text/tamil_word_1632.jpg,text,,பைசன்,பைசன்,IndicSTR12-Tamil; word crop; photo=298,words,ocr
+public/images/text/tamil_word_1639.jpg,text,,வேலூர்,வேலூர்,IndicSTR12-Tamil; word crop; photo=302,words,ocr
+public/images/text/tamil_word_1735.jpg,text,,வடபழனி,வடபழனி,IndicSTR12-Tamil; word crop; photo=312,words,ocr
+public/images/text/tamil_word_1736.jpg,text,,மெட்ரோ,மெட்ரோ,IndicSTR12-Tamil; word crop; photo=312,words,ocr
+public/images/text/tamil_word_1737.jpg,text,,இரயில்,இரயில்,IndicSTR12-Tamil; word crop; photo=312,words,ocr
+public/images/text/tamil_word_1738.jpg,text,,நிலையம்,நிலையம்,IndicSTR12-Tamil; word crop; photo=312,words,ocr
+public/images/text/tamil_word_1765.jpg,text,,திருநெல்வேலி,திருநெல்வேலி,IndicSTR12-Tamil; word crop; photo=325,words,ocr
+public/images/text/tamil_word_1766.jpg,text,,சந்திப்பு,சந்திப்பு,IndicSTR12-Tamil; word crop; photo=325,words,ocr
+public/images/text/tamil_word_1767.jpg,text,,திருநெல்வேலி,திருநெல்வேலி,IndicSTR12-Tamil; word crop; photo=325,words,ocr
+public/images/text/tamil_word_1868.jpg,text,,கா,கா,IndicSTR12-Tamil; word crop; photo=343,words,ocr
+public/images/text/tamil_word_1869.jpg,text,,நியூ,நியூ,IndicSTR12-Tamil; word crop; photo=343,words,ocr
+public/images/text/tamil_word_1870.jpg,text,,சுமதி,சுமதி,IndicSTR12-Tamil; word crop; photo=343,words,ocr
+public/images/text/tamil_word_1871.jpg,text,,உணவகம்,உணவகம்,IndicSTR12-Tamil; word crop; photo=343,words,ocr
+public/images/text/tamil_word_1872.jpg,text,,க,க,IndicSTR12-Tamil; word crop; photo=343,words,ocr
+public/images/text/tamil_word_1873.jpg,text,,மட்டும்,மட்டும்,IndicSTR12-Tamil; word crop; photo=343,words,ocr
+public/images/text/tamil_word_1874.jpg,text,,பிடர்,பிடர்,IndicSTR12-Tamil; word crop; photo=343,words,ocr
+public/images/text/tamil_word_1875.jpg,text,,பேக்கரி,பேக்கரி,IndicSTR12-Tamil; word crop; photo=343,words,ocr
+public/images/scene/vizwiz_23433.jpg,scene,,a white paper showing an image of black and brown dog,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_23438.jpg,scene,,"Not sure, the photo is not clear. Please take it again.",not sure|not clear,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_23441.jpg,scene,,A view of a building with a picture of a man on it with a couple big trees in front of it.,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_23442.jpg,scene,,"Not sure, the photo is not clear. Please take it again.",not sure|not clear,VizWiz-Captions val; text_in_photo=False,vizwiz,vlm
+public/images/scene/vizwiz_23446.jpg,scene,,"Not sure, the photo is not clear. Please take it again.",not sure|not clear,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_23453.jpg,scene,,A bright colored pillow case with a bottle and dropper on it.,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_24207.jpg,scene,,A computer monitor with a window open on it.,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_24212.jpg,scene,,A menu card with more numbers of menus and rate,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_24217.jpg,scene,,An apple iPad's home screen display's multiple different apps.,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_24235.jpg,scene,,2 boxes for printer supplies next to a printer,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_24983.jpg,scene,,A BLACK PHONE WITH THE TIME ON A SCREEN IN THE MIDDLE OF THE PHONE.,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_24993.jpg,scene,,A glass sitting on a table to enjoy special drinks in.,,VizWiz-Captions val; text_in_photo=False,vizwiz,vlm
+public/images/scene/vizwiz_25002.jpg,scene,,the object must be a cloth or fabric,,VizWiz-Captions val; text_in_photo=False,vizwiz,vlm
+public/images/scene/vizwiz_25760.jpg,scene,,a blue can of progresso brand soup with a recipe on it,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_25768.jpg,scene,,A black cord running across light brown wooden surface with a wrapped yellow square item near the bottom.,,VizWiz-Captions val; text_in_photo=False,vizwiz,vlm
+public/images/scene/vizwiz_25769.jpg,scene,,an image of miller's chill lemon placed on a surface,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_25771.jpg,scene,,in the front cover of the CD having texts,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_25781.jpg,scene,,Sitting on the counter is a transparent black phone case on top of a previously opened white envelope.,,VizWiz-Captions val; text_in_photo=False,vizwiz,vlm
+public/images/scene/vizwiz_25784.jpg,scene,,An unopened bag of lays barbecue potato chips.,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_26531.jpg,scene,,a grassy area with a concrete sidewalk area,,VizWiz-Captions val; text_in_photo=False,vizwiz,vlm
+public/images/scene/vizwiz_26532.jpg,scene,,"Not sure, the photo is not clear. Please take it again.",not sure|not clear,VizWiz-Captions val; text_in_photo=False,vizwiz,vlm
+public/images/scene/vizwiz_26535.jpg,scene,,"Not sure, the photo is not clear. Please take it again.",not sure|not clear,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_26550.jpg,scene,,"A silver logo for the company apple, emblazoned upon a plain white surface.",,VizWiz-Captions val; text_in_photo=False,vizwiz,vlm
+public/images/scene/vizwiz_26551.jpg,scene,,Berry blends strawberry shortcake box with strawberry shortcake in it with accessories and a blue material,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_26554.jpg,scene,,A black piece of clothing on top of a white table.,,VizWiz-Captions val; text_in_photo=False,vizwiz,vlm
+public/images/scene/vizwiz_26555.jpg,scene,,Several bowls of food are sitting on a flat surface.,,VizWiz-Captions val; text_in_photo=False,vizwiz,vlm
+public/images/scene/vizwiz_27310.jpg,scene,,A wonderful view of the fog windows in the room is very thick,,VizWiz-Captions val; text_in_photo=False,vizwiz,vlm
+public/images/scene/vizwiz_27315.jpg,scene,,A frozen TV dinner that has texted brand Marie Callender's with an image of Country fried chicken and gravy.,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_27316.jpg,scene,,A spray can in someone's palm with a wooden kitchen bar set in the background.,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_27318.jpg,scene,,A wonderful view of the fog windows in the room is very thick,,VizWiz-Captions val; text_in_photo=False,vizwiz,vlm
+public/images/scene/vizwiz_27320.jpg,scene,,A TV on a shelf containing display figures and other electronic devices.,,VizWiz-Captions val; text_in_photo=False,vizwiz,vlm
+public/images/scene/vizwiz_27322.jpg,scene,,a laminated restaurant menu for pizza and toppings,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_27326.jpg,scene,,A blue an open can of progresso soup on a table,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_27328.jpg,scene,,Black remote control with dust on top and black buttons.,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_27335.jpg,scene,,Orange shirt with logo for the Florida gators team.,,VizWiz-Captions val; text_in_photo=False,vizwiz,vlm
+public/images/scene/vizwiz_28088.jpg,scene,,"Not sure, the photo is not clear. Please take it again.",not sure|not clear,VizWiz-Captions val; text_in_photo=False,vizwiz,vlm
+public/images/scene/vizwiz_28106.jpg,scene,,A can of what appears to be tomato sauce on a table,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_28860.jpg,scene,,a can of diet coke soda on a table,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_28863.jpg,scene,,A white square for jewelry from the brand Ashley Cooper,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_28879.jpg,scene,,"A very wonderful view and worth seeing at all times, my friend",,VizWiz-Captions val; text_in_photo=False,vizwiz,vlm
+public/images/scene/vizwiz_28880.jpg,scene,,A person is holding a white tip of a cable.,,VizWiz-Captions val; text_in_photo=False,vizwiz,vlm
+public/images/scene/vizwiz_28885.jpg,scene,,A white sheet that has creases and folds.,,VizWiz-Captions val; text_in_photo=False,vizwiz,vlm
+public/images/scene/vizwiz_29634.jpg,scene,,A singular slice from a lemon placed on a metallic surface.,,VizWiz-Captions val; text_in_photo=False,vizwiz,vlm
+public/images/scene/vizwiz_29640.jpg,scene,,"Not sure, the photo is not clear. Please take it again.",not sure|not clear,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_29654.jpg,scene,,Two pieces of homework paper with instructions on how to do the assignment,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_29655.jpg,scene,,A can of coke on the corner of a table by a TV.,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_29658.jpg,scene,,"Not sure, the photo is not clear. Please take it again.",not sure|not clear,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_29659.jpg,scene,,"Not sure, the photo is not clear. Please take it again.",not sure|not clear,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_30409.jpg,scene,,"The very top portion of a silver apple keyboard, displaying the volume controls.",,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_30410.jpg,scene,,a brown sachet of VAN HOUTEN milk chocolate,,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_30413.jpg,scene,,"Not sure, the photo is not clear. Please take it again.",not sure|not clear,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_30416.jpg,scene,,"Chips Ahoy is a brand of cookie, It is widely sold in the United States.",,VizWiz-Captions val; text_in_photo=True,vizwiz,vlm
+public/images/scene/vizwiz_30421.jpg,scene,,A view from the passenger's seat of a car in front of a convenience store.,,VizWiz-Captions val; text_in_photo=False,vizwiz,vlm
+synthetic/images/bus/syn_bus_00002.jpg,bus,,Route: 197X; Destination: Uzhavarkarai,197x; uzhavarkarai,synthetic; style=led; layout=via; size=0.61; aug=blur5+motion; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00003.jpg,bus,,Route: 11X; Destination: Red Hills,11x; red hills|sengundram,synthetic; style=printed; layout=from_to; size=0.46; aug=motion+dark; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00014.jpg,bus,,Route: 312C; Destination: Gorimedu,312c; gorimedu,synthetic; style=painted; layout=dest; size=0.76; aug=motion; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00026.jpg,bus,,Route: M574; Destination: Tirunelveli,m574; tirunelveli,synthetic; style=painted; layout=via; size=0.51; aug=blur3+motion+dark; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00027.jpg,bus,,Route: 312E; Destination: Chromepet,312e; chromepet,synthetic; style=led; layout=dest; size=0.83; aug=blur5; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00032.jpg,bus,,Route: 4X; Destination: Gorimedu,4x; gorimedu,synthetic; style=led; layout=from_to; size=0.47; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00036.jpg,bus,,Route: D428; Destination: Tindivanam,d428; tindivanam,synthetic; style=painted; layout=from_to; size=0.79; aug=glare; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00050.jpg,bus,,Route: S531; Destination: Chengalpattu,s531; chengalpattu|chengalpet,synthetic; style=led; layout=dest; size=0.51; aug=blur3+motion; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00056.jpg,bus,,Route: 380C; Destination: Kodaikanal,380c; kodaikanal,synthetic; style=printed; layout=dest; size=0.86; aug=blur3+dark+glare; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00057.jpg,bus,,Route: 185X; Destination: Chromepet,185x; chromepet,synthetic; style=painted; layout=dest; size=0.67; aug=dark; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00059.jpg,bus,,Route: M349; Destination: Egmore,m349; egmore,synthetic; style=painted; layout=from_to; size=0.84; aug=glare; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00065.jpg,bus,,Route: 513B; Destination: Lawspet,513b; lawspet,synthetic; style=printed; layout=from_to; size=0.70; aug=dark; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00071.jpg,bus,,Route: 118C; Destination: Tirunelveli,118c; tirunelveli,synthetic; style=painted; layout=from_to; size=0.45; aug=glare; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00074.jpg,bus,,Route: M593; Destination: Ariyankuppam,m593; ariyankuppam,synthetic; style=printed; layout=dest; size=0.79; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00076.jpg,bus,,Route: 553X; Destination: Ooty,553x; ooty|udhagamandalam,synthetic; style=printed; layout=from_to; size=0.64; aug=blur7+motion+glare; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00086.jpg,bus,,Route: 74N; Destination: Coimbatore,74n; coimbatore|kovai,synthetic; style=painted; layout=from_to; size=0.61; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00088.jpg,bus,,Route: 587X; Destination: not visible,587x; destination: not visible,synthetic; style=painted; layout=dest; tamil_only; size=0.34; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00090.jpg,bus,,Route: S559; Destination: Madurai,s559; madurai,synthetic; style=led; layout=via; size=0.68; aug=blur3+glare+finger; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00092.jpg,bus,,Route: 428; Destination: Chidambaram,428; chidambaram,synthetic; style=led; layout=from_to; size=0.81; aug=dark; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00094.jpg,bus,,Route: M277; Destination: Cuddalore,m277; cuddalore,synthetic; style=led; layout=dest; size=0.33; aug=blur5; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00098.jpg,bus,,Route: 272N; Destination: Velachery,272n; velachery,synthetic; style=led; layout=dest; size=0.64; aug=blur5+dark; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00109.jpg,bus,,Route: 93B; Destination: Kumbakonam,93b; kumbakonam,synthetic; style=painted; layout=dest; size=0.69; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00110.jpg,bus,,Route: S384; Destination: Neyveli,s384; neyveli,synthetic; style=printed; layout=via; size=0.76; aug=blur5+dark; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00112.jpg,bus,,Route: 540K; Destination: Red Hills,540k; red hills|sengundram,synthetic; style=led; layout=via; size=0.42; aug=blur3+motion; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00124.jpg,bus,,Route: 391S; Destination: Puducherry,391s; puducherry|pondicherry|pondy,synthetic; style=painted; layout=via; size=0.70; aug=dark; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00130.jpg,bus,,Route: 222G; Destination: Thiruvarur,222g; thiruvarur|tiruvarur,synthetic; style=printed; layout=dest; size=0.70; aug=glare; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00133.jpg,bus,,Route: S265; Destination: Dharmapuri,s265; dharmapuri,synthetic; style=painted; layout=via; size=0.61; aug=blur3+motion; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00160.jpg,bus,,Route: 138; Destination: Salem,138; salem,synthetic; style=printed; layout=dest; size=0.44; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00168.jpg,bus,,Route: 1; Destination: Vellore,1; vellore,synthetic; style=painted; layout=from_to; size=0.77; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00192.jpg,bus,,Route: 552M; Destination: Uzhavarkarai,552m; uzhavarkarai,synthetic; style=painted; layout=dest; size=0.83; aug=blur7; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00196.jpg,bus,,Route: 453C; Destination: Tiruppur,453c; tiruppur,synthetic; style=printed; layout=dest; size=0.64; aug=dark; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00209.jpg,bus,,Route: 37M; Destination: Karaikal,37m; karaikal,synthetic; style=led; layout=dest; size=0.53; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00211.jpg,bus,,Route: 135K; Destination: Bengaluru,135k; bengaluru|bangalore,synthetic; style=led; layout=from_to; size=0.85; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00217.jpg,bus,,Route: 503X; Destination: Marapalam,503x; marapalam,synthetic; style=painted; layout=from_to; size=0.51; aug=glare; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00228.jpg,bus,,Route: 587; Destination: Krishnagiri,587; krishnagiri,synthetic; style=printed; layout=dest; size=0.78; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00234.jpg,bus,,Route: S587; Destination: not visible,s587; destination: not visible,synthetic; style=printed; layout=dest; tamil_only; size=0.75; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00241.jpg,bus,,Route: 50M; Destination: Rameswaram,50m; rameswaram,synthetic; style=painted; layout=from_to; size=0.84; aug=motion; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00242.jpg,bus,,Route: S389; Destination: Thanjavur,s389; thanjavur|tanjore,synthetic; style=led; layout=from_to; size=0.30; aug=glare; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00247.jpg,bus,,Route: D328; Destination: not visible,d328; destination: not visible,synthetic; style=painted; layout=via; tamil_only; size=0.70; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00258.jpg,bus,,Route: 583; Destination: Gorimedu,583; gorimedu,synthetic; style=led; layout=via; size=0.36; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00262.jpg,bus,,Route: 160N; Destination: not visible,160n; destination: not visible,synthetic; style=painted; layout=dest; tamil_only; size=0.71; aug=motion; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00276.jpg,bus,,Route: M250; Destination: Dindigul,m250; dindigul,synthetic; style=painted; layout=dest; size=0.54; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00282.jpg,bus,,Route: S331; Destination: Red Hills,s331; red hills|sengundram,synthetic; style=led; layout=dest; size=0.32; aug=blur3; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00283.jpg,bus,,Route: D74; Destination: not visible,d74; destination: not visible,synthetic; style=led; layout=dest; tamil_only; size=0.89; aug=blur7; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00293.jpg,bus,,Route: 458D; Destination: Chennai,458d; chennai|madras,synthetic; style=painted; layout=via; size=0.53; aug=motion+dark; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00294.jpg,bus,,Route: 447; Destination: not visible,447; destination: not visible,synthetic; style=led; layout=from_to; tamil_only; size=0.33; aug=finger; ocr=ok,synthetic,vlm
+synthetic/images/bus/syn_bus_00295.jpg,bus,,Route: 467K; Destination: Gorimedu,467k; gorimedu,synthetic; style=printed; layout=from_to; size=0.90; aug=blur5; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00002.jpg,text,,Beach Road,beach,synthetic; style=sign; kind=street; size=0.58; aug=blur3+motion; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00003.jpg,text,,Pallavaram / 14 km,pallavaram,synthetic; style=sign; kind=road; size=0.62; aug=finger; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00006.jpg,text,,Kovil Street,kovil,synthetic; style=sign; kind=street; size=0.80; aug=dark; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00009.jpg,text,,Gingee / 144 km,gingee|senji,synthetic; style=sign; kind=road; size=0.52; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00013.jpg,text,,Koyambedu / 164 km,koyambedu|cmbt,synthetic; style=sign; kind=road; size=0.32; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00015.jpg,text,,Beach Street,beach,synthetic; style=sign; kind=street; size=0.83; aug=blur7+motion; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00034.jpg,text,,DRINKING WATER,drinking water,synthetic; style=sign; kind=notice; size=0.56; aug=blur3; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00038.jpg,text,,Madhavaram / 37 km,madhavaram,synthetic; style=sign; kind=road; size=0.36; aug=motion; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00042.jpg,text,,Karur,karur,synthetic; style=sign; kind=road; size=0.40; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00045.jpg,text,,Tamil text,tamil text,synthetic; style=sign; kind=notice; tamil_only; size=0.85; aug=dark; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00049.jpg,text,,Kalitheerthalkuppam / 145 km,kalitheerthalkuppam,synthetic; style=sign; kind=road; size=0.37; aug=blur3; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00051.jpg,text,,Pallavaram / 53 km,pallavaram,synthetic; style=sign; kind=road; size=0.62; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00058.jpg,text,,BUS STOP,bus stop,synthetic; style=sign; kind=notice; size=0.43; aug=motion+glare; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00064.jpg,text,,Vellore,vellore,synthetic; style=sign; kind=road; size=0.67; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00068.jpg,text,,Kovil Nagar,kovil,synthetic; style=sign; kind=street; size=0.80; aug=blur3+motion; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00075.jpg,text,,Valluvar Road,valluvar,synthetic; style=sign; kind=street; size=0.75; aug=blur5; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00077.jpg,text,,Auroville,auroville,synthetic; style=sign; kind=road; size=0.56; aug=blur3+dark+finger; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00081.jpg,text,,EMERGENCY EXIT,emergency exit,synthetic; style=sign; kind=notice; size=0.37; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00087.jpg,text,,Koyambedu / 173 km,koyambedu|cmbt,synthetic; style=sign; kind=road; size=0.54; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00091.jpg,text,,Velankanni / 128 km,velankanni,synthetic; style=sign; kind=road; size=0.64; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00093.jpg,text,,Velankanni,velankanni,synthetic; style=sign; kind=road; size=0.37; aug=blur5; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00096.jpg,text,,BUS STOP,bus stop,synthetic; style=sign; kind=notice; size=0.34; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00107.jpg,text,,Mission Veedhi,mission,synthetic; style=sign; kind=street; size=0.59; aug=glare; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00112.jpg,text,,Kanyakumari,kanyakumari,synthetic; style=sign; kind=road; size=0.52; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00119.jpg,text,,Valluvar Veedhi,valluvar,synthetic; style=sign; kind=street; size=0.46; aug=blur5+dark+finger; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00140.jpg,text,,Mission Street,mission,synthetic; style=sign; kind=street; size=0.61; aug=dark; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00155.jpg,text,,Nehru Nagar,nehru,synthetic; style=sign; kind=street; size=0.88; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00156.jpg,text,,School Nagar,school,synthetic; style=sign; kind=street; size=0.33; aug=blur7; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00167.jpg,text,,Tamil text,tamil text,synthetic; style=sign; kind=notice; tamil_only; size=0.46; aug=motion; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00171.jpg,text,,DANGER,danger,synthetic; style=sign; kind=notice; size=0.61; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00177.jpg,text,,EXIT,exit,synthetic; style=sign; kind=notice; size=0.82; aug=blur5; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00183.jpg,text,,Rameswaram / 67 km,rameswaram,synthetic; style=sign; kind=road; size=0.77; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00185.jpg,text,,Tamil text,tamil text,synthetic; style=sign; kind=notice; tamil_only; size=0.63; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00196.jpg,text,,School Road,school,synthetic; style=sign; kind=street; size=0.59; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00202.jpg,text,,Karur / 11 km,karur,synthetic; style=sign; kind=road; size=0.80; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00215.jpg,text,,HOSPITAL,hospital,synthetic; style=sign; kind=notice; size=0.47; aug=motion; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00216.jpg,text,,Tamil text,tamil text,synthetic; style=sign; kind=notice; tamil_only; size=0.39; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00221.jpg,text,,Pallavaram / 62 km,pallavaram,synthetic; style=sign; kind=road; size=0.78; aug=dark; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00232.jpg,text,,Beach Veedhi,beach,synthetic; style=sign; kind=street; size=0.75; aug=dark; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00233.jpg,text,,Ambedkar Veedhi,ambedkar,synthetic; style=sign; kind=street; size=0.57; aug=blur5+motion; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00238.jpg,text,,Gandhi Nagar,gandhi,synthetic; style=sign; kind=street; size=0.61; aug=motion+dark; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00241.jpg,text,,DANGER,danger,synthetic; style=sign; kind=notice; size=0.71; aug=motion; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00243.jpg,text,,SPEED BREAKER,speed breaker,synthetic; style=sign; kind=notice; size=0.51; aug=blur5; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00245.jpg,text,,Red Hills,red hills|sengundram,synthetic; style=sign; kind=road; size=0.57; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00251.jpg,text,,Bazaar Road,bazaar,synthetic; style=sign; kind=street; size=0.44; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00259.jpg,text,,BUS STOP,bus stop,synthetic; style=sign; kind=notice; size=0.31; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00263.jpg,text,,DRINKING WATER,drinking water,synthetic; style=sign; kind=notice; size=0.85; aug=glare; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00265.jpg,text,,Kovil Street,kovil,synthetic; style=sign; kind=street; size=0.64; aug=blur7; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00269.jpg,text,,POST OFFICE,post office,synthetic; style=sign; kind=notice; size=0.31; aug=blur7; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00277.jpg,text,,Tamil text,tamil text,synthetic; style=sign; kind=notice; tamil_only; size=0.41; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00281.jpg,text,,Madagadipet,madagadipet,synthetic; style=sign; kind=road; size=0.35; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00287.jpg,text,,Anna Veedhi,anna,synthetic; style=sign; kind=street; size=0.48; aug=dark; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00290.jpg,text,,Tamil text,tamil text,synthetic; style=sign; kind=notice; tamil_only; size=0.35; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/text/syn_text_00294.jpg,text,,Mission Street,mission,synthetic; style=sign; kind=street; size=0.67; aug=none; ocr=ok,synthetic,vlm
+synthetic/images/medicine/syn_medicine_00005.jpg,medicine,,Name: Montelukast; Strength: 10 mg; Expiry: FEB.28,montelukast; 10; feb.28,synthetic; style=strip; case=full; medicine=Montelukast; size=0.74; aug=blur7,medicine,vlm
+synthetic/images/medicine/syn_medicine_00008.jpg,medicine,,Name: Amlodipine; Strength: 5 mg; Expiry: not visible,amlodipine; 5; expiry: not visible,synthetic; style=box; case=smudged; medicine=Amlodipine; size=0.63; aug=motion,medicine,vlm
+synthetic/images/medicine/syn_medicine_00019.jpg,medicine,,Name: Aspirin; Strength: 75 mg; Expiry: NOV.26,aspirin; 75; nov.26,synthetic; style=strip; case=full; medicine=Aspirin; size=0.79; aug=dark+glare,medicine,vlm
+synthetic/images/medicine/syn_medicine_00022.jpg,medicine,,Name: Amlodipine; Strength: 2.5 mg; Expiry: 10/2027,amlodipine; 2.5; 10/2027,synthetic; style=strip; case=full; medicine=Amlodipine; size=0.77; aug=none,medicine,vlm
+synthetic/images/medicine/syn_medicine_00026.jpg,medicine,,Name: Kadrisid (Montelukast); Strength: 10 mg; Expiry: DEC.26,kadrisid|montelukast; 10; dec.26,synthetic; style=strip; case=full; medicine=Montelukast; size=0.78; aug=blur5+motion+finger,medicine,vlm
+synthetic/images/medicine/syn_medicine_00029.jpg,medicine,,Name: Daxcudol (Aspirin); Strength: 150 mg; Expiry: JUL.25,daxcudol|aspirin; 150; jul.25,synthetic; style=box; case=full; medicine=Aspirin; size=0.86; aug=motion,medicine,vlm
+synthetic/images/medicine/syn_medicine_00036.jpg,medicine,,Name: Ravmacap (Aspirin); Strength: 75 mg; Expiry: 08/2029,ravmacap|aspirin; 75; 08/2029,synthetic; style=box; case=full; medicine=Aspirin; size=0.62; aug=blur3+motion+finger,medicine,vlm
+synthetic/images/medicine/syn_medicine_00037.jpg,medicine,,Name: Sofvadol (Aspirin); Strength: 150 mg; Expiry: 05/2027,sofvadol|aspirin; 150; 05/2027,synthetic; style=strip; case=full; medicine=Aspirin; size=0.71; aug=glare,medicine,vlm
+synthetic/images/medicine/syn_medicine_00045.jpg,medicine,,Name: Lumnefen (Aspirin); Strength: 75 mg; Expiry: not visible,lumnefen|aspirin; 75; expiry: not visible,synthetic; style=box; case=full; medicine=Aspirin; size=0.68; aug=motion,medicine,vlm
+synthetic/images/medicine/syn_medicine_00061.jpg,medicine,,Name: Velloron (Amlodipine); Strength: 2.5 mg; Expiry: SEP 2027,velloron|amlodipine; 2.5; sep 2027,synthetic; style=strip; case=full; medicine=Amlodipine; size=0.69; aug=blur5,medicine,vlm
+synthetic/images/medicine/syn_medicine_00078.jpg,medicine,,Name: Lumtotab (Aspirin); Strength: 75 mg; Expiry: JAN 2026,lumtotab|aspirin; 75; jan 2026,synthetic; style=strip; case=full; medicine=Aspirin; size=0.82; aug=none,medicine,vlm
+synthetic/images/medicine/syn_medicine_00082.jpg,medicine,,Name: Velnemet (Rabeprazole); Strength: 20 mg; Expiry: SEP.27,velnemet|rabeprazole; 20; sep.27,synthetic; style=strip; case=full; medicine=Rabeprazole; size=0.68; aug=blur5,medicine,vlm
+synthetic/images/medicine/syn_medicine_00087.jpg,medicine,,Name: Veldicap (Montelukast); Strength: 10 mg; Expiry: SEP.29,veldicap|montelukast; 10; sep.29,synthetic; style=strip; case=full; medicine=Montelukast; size=0.81; aug=none,medicine,vlm
+synthetic/images/medicine/syn_medicine_00088.jpg,medicine,,Name: Aspirin; Strength: 150 mg; Expiry: 11/2027,aspirin; 150; 11/2027,synthetic; style=box; case=full; medicine=Aspirin; size=0.76; aug=none,medicine,vlm
+synthetic/images/medicine/syn_medicine_00107.jpg,medicine,,Name: Bexcutab (Montelukast); Strength: 10 mg; Expiry: not visible,bexcutab|montelukast; 10; expiry: not visible,synthetic; style=box; case=full; medicine=Montelukast; size=0.77; aug=motion+glare,medicine,vlm
+synthetic/images/medicine/syn_medicine_00108.jpg,medicine,,Name: Amlodipine; Strength: 2.5 mg; Expiry: not visible,amlodipine; 2.5; expiry: not visible,synthetic; style=strip; case=full; medicine=Amlodipine; size=0.85; aug=motion+dark,medicine,vlm
+synthetic/images/medicine/syn_medicine_00109.jpg,medicine,,Name: not visible; Strength: not visible; Expiry: 05/2027,name: not visible; strength: not visible; 05/2027,synthetic; style=box; case=stamp_only; medicine=Aspirin; size=0.70; aug=motion,medicine,vlm
+synthetic/images/medicine/syn_medicine_00114.jpg,medicine,,Name: Mircuzin (Aspirin); Strength: 150 mg; Expiry: 04/2026,mircuzin|aspirin; 150; 04/2026,synthetic; style=strip; case=full; medicine=Aspirin; size=0.77; aug=blur5+glare,medicine,vlm
+synthetic/images/medicine/syn_medicine_00116.jpg,medicine,,Name: Rabeprazole; Strength: 20 mg; Expiry: MAY.26,rabeprazole; 20; may.26,synthetic; style=box; case=full; medicine=Rabeprazole; size=0.77; aug=none,medicine,vlm
+synthetic/images/medicine/syn_medicine_00121.jpg,medicine,,Name: not visible; Strength: not visible; Expiry: AUG 2028,name: not visible; strength: not visible; aug 2028,synthetic; style=strip; case=stamp_only; medicine=Aspirin; size=0.60; aug=none,medicine,vlm
+synthetic/images/medicine/syn_medicine_00123.jpg,medicine,,Name: Amlodipine; Strength: 5 mg; Expiry: not visible,amlodipine; 5; expiry: not visible,synthetic; style=box; case=no_stamp; medicine=Amlodipine; size=0.84; aug=finger,medicine,vlm
+synthetic/images/medicine/syn_medicine_00131.jpg,medicine,,Name: not visible; Strength: not visible; Expiry: not visible,name: not visible; strength: not visible; expiry: not visible,synthetic; style=strip; case=smudged; medicine=Rabeprazole; size=0.62; aug=motion+dark,medicine,vlm
+synthetic/images/medicine/syn_medicine_00139.jpg,medicine,,Name: Zorlofen (Amlodipine); Strength: 5 mg; Expiry: APR 2026,zorlofen|amlodipine; 5; apr 2026,synthetic; style=strip; case=full; medicine=Amlodipine; size=0.69; aug=none,medicine,vlm
+synthetic/images/medicine/syn_medicine_00144.jpg,medicine,,Name: Bexcumet (Montelukast); Strength: 10 mg; Expiry: not visible,bexcumet|montelukast; 10; expiry: not visible,synthetic; style=strip; case=smudged; medicine=Montelukast; size=0.80; aug=none,medicine,vlm
+synthetic/images/medicine/syn_medicine_00149.jpg,medicine,,Name: Daxripex (Aspirin); Strength: 75 mg; Expiry: 06/2028,daxripex|aspirin; 75; 06/2028,synthetic; style=strip; case=full; medicine=Aspirin; size=0.78; aug=blur3+dark,medicine,vlm
+synthetic/images/medicine/syn_medicine_00155.jpg,medicine,,Name: Kadcusid (Amlodipine); Strength: 10 mg; Expiry: 09/2027,kadcusid|amlodipine; 10; 09/2027,synthetic; style=strip; case=full; medicine=Amlodipine; size=0.79; aug=dark,medicine,vlm
+synthetic/images/medicine/syn_medicine_00162.jpg,medicine,,Name: Velcuzin (Montelukast); Strength: 10 mg; Expiry: APR 2027,velcuzin|montelukast; 10; apr 2027,synthetic; style=strip; case=full; medicine=Montelukast; size=0.62; aug=blur7+dark,medicine,vlm
+synthetic/images/medicine/syn_medicine_00163.jpg,medicine,,Name: Sofmafen (Amlodipine); Strength: 2.5 mg; Expiry: AUG.28,sofmafen|amlodipine; 2.5; aug.28,synthetic; style=strip; case=full; medicine=Amlodipine; size=0.74; aug=none,medicine,vlm
+synthetic/images/medicine/syn_medicine_00166.jpg,medicine,,Name: Zorlosid (Rabeprazole); Strength: 10 mg; Expiry: 03/2027,zorlosid|rabeprazole; 10; 03/2027,synthetic; style=strip; case=full; medicine=Rabeprazole; size=0.89; aug=blur7+motion+dark,medicine,vlm
+synthetic/images/medicine/syn_medicine_00167.jpg,medicine,,Name: Nimmafen (Aspirin); Strength: 150 mg; Expiry: not visible,nimmafen|aspirin; 150; expiry: not visible,synthetic; style=strip; case=no_stamp; medicine=Aspirin; size=0.88; aug=finger,medicine,vlm
+synthetic/images/medicine/syn_medicine_00170.jpg,medicine,,Name: Montelukast; Strength: 10 mg; Expiry: AUG.27,montelukast; 10; aug.27,synthetic; style=box; case=full; medicine=Montelukast; size=0.86; aug=none,medicine,vlm
+synthetic/images/medicine/syn_medicine_00172.jpg,medicine,,Name: Pelmatab (Aspirin); Strength: 150 mg; Expiry: 06/2028,pelmatab|aspirin; 150; 06/2028,synthetic; style=strip; case=full; medicine=Aspirin; size=0.69; aug=blur3,medicine,vlm
+synthetic/images/medicine/syn_medicine_00176.jpg,medicine,,Name: not visible; Strength: not visible; Expiry: 06/2027,name: not visible; strength: not visible; 06/2027,synthetic; style=strip; case=stamp_only; medicine=Aspirin; size=0.70; aug=motion,medicine,vlm
+synthetic/images/medicine/syn_medicine_00181.jpg,medicine,,Name: not visible; Strength: not visible; Expiry: 02/2028,name: not visible; strength: not visible; 02/2028,synthetic; style=strip; case=stamp_only; medicine=Rabeprazole; size=0.67; aug=none,medicine,vlm
+synthetic/images/medicine/syn_medicine_00189.jpg,medicine,,Name: Pelmafen (Rabeprazole); Strength: 20 mg; Expiry: AUG.26,pelmafen|rabeprazole; 20; aug.26,synthetic; style=strip; case=full; medicine=Rabeprazole; size=0.82; aug=none,medicine,vlm
+synthetic/images/medicine/syn_medicine_00195.jpg,medicine,,Name: Kadtosid (Rabeprazole); Strength: 20 mg; Expiry: MAY 2027,kadtosid|rabeprazole; 20; may 2027,synthetic; style=strip; case=full; medicine=Rabeprazole; size=0.66; aug=dark,medicine,vlm
+synthetic/images/medicine/syn_medicine_00202.jpg,medicine,,Name: Amlodipine; Strength: 5 mg; Expiry: 12/2027,amlodipine; 5; 12/2027,synthetic; style=box; case=full; medicine=Amlodipine; size=0.85; aug=blur3,medicine,vlm
+synthetic/images/medicine/syn_medicine_00203.jpg,medicine,,Name: Softoron (Rabeprazole); Strength: 10 mg; Expiry: 03/2028,softoron|rabeprazole; 10; 03/2028,synthetic; style=box; case=full; medicine=Rabeprazole; size=0.73; aug=blur7+dark,medicine,vlm
+synthetic/images/medicine/syn_medicine_00224.jpg,medicine,,Name: Montelukast; Strength: 10 mg; Expiry: not visible,montelukast; 10; expiry: not visible,synthetic; style=strip; case=no_stamp; medicine=Montelukast; size=0.73; aug=dark+glare,medicine,vlm
+synthetic/images/medicine/syn_medicine_00225.jpg,medicine,,Name: Zorricap (Aspirin); Strength: 150 mg; Expiry: not visible,zorricap|aspirin; 150; expiry: not visible,synthetic; style=box; case=smudged; medicine=Aspirin; size=0.88; aug=none,medicine,vlm
+synthetic/images/medicine/syn_medicine_00227.jpg,medicine,,Name: Ravmatab (Aspirin); Strength: 75 mg; Expiry: SEP 2027,ravmatab|aspirin; 75; sep 2027,synthetic; style=box; case=full; medicine=Aspirin; size=0.64; aug=blur5+glare,medicine,vlm
+synthetic/images/medicine/syn_medicine_00228.jpg,medicine,,Name: Aspirin; Strength: 150 mg; Expiry: APR 2028,aspirin; 150; apr 2028,synthetic; style=strip; case=full; medicine=Aspirin; size=0.82; aug=motion+dark,medicine,vlm
+synthetic/images/medicine/syn_medicine_00231.jpg,medicine,,Name: Lumloron (Amlodipine); Strength: 5 mg; Expiry: not visible,lumloron|amlodipine; 5; expiry: not visible,synthetic; style=strip; case=smudged; medicine=Amlodipine; size=0.73; aug=dark,medicine,vlm
+synthetic/images/medicine/syn_medicine_00237.jpg,medicine,,Name: Montelukast; Strength: 10 mg; Expiry: JUL 2028,montelukast; 10; jul 2028,synthetic; style=strip; case=full; medicine=Montelukast; size=0.67; aug=none,medicine,vlm
+synthetic/images/medicine/syn_medicine_00257.jpg,medicine,,Name: Montelukast; Strength: 10 mg; Expiry: not visible,montelukast; 10; expiry: not visible,synthetic; style=box; case=no_stamp; medicine=Montelukast; size=0.75; aug=blur5+dark,medicine,vlm
+synthetic/images/medicine/syn_medicine_00260.jpg,medicine,,Name: Daxtozin (Aspirin); Strength: 150 mg; Expiry: NOV.27,daxtozin|aspirin; 150; nov.27,synthetic; style=strip; case=full; medicine=Aspirin; size=0.66; aug=blur3,medicine,vlm
+synthetic/images/medicine/syn_medicine_00266.jpg,medicine,,Name: Sofvafen (Rabeprazole); Strength: 10 mg; Expiry: APR.26,sofvafen|rabeprazole; 10; apr.26,synthetic; style=strip; case=full; medicine=Rabeprazole; size=0.82; aug=motion,medicine,vlm
+synthetic/images/medicine/syn_medicine_00276.jpg,medicine,,Name: Kadvazin (Aspirin); Strength: 75 mg; Expiry: SEP 2028,kadvazin|aspirin; 75; sep 2028,synthetic; style=strip; case=full; medicine=Aspirin; size=0.67; aug=none,medicine,vlm
+synthetic/images/medicine/syn_medicine_00283.jpg,medicine,,Name: Amlodipine; Strength: 2.5 mg; Expiry: not visible,amlodipine; 2.5; expiry: not visible,synthetic; style=box; case=smudged; medicine=Amlodipine; size=0.81; aug=finger,medicine,vlm
+synthetic/images/medicine/syn_medicine_00295.jpg,medicine,,Name: Ravlosid (Montelukast); Strength: 10 mg; Expiry: FEB.28,ravlosid|montelukast; 10; feb.28,synthetic; style=strip; case=full; medicine=Montelukast; size=0.76; aug=none,medicine,vlm

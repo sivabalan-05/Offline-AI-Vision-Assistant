@@ -75,7 +75,21 @@ and every Tamil answer is slow to generate.
 | 5 | Scene/obstacles | Handled mostly by detector + depth module |
 
 ## Open items
-- Add ~20 own iPhone photos (blurry, tilted, low light, finger in frame) to the test set before the Phase 3
-  comparison, so the final numbers reflect real use.
 - Measure phone latency (iPhone 17 Pro, iPhone 12, Samsung M31) after GGUF export; Mac latency here is
   not comparable to the base paper's 27 s/frame on a phone CPU.
+
+## Update 2026-12-24: test set grown to 50 photos
+The text above describes the first 30 photos. Added 20: 10 own iPhone medicine strips (torn, sideways, glare) and
+10 Wikimedia photos. `baseline_summary.md` now covers all 50. Only the new photos were run; prompts and models are the same.
+
+| Model | First 30 | New 20 | All 50 | Own medicine strips |
+|---|---|---|---|---|
+| SmolVLM2-256M | 33.3 % | 10.0 % | 24.0 % | 0 of 10 |
+| SmolVLM2-500M | 23.3 % | 10.0 % | 18.0 % | 1 of 10 (P-650) |
+| Smol-VL-BLV | 33.3 % | 10.0 % | 24.0 % | 0 of 10 (said "not visible" for all) |
+
+- Real strips are much harder than the web photos. 500M invents strengths and dates ("1000 mg", "2005-05-05").
+- Both 500M models read the number plate (1856) as the route of bus 347.
+- Two keywords were corrected after reading the answers: Chymury was too loose ("trypsin" accepted an invented name),
+  P-650 was too strict (it refused "2027 JUN"). One 500M answer became wrong and one became right, so totals did not change.
+- Labels were read from the photos by AI; Sivabalan still has to check them against the strips.

@@ -1,0 +1,601 @@
+image_path,mode,question,expected_answer,keywords,notes
+images/bus/syn_bus_00000.jpg,bus,,Route: 510G; Destination: Cuddalore (கடலூர்),510g; cuddalore|கடலூர்,synthetic; style=painted; layout=via; size=0.32; aug=none; ocr=ok
+images/bus/syn_bus_00001.jpg,bus,,Route: D233; Destination: Rameswaram (ராமேஸ்வரம்),d233; rameswaram|ராமேஸ்வரம்,synthetic; style=printed; layout=from_to; size=0.83; aug=dark; ocr=ok
+images/bus/syn_bus_00002.jpg,bus,,Route: 197X; Destination: Uzhavarkarai (உழவர்கரை),197x; uzhavarkarai|உழவர்கரை,synthetic; style=led; layout=via; size=0.61; aug=blur5+motion; ocr=ok
+images/bus/syn_bus_00003.jpg,bus,,Route: 11X; Destination: Red Hills (செங்குன்றம்),11x; red hills|செங்குன்றம்|sengundram,synthetic; style=printed; layout=from_to; size=0.46; aug=motion+dark; ocr=ok
+images/bus/syn_bus_00004.jpg,bus,,Route: 178X; Destination: Tindivanam (திண்டிவனம்),178x; tindivanam|திண்டிவனம்,synthetic; style=printed; layout=via; tamil_only; size=0.42; aug=none; ocr=ok
+images/bus/syn_bus_00005.jpg,bus,,Route: 247M; Destination: Vadapalani (வடபழனி),247m; vadapalani|வடபழனி,synthetic; style=painted; layout=dest; size=0.85; aug=motion+glare+finger; ocr=ok
+images/bus/syn_bus_00006.jpg,bus,,Route: 266; Destination: Tindivanam (திண்டிவனம்),266; tindivanam|திண்டிவனம்,synthetic; style=painted; layout=from_to; size=0.41; aug=dark; ocr=ok
+images/bus/syn_bus_00007.jpg,bus,,Route: 239; Destination: Ooty (ஊட்டி),239; ooty|ஊட்டி|udhagamandalam,synthetic; style=printed; layout=via; size=0.87; aug=none; ocr=ok
+images/bus/syn_bus_00008.jpg,bus,,Route: 304N; Destination: Egmore (எழும்பூர்),304n; egmore|எழும்பூர்,synthetic; style=painted; layout=via; tamil_only; size=0.67; aug=none; ocr=ok
+images/bus/syn_bus_00009.jpg,bus,,Route: 122M; Destination: Thirukanur (திருக்கனூர்),122m; thirukanur|திருக்கனூர்|thirukkanur,synthetic; style=led; layout=via; size=0.81; aug=none; ocr=ok
+images/bus/syn_bus_00010.jpg,bus,,Route: 178S; Destination: Kalitheerthalkuppam (கலிதீர்த்தாள்குப்பம்),178s; kalitheerthalkuppam|கலிதீர்த்தாள்குப்பம்,synthetic; style=painted; layout=dest; size=0.55; aug=none; ocr=ok
+images/bus/syn_bus_00011.jpg,bus,,Route: S189; Destination: Puducherry (புதுச்சேரி),s189; puducherry|புதுச்சேரி|pondicherry|pondy,synthetic; style=led; layout=from_to; tamil_only; size=0.76; aug=blur3; ocr=ok
+images/bus/syn_bus_00012.jpg,bus,,Route: 361D; Destination: Koyambedu (கோயம்பேடு),361d; koyambedu|கோயம்பேடு|cmbt,synthetic; style=led; layout=dest; tamil_only; size=0.76; aug=none; ocr=ok
+images/bus/syn_bus_00013.jpg,bus,,Route: 464E; Destination: Gorimedu (கோரிமேடு),464e; gorimedu|கோரிமேடு,synthetic; style=led; layout=dest; size=0.59; aug=dark; ocr=ok
+images/bus/syn_bus_00014.jpg,bus,,Route: 312C; Destination: Gorimedu (கோரிமேடு),312c; gorimedu|கோரிமேடு,synthetic; style=painted; layout=dest; size=0.76; aug=motion; ocr=ok
+images/bus/syn_bus_00015.jpg,bus,,Route: D209; Destination: Kumbakonam (கும்பகோணம்),d209; kumbakonam|கும்பகோணம்,synthetic; style=led; layout=from_to; size=0.75; aug=glare; ocr=ok
+images/bus/syn_bus_00016.jpg,bus,,Route: 3D; Destination: Erode (ஈரோடு),3d; erode|ஈரோடு,synthetic; style=printed; layout=via; tamil_only; size=0.80; aug=dark; ocr=ok
+images/bus/syn_bus_00017.jpg,bus,,Route: S255; Destination: Tirukoilur (திருக்கோவிலூர்),s255; tirukoilur|திருக்கோவிலூர்|thirukovilur,synthetic; style=painted; layout=from_to; tamil_only; size=0.61; aug=motion+dark; ocr=ok
+images/bus/syn_bus_00018.jpg,bus,,Route: 146E; Destination: Tindivanam (திண்டிவனம்),146e; tindivanam|திண்டிவனம்,synthetic; style=led; layout=via; size=0.68; aug=glare; ocr=ok
+images/bus/syn_bus_00019.jpg,bus,,Route: D566; Destination: Trichy (திருச்சி),d566; trichy|திருச்சி|tiruchirappalli|tiruchi,synthetic; style=printed; layout=from_to; size=0.73; aug=dark+finger; ocr=ok
+images/bus/syn_bus_00020.jpg,bus,,Route: 458C; Destination: Kumbakonam (கும்பகோணம்),458c; kumbakonam|கும்பகோணம்,synthetic; style=printed; layout=dest; size=0.85; aug=motion; ocr=ok
+images/bus/syn_bus_00021.jpg,bus,,Route: 560N; Destination: Thiruvanmiyur (திருவான்மியூர்),560n; thiruvanmiyur|திருவான்மியூர்,synthetic; style=painted; layout=via; size=0.61; aug=blur3+glare; ocr=ok
+images/bus/syn_bus_00022.jpg,bus,,Route: 72X; Destination: Mamallapuram (மாமல்லபுரம்),72x; mamallapuram|மாமல்லபுரம்|mahabalipuram,synthetic; style=painted; layout=dest; size=0.36; aug=dark+finger; ocr=ok
+images/bus/syn_bus_00023.jpg,bus,,Route: 559X; Destination: Thirukanur (திருக்கனூர்),559x; thirukanur|திருக்கனூர்|thirukkanur,synthetic; style=printed; layout=via; tamil_only; size=0.83; aug=blur5; ocr=ok
+images/bus/syn_bus_00024.jpg,bus,,Route: 474N; Destination: Nagapattinam (நாகப்பட்டினம்),474n; nagapattinam|நாகப்பட்டினம்,synthetic; style=painted; layout=from_to; size=0.47; aug=none; ocr=ok
+images/bus/syn_bus_00025.jpg,bus,,Route: 307C; Destination: Chidambaram (சிதம்பரம்),307c; chidambaram|சிதம்பரம்,synthetic; style=led; layout=from_to; tamil_only; size=0.84; aug=blur5+dark; ocr=ok
+images/bus/syn_bus_00026.jpg,bus,,Route: M574; Destination: Tirunelveli (திருநெல்வேலி),m574; tirunelveli|திருநெல்வேலி,synthetic; style=painted; layout=via; size=0.51; aug=blur3+motion+dark; ocr=ok
+images/bus/syn_bus_00027.jpg,bus,,Route: 312E; Destination: Chromepet (குரோம்பேட்டை),312e; chromepet|குரோம்பேட்டை,synthetic; style=led; layout=dest; size=0.83; aug=blur5; ocr=ok
+images/bus/syn_bus_00028.jpg,bus,,Route: 106; Destination: Bengaluru (பெங்களூரு),106; bengaluru|பெங்களூரு|bangalore,synthetic; style=printed; layout=dest; size=0.73; aug=none; ocr=ok
+images/bus/syn_bus_00029.jpg,bus,,Route: 367B; Destination: Virudhachalam (விருத்தாசலம்),367b; virudhachalam|விருத்தாசலம்|vriddhachalam,synthetic; style=painted; layout=from_to; tamil_only; size=0.68; aug=none; ocr=ok
+images/bus/syn_bus_00030.jpg,bus,,Route: 316M; Destination: Dharmapuri (தர்மபுரி),316m; dharmapuri|தர்மபுரி,synthetic; style=led; layout=from_to; size=0.61; aug=motion; ocr=ok
+images/bus/syn_bus_00031.jpg,bus,,Route: 439A; Destination: Egmore (எழும்பூர்),439a; egmore|எழும்பூர்,synthetic; style=painted; layout=from_to; size=0.74; aug=none; ocr=ok
+images/bus/syn_bus_00032.jpg,bus,,Route: 4X; Destination: Gorimedu (கோரிமேடு),4x; gorimedu|கோரிமேடு,synthetic; style=led; layout=from_to; size=0.47; aug=none; ocr=ok
+images/bus/syn_bus_00033.jpg,bus,,Route: 122; Destination: Nagapattinam (நாகப்பட்டினம்),122; nagapattinam|நாகப்பட்டினம்,synthetic; style=led; layout=from_to; size=0.33; aug=glare; ocr=miss
+images/bus/syn_bus_00034.jpg,bus,,Route: 572G; Destination: Tirukoilur (திருக்கோவிலூர்),572g; tirukoilur|திருக்கோவிலூர்|thirukovilur,synthetic; style=printed; layout=via; size=0.74; aug=dark; ocr=ok
+images/bus/syn_bus_00035.jpg,bus,,Route: 531C; Destination: Kumbakonam (கும்பகோணம்),531c; kumbakonam|கும்பகோணம்,synthetic; style=led; layout=from_to; size=0.62; aug=none; ocr=ok
+images/bus/syn_bus_00036.jpg,bus,,Route: D428; Destination: Tindivanam (திண்டிவனம்),d428; tindivanam|திண்டிவனம்,synthetic; style=painted; layout=from_to; size=0.79; aug=glare; ocr=ok
+images/bus/syn_bus_00037.jpg,bus,,Route: M186; Destination: Kodaikanal (கொடைக்கானல்),m186; kodaikanal|கொடைக்கானல்,synthetic; style=painted; layout=from_to; size=0.61; aug=blur3+dark; ocr=ok
+images/bus/syn_bus_00038.jpg,bus,,Route: 460; Destination: T. Nagar (தி.நகர்),460; t. nagar|தி.நகர்|t nagar|thyagaraya nagar,synthetic; style=led; layout=via; size=0.84; aug=none; ocr=ok
+images/bus/syn_bus_00039.jpg,bus,,Route: 49; Destination: Namakkal (நாமக்கல்),49; namakkal|நாமக்கல்,synthetic; style=painted; layout=via; size=0.89; aug=none; ocr=ok
+images/bus/syn_bus_00040.jpg,bus,,Route: 481; Destination: Velankanni (வேளாங்கண்ணி),481; velankanni|வேளாங்கண்ணி,synthetic; style=printed; layout=via; size=0.53; aug=blur3; ocr=ok
+images/bus/syn_bus_00041.jpg,bus,,Route: 592C; Destination: Bahour (பாகூர்),592c; bahour|பாகூர்|bahur,synthetic; style=painted; layout=from_to; size=0.57; aug=motion+dark; ocr=miss
+images/bus/syn_bus_00042.jpg,bus,,Route: 12A; Destination: Guindy (கிண்டி),12a; guindy|கிண்டி,synthetic; style=led; layout=from_to; size=0.50; aug=none; ocr=miss
+images/bus/syn_bus_00043.jpg,bus,,Route: D133; Destination: Vadapalani (வடபழனி),d133; vadapalani|வடபழனி,synthetic; style=led; layout=dest; tamil_only; size=0.31; aug=blur5; ocr=ok
+images/bus/syn_bus_00044.jpg,bus,,Route: 254A; Destination: Kanchipuram (காஞ்சிபுரம்),254a; kanchipuram|காஞ்சிபுரம்|kancheepuram,synthetic; style=painted; layout=from_to; size=0.66; aug=none; ocr=ok
+images/bus/syn_bus_00045.jpg,bus,,Route: 203E; Destination: Ramanathapuram (ராமநாதபுரம்),203e; ramanathapuram|ராமநாதபுரம்,synthetic; style=painted; layout=dest; size=0.36; aug=motion; ocr=miss
+images/bus/syn_bus_00046.jpg,bus,,Route: 111; Destination: Pallavaram (பல்லாவரம்),111; pallavaram|பல்லாவரம்,synthetic; style=led; layout=via; size=0.69; aug=blur7+dark; ocr=ok
+images/bus/syn_bus_00047.jpg,bus,,Route: 471G; Destination: Namakkal (நாமக்கல்),471g; namakkal|நாமக்கல்,synthetic; style=painted; layout=from_to; size=0.30; aug=none; ocr=ok
+images/bus/syn_bus_00048.jpg,bus,,Route: 150; Destination: Adyar (அடையாறு),150; adyar|அடையாறு,synthetic; style=led; layout=from_to; size=0.74; aug=none; ocr=ok
+images/bus/syn_bus_00049.jpg,bus,,Route: 466K; Destination: Mylapore (மயிலாப்பூர்),466k; mylapore|மயிலாப்பூர்,synthetic; style=led; layout=dest; size=0.44; aug=none; ocr=ok
+images/bus/syn_bus_00050.jpg,bus,,Route: S531; Destination: Chengalpattu (செங்கல்பட்டு),s531; chengalpattu|செங்கல்பட்டு|chengalpet,synthetic; style=led; layout=dest; size=0.51; aug=blur3+motion; ocr=ok
+images/bus/syn_bus_00051.jpg,bus,,Route: 521D; Destination: Chengalpattu (செங்கல்பட்டு),521d; chengalpattu|செங்கல்பட்டு|chengalpet,synthetic; style=printed; layout=from_to; tamil_only; size=0.45; aug=dark; ocr=ok
+images/bus/syn_bus_00052.jpg,bus,,Route: 326D; Destination: Thanjavur (தஞ்சாவூர்),326d; thanjavur|தஞ்சாவூர்|tanjore,synthetic; style=printed; layout=dest; size=0.40; aug=none; ocr=ok
+images/bus/syn_bus_00053.jpg,bus,,Route: 390B; Destination: Tirunelveli (திருநெல்வேலி),390b; tirunelveli|திருநெல்வேலி,synthetic; style=painted; layout=dest; size=0.38; aug=none; ocr=ok
+images/bus/syn_bus_00054.jpg,bus,,Route: 233; Destination: Salem (சேலம்),233; salem|சேலம்,synthetic; style=led; layout=dest; size=0.77; aug=blur7+dark; ocr=ok
+images/bus/syn_bus_00055.jpg,bus,,Route: 33B; Destination: Virudhachalam (விருத்தாசலம்),33b; virudhachalam|விருத்தாசலம்|vriddhachalam,synthetic; style=painted; layout=dest; size=0.49; aug=dark; ocr=ok
+images/bus/syn_bus_00056.jpg,bus,,Route: 380C; Destination: Kodaikanal (கொடைக்கானல்),380c; kodaikanal|கொடைக்கானல்,synthetic; style=printed; layout=dest; size=0.86; aug=blur3+dark+glare; ocr=ok
+images/bus/syn_bus_00057.jpg,bus,,Route: 185X; Destination: Chromepet (குரோம்பேட்டை),185x; chromepet|குரோம்பேட்டை,synthetic; style=painted; layout=dest; size=0.67; aug=dark; ocr=ok
+images/bus/syn_bus_00058.jpg,bus,,Route: 58N; Destination: Ooty (ஊட்டி),58n; ooty|ஊட்டி|udhagamandalam,synthetic; style=painted; layout=via; size=0.44; aug=none; ocr=ok
+images/bus/syn_bus_00059.jpg,bus,,Route: M349; Destination: Egmore (எழும்பூர்),m349; egmore|எழும்பூர்,synthetic; style=painted; layout=from_to; size=0.84; aug=glare; ocr=ok
+images/bus/syn_bus_00060.jpg,bus,,Route: 45N; Destination: Guindy (கிண்டி),45n; guindy|கிண்டி,synthetic; style=painted; layout=from_to; size=0.44; aug=none; ocr=ok
+images/bus/syn_bus_00061.jpg,bus,,Route: D309; Destination: Pudukkottai (புதுக்கோட்டை),d309; pudukkottai|புதுக்கோட்டை,synthetic; style=led; layout=via; size=0.36; aug=none; ocr=ok
+images/bus/syn_bus_00062.jpg,bus,,Route: 206X; Destination: Red Hills (செங்குன்றம்),206x; red hills|செங்குன்றம்|sengundram,synthetic; style=painted; layout=from_to; size=0.35; aug=none; ocr=ok
+images/bus/syn_bus_00063.jpg,bus,,Route: 182X; Destination: Red Hills (செங்குன்றம்),182x; red hills|செங்குன்றம்|sengundram,synthetic; style=printed; layout=via; size=0.63; aug=none; ocr=ok
+images/bus/syn_bus_00064.jpg,bus,,Route: 155G; Destination: Vellore (வேலூர்),155g; vellore|வேலூர்,synthetic; style=led; layout=from_to; size=0.74; aug=none; ocr=ok
+images/bus/syn_bus_00065.jpg,bus,,Route: 513B; Destination: Lawspet (லாஸ்பேட்டை),513b; lawspet|லாஸ்பேட்டை,synthetic; style=printed; layout=from_to; size=0.70; aug=dark; ocr=ok
+images/bus/syn_bus_00066.jpg,bus,,Route: D34; Destination: Kumbakonam (கும்பகோணம்),d34; kumbakonam|கும்பகோணம்,synthetic; style=painted; layout=via; size=0.45; aug=none; ocr=ok
+images/bus/syn_bus_00067.jpg,bus,,Route: 519A; Destination: Mamallapuram (மாமல்லபுரம்),519a; mamallapuram|மாமல்லபுரம்|mahabalipuram,synthetic; style=printed; layout=dest; size=0.72; aug=dark; ocr=ok
+images/bus/syn_bus_00068.jpg,bus,,Route: 468S; Destination: Karaikal (காரைக்கால்),468s; karaikal|காரைக்கால்,synthetic; style=painted; layout=via; size=0.70; aug=dark; ocr=ok
+images/bus/syn_bus_00069.jpg,bus,,Route: 585K; Destination: Poonamallee (பூந்தமல்லி),585k; poonamallee|பூந்தமல்லி,synthetic; style=led; layout=via; size=0.46; aug=motion; ocr=ok
+images/bus/syn_bus_00070.jpg,bus,,Route: 160; Destination: Kanyakumari (கன்னியாகுமரி),160; kanyakumari|கன்னியாகுமரி,synthetic; style=led; layout=dest; tamil_only; size=0.56; aug=none; ocr=ok
+images/bus/syn_bus_00071.jpg,bus,,Route: 118C; Destination: Tirunelveli (திருநெல்வேலி),118c; tirunelveli|திருநெல்வேலி,synthetic; style=painted; layout=from_to; size=0.45; aug=glare; ocr=ok
+images/bus/syn_bus_00072.jpg,bus,,Route: 22; Destination: Tindivanam (திண்டிவனம்),22; tindivanam|திண்டிவனம்,synthetic; style=led; layout=dest; size=0.72; aug=none; ocr=ok
+images/bus/syn_bus_00073.jpg,bus,,Route: 299; Destination: Virudhachalam (விருத்தாசலம்),299; virudhachalam|விருத்தாசலம்|vriddhachalam,synthetic; style=led; layout=via; size=0.61; aug=none; ocr=ok
+images/bus/syn_bus_00074.jpg,bus,,Route: M593; Destination: Ariyankuppam (அரியாங்குப்பம்),m593; ariyankuppam|அரியாங்குப்பம்,synthetic; style=printed; layout=dest; size=0.79; aug=none; ocr=ok
+images/bus/syn_bus_00075.jpg,bus,,Route: 523; Destination: Nagapattinam (நாகப்பட்டினம்),523; nagapattinam|நாகப்பட்டினம்,synthetic; style=printed; layout=dest; size=0.68; aug=none; ocr=ok
+images/bus/syn_bus_00076.jpg,bus,,Route: 553X; Destination: Ooty (ஊட்டி),553x; ooty|ஊட்டி|udhagamandalam,synthetic; style=printed; layout=from_to; size=0.64; aug=blur7+motion+glare; ocr=ok
+images/bus/syn_bus_00077.jpg,bus,,Route: 122S; Destination: Koyambedu (கோயம்பேடு),122s; koyambedu|கோயம்பேடு|cmbt,synthetic; style=printed; layout=from_to; size=0.74; aug=blur3+dark; ocr=ok
+images/bus/syn_bus_00078.jpg,bus,,Route: 367M; Destination: Neyveli (நெய்வேலி),367m; neyveli|நெய்வேலி,synthetic; style=printed; layout=dest; size=0.38; aug=none; ocr=ok
+images/bus/syn_bus_00079.jpg,bus,,Route: 482N; Destination: Vadapalani (வடபழனி),482n; vadapalani|வடபழனி,synthetic; style=painted; layout=from_to; size=0.70; aug=dark; ocr=ok
+images/bus/syn_bus_00080.jpg,bus,,Route: 286E; Destination: Neyveli (நெய்வேலி),286e; neyveli|நெய்வேலி,synthetic; style=printed; layout=dest; size=0.39; aug=none; ocr=ok
+images/bus/syn_bus_00081.jpg,bus,,Route: 544M; Destination: Chengalpattu (செங்கல்பட்டு),544m; chengalpattu|செங்கல்பட்டு|chengalpet,synthetic; style=printed; layout=via; size=0.40; aug=none; ocr=ok
+images/bus/syn_bus_00082.jpg,bus,,Route: M308; Destination: Auroville (ஆரோவில்),m308; auroville|ஆரோவில்,synthetic; style=printed; layout=from_to; size=0.31; aug=none; ocr=ok
+images/bus/syn_bus_00083.jpg,bus,,Route: 266N; Destination: Salem (சேலம்),266n; salem|சேலம்,synthetic; style=printed; layout=via; size=0.34; aug=motion+dark; ocr=ok
+images/bus/syn_bus_00084.jpg,bus,,Route: 90; Destination: Guindy (கிண்டி),90; guindy|கிண்டி,synthetic; style=painted; layout=dest; tamil_only; size=0.57; aug=none; ocr=ok
+images/bus/syn_bus_00085.jpg,bus,,Route: 529G; Destination: Mamallapuram (மாமல்லபுரம்),529g; mamallapuram|மாமல்லபுரம்|mahabalipuram,synthetic; style=painted; layout=dest; size=0.78; aug=glare+finger; ocr=ok
+images/bus/syn_bus_00086.jpg,bus,,Route: 74N; Destination: Coimbatore (கோயம்புத்தூர்),74n; coimbatore|கோயம்புத்தூர்|kovai,synthetic; style=painted; layout=from_to; size=0.61; aug=none; ocr=ok
+images/bus/syn_bus_00087.jpg,bus,,Route: 450; Destination: T. Nagar (தி.நகர்),450; t. nagar|தி.நகர்|t nagar|thyagaraya nagar,synthetic; style=led; layout=via; tamil_only; size=0.71; aug=none; ocr=ok
+images/bus/syn_bus_00088.jpg,bus,,Route: 587X; Destination: Perambur (பெரம்பூர்),587x; perambur|பெரம்பூர்,synthetic; style=painted; layout=dest; tamil_only; size=0.34; aug=none; ocr=ok
+images/bus/syn_bus_00089.jpg,bus,,Route: 526N; Destination: Kelambakkam (கேளம்பாக்கம்),526n; kelambakkam|கேளம்பாக்கம்,synthetic; style=printed; layout=from_to; size=0.57; aug=dark; ocr=ok
+images/bus/syn_bus_00090.jpg,bus,,Route: S559; Destination: Madurai (மதுரை),s559; madurai|மதுரை,synthetic; style=led; layout=via; size=0.68; aug=blur3+glare+finger; ocr=ok
+images/bus/syn_bus_00091.jpg,bus,,Route: 508A; Destination: Ambattur (அம்பத்தூர்),508a; ambattur|அம்பத்தூர்,synthetic; style=printed; layout=via; size=0.88; aug=glare; ocr=ok
+images/bus/syn_bus_00092.jpg,bus,,Route: 428; Destination: Chidambaram (சிதம்பரம்),428; chidambaram|சிதம்பரம்,synthetic; style=led; layout=from_to; size=0.81; aug=dark; ocr=ok
+images/bus/syn_bus_00093.jpg,bus,,Route: 166D; Destination: Ooty (ஊட்டி),166d; ooty|ஊட்டி|udhagamandalam,synthetic; style=led; layout=dest; size=0.62; aug=blur7; ocr=ok
+images/bus/syn_bus_00094.jpg,bus,,Route: M277; Destination: Cuddalore (கடலூர்),m277; cuddalore|கடலூர்,synthetic; style=led; layout=dest; size=0.33; aug=blur5; ocr=ok
+images/bus/syn_bus_00095.jpg,bus,,Route: 417X; Destination: Chromepet (குரோம்பேட்டை),417x; chromepet|குரோம்பேட்டை,synthetic; style=printed; layout=from_to; size=0.46; aug=motion+dark; ocr=ok
+images/bus/syn_bus_00096.jpg,bus,,Route: 518S; Destination: Tiruvannamalai (திருவண்ணாமலை),518s; tiruvannamalai|திருவண்ணாமலை|thiruvannamalai,synthetic; style=printed; layout=dest; tamil_only; size=0.32; aug=none; ocr=ok
+images/bus/syn_bus_00097.jpg,bus,,Route: 203C; Destination: Tirupati (திருப்பதி),203c; tirupati|திருப்பதி,synthetic; style=led; layout=dest; size=0.79; aug=blur5+motion+finger; ocr=ok
+images/bus/syn_bus_00098.jpg,bus,,Route: 272N; Destination: Velachery (வேளச்சேரி),272n; velachery|வேளச்சேரி,synthetic; style=led; layout=dest; size=0.64; aug=blur5+dark; ocr=ok
+images/bus/syn_bus_00099.jpg,bus,,Route: 420K; Destination: Mamallapuram (மாமல்லபுரம்),420k; mamallapuram|மாமல்லபுரம்|mahabalipuram,synthetic; style=painted; layout=from_to; tamil_only; size=0.56; aug=blur7+motion+dark; ocr=ok
+images/bus/syn_bus_00100.jpg,bus,,Route: 390N; Destination: Tiruvannamalai (திருவண்ணாமலை),390n; tiruvannamalai|திருவண்ணாமலை|thiruvannamalai,synthetic; style=painted; layout=from_to; size=0.81; aug=motion+dark; ocr=ok
+images/bus/syn_bus_00101.jpg,bus,,Route: 432; Destination: Perambur (பெரம்பூர்),432; perambur|பெரம்பூர்,synthetic; style=led; layout=from_to; size=0.37; aug=none; ocr=ok
+images/bus/syn_bus_00102.jpg,bus,,Route: 397E; Destination: Guindy (கிண்டி),397e; guindy|கிண்டி,synthetic; style=led; layout=dest; size=0.38; aug=none; ocr=ok
+images/bus/syn_bus_00103.jpg,bus,,Route: D225; Destination: Neyveli (நெய்வேலி),d225; neyveli|நெய்வேலி,synthetic; style=led; layout=from_to; tamil_only; size=0.89; aug=blur3; ocr=ok
+images/bus/syn_bus_00104.jpg,bus,,Route: D220; Destination: Red Hills (செங்குன்றம்),d220; red hills|செங்குன்றம்|sengundram,synthetic; style=printed; layout=via; size=0.83; aug=none; ocr=ok
+images/bus/syn_bus_00105.jpg,bus,,Route: D505; Destination: Thoothukudi (தூத்துக்குடி),d505; thoothukudi|தூத்துக்குடி|tuticorin,synthetic; style=painted; layout=from_to; size=0.44; aug=dark; ocr=ok
+images/bus/syn_bus_00106.jpg,bus,,Route: D510; Destination: Thiruvottiyur (திருவொற்றியூர்),d510; thiruvottiyur|திருவொற்றியூர்,synthetic; style=led; layout=from_to; size=0.90; aug=none; ocr=ok
+images/bus/syn_bus_00107.jpg,bus,,Route: 576X; Destination: Velachery (வேளச்சேரி),576x; velachery|வேளச்சேரி,synthetic; style=led; layout=dest; size=0.59; aug=none; ocr=ok
+images/bus/syn_bus_00108.jpg,bus,,Route: 183D; Destination: Tindivanam (திண்டிவனம்),183d; tindivanam|திண்டிவனம்,synthetic; style=led; layout=via; size=0.35; aug=blur7; ocr=ok
+images/bus/syn_bus_00109.jpg,bus,,Route: 93B; Destination: Kumbakonam (கும்பகோணம்),93b; kumbakonam|கும்பகோணம்,synthetic; style=painted; layout=dest; size=0.69; aug=none; ocr=ok
+images/bus/syn_bus_00110.jpg,bus,,Route: S384; Destination: Neyveli (நெய்வேலி),s384; neyveli|நெய்வேலி,synthetic; style=printed; layout=via; size=0.76; aug=blur5+dark; ocr=ok
+images/bus/syn_bus_00111.jpg,bus,,Route: 582S; Destination: Anna Nagar (அண்ணா நகர்),582s; anna nagar|அண்ணா நகர்,synthetic; style=led; layout=via; tamil_only; size=0.79; aug=motion; ocr=ok
+images/bus/syn_bus_00112.jpg,bus,,Route: 540K; Destination: Red Hills (செங்குன்றம்),540k; red hills|செங்குன்றம்|sengundram,synthetic; style=led; layout=via; size=0.42; aug=blur3+motion; ocr=ok
+images/bus/syn_bus_00113.jpg,bus,,Route: 225D; Destination: Nagapattinam (நாகப்பட்டினம்),225d; nagapattinam|நாகப்பட்டினம்,synthetic; style=led; layout=from_to; size=0.34; aug=none; ocr=ok
+images/bus/syn_bus_00114.jpg,bus,,Route: 106K; Destination: Villupuram (விழுப்புரம்),106k; villupuram|விழுப்புரம்|viluppuram,synthetic; style=led; layout=dest; size=0.54; aug=dark+glare; ocr=ok
+images/bus/syn_bus_00115.jpg,bus,,Route: 106; Destination: Kilambakkam (கிளாம்பாக்கம்),106; kilambakkam|கிளாம்பாக்கம்,synthetic; style=painted; layout=from_to; size=0.90; aug=dark; ocr=ok
+images/bus/syn_bus_00116.jpg,bus,,Route: 454A; Destination: Trichy (திருச்சி),454a; trichy|திருச்சி|tiruchirappalli|tiruchi,synthetic; style=led; layout=from_to; size=0.45; aug=motion+finger; ocr=miss
+images/bus/syn_bus_00117.jpg,bus,,Route: 233; Destination: Thoothukudi (தூத்துக்குடி),233; thoothukudi|தூத்துக்குடி|tuticorin,synthetic; style=painted; layout=via; size=0.68; aug=none; ocr=ok
+images/bus/syn_bus_00118.jpg,bus,,Route: 73C; Destination: Mayiladuthurai (மயிலாடுதுறை),73c; mayiladuthurai|மயிலாடுதுறை,synthetic; style=painted; layout=dest; size=0.87; aug=none; ocr=ok
+images/bus/syn_bus_00119.jpg,bus,,Route: 11; Destination: Tirunelveli (திருநெல்வேலி),11; tirunelveli|திருநெல்வேலி,synthetic; style=led; layout=dest; size=0.58; aug=motion+dark; ocr=miss
+images/bus/syn_bus_00120.jpg,bus,,Route: D88; Destination: Kanchipuram (காஞ்சிபுரம்),d88; kanchipuram|காஞ்சிபுரம்|kancheepuram,synthetic; style=led; layout=dest; size=0.65; aug=blur3+glare+finger; ocr=ok
+images/bus/syn_bus_00121.jpg,bus,,Route: 108N; Destination: Muthialpet (முத்தியால்பேட்டை),108n; muthialpet|முத்தியால்பேட்டை,synthetic; style=led; layout=dest; size=0.77; aug=motion+glare; ocr=ok
+images/bus/syn_bus_00122.jpg,bus,,Route: D374; Destination: Ramanathapuram (ராமநாதபுரம்),d374; ramanathapuram|ராமநாதபுரம்,synthetic; style=printed; layout=via; size=0.87; aug=none; ocr=ok
+images/bus/syn_bus_00123.jpg,bus,,Route: 355; Destination: Tirupati (திருப்பதி),355; tirupati|திருப்பதி,synthetic; style=led; layout=via; size=0.35; aug=blur7; ocr=ok
+images/bus/syn_bus_00124.jpg,bus,,Route: 391S; Destination: Puducherry (புதுச்சேரி),391s; puducherry|புதுச்சேரி|pondicherry|pondy,synthetic; style=painted; layout=via; size=0.70; aug=dark; ocr=ok
+images/bus/syn_bus_00125.jpg,bus,,Route: 335; Destination: Vellore (வேலூர்),335; vellore|வேலூர்,synthetic; style=painted; layout=via; size=0.77; aug=blur5+dark; ocr=ok
+images/bus/syn_bus_00126.jpg,bus,,Route: 470D; Destination: Vadapalani (வடபழனி),470d; vadapalani|வடபழனி,synthetic; style=led; layout=dest; size=0.50; aug=blur7; ocr=ok
+images/bus/syn_bus_00127.jpg,bus,,Route: 12X; Destination: Thanjavur (தஞ்சாவூர்),12x; thanjavur|தஞ்சாவூர்|tanjore,synthetic; style=led; layout=via; size=0.30; aug=finger; ocr=ok
+images/bus/syn_bus_00128.jpg,bus,,Route: 595; Destination: Hosur (ஓசூர்),595; hosur|ஓசூர்,synthetic; style=painted; layout=dest; size=0.57; aug=motion+glare+finger; ocr=ok
+images/bus/syn_bus_00129.jpg,bus,,Route: 61N; Destination: Vadapalani (வடபழனி),61n; vadapalani|வடபழனி,synthetic; style=printed; layout=via; size=0.79; aug=none; ocr=ok
+images/bus/syn_bus_00130.jpg,bus,,Route: 222G; Destination: Thiruvarur (திருவாரூர்),222g; thiruvarur|திருவாரூர்|tiruvarur,synthetic; style=printed; layout=dest; size=0.70; aug=glare; ocr=ok
+images/bus/syn_bus_00131.jpg,bus,,Route: D63; Destination: Bahour (பாகூர்),d63; bahour|பாகூர்|bahur,synthetic; style=printed; layout=from_to; size=0.38; aug=none; ocr=ok
+images/bus/syn_bus_00132.jpg,bus,,Route: 452C; Destination: Bengaluru (பெங்களூரு),452c; bengaluru|பெங்களூரு|bangalore,synthetic; style=printed; layout=from_to; size=0.81; aug=dark; ocr=ok
+images/bus/syn_bus_00133.jpg,bus,,Route: S265; Destination: Dharmapuri (தர்மபுரி),s265; dharmapuri|தர்மபுரி,synthetic; style=painted; layout=via; size=0.61; aug=blur3+motion; ocr=ok
+images/bus/syn_bus_00134.jpg,bus,,Route: 13M; Destination: Nagapattinam (நாகப்பட்டினம்),13m; nagapattinam|நாகப்பட்டினம்,synthetic; style=led; layout=dest; tamil_only; size=0.65; aug=none; ocr=ok
+images/bus/syn_bus_00135.jpg,bus,,Route: 220B; Destination: Neyveli (நெய்வேலி),220b; neyveli|நெய்வேலி,synthetic; style=printed; layout=dest; size=0.53; aug=blur5; ocr=ok
+images/bus/syn_bus_00136.jpg,bus,,Route: 303X; Destination: Kanchipuram (காஞ்சிபுரம்),303x; kanchipuram|காஞ்சிபுரம்|kancheepuram,synthetic; style=led; layout=via; size=0.78; aug=blur7; ocr=ok
+images/bus/syn_bus_00137.jpg,bus,,Route: S18; Destination: Krishnagiri (கிருஷ்ணகிரி),s18; krishnagiri|கிருஷ்ணகிரி,synthetic; style=led; layout=from_to; size=0.76; aug=none; ocr=ok
+images/bus/syn_bus_00138.jpg,bus,,Route: 230; Destination: Perambur (பெரம்பூர்),230; perambur|பெரம்பூர்,synthetic; style=painted; layout=via; size=0.56; aug=glare; ocr=ok
+images/bus/syn_bus_00139.jpg,bus,,Route: D421; Destination: Namakkal (நாமக்கல்),d421; namakkal|நாமக்கல்,synthetic; style=printed; layout=via; size=0.67; aug=blur3+glare; ocr=ok
+images/bus/syn_bus_00140.jpg,bus,,Route: 57N; Destination: Kelambakkam (கேளம்பாக்கம்),57n; kelambakkam|கேளம்பாக்கம்,synthetic; style=led; layout=from_to; size=0.40; aug=none; ocr=ok
+images/bus/syn_bus_00141.jpg,bus,,Route: 65; Destination: Uzhavarkarai (உழவர்கரை),65; uzhavarkarai|உழவர்கரை,synthetic; style=led; layout=from_to; size=0.73; aug=none; ocr=ok
+images/bus/syn_bus_00142.jpg,bus,,Route: 138; Destination: Madurai (மதுரை),138; madurai|மதுரை,synthetic; style=painted; layout=from_to; size=0.31; aug=blur3; ocr=ok
+images/bus/syn_bus_00143.jpg,bus,,Route: S161; Destination: Mamallapuram (மாமல்லபுரம்),s161; mamallapuram|மாமல்லபுரம்|mahabalipuram,synthetic; style=painted; layout=dest; size=0.57; aug=dark; ocr=ok
+images/bus/syn_bus_00144.jpg,bus,,Route: 371C; Destination: Madhavaram (மாதவரம்),371c; madhavaram|மாதவரம்,synthetic; style=led; layout=via; size=0.82; aug=none; ocr=ok
+images/bus/syn_bus_00145.jpg,bus,,Route: 100; Destination: Vadapalani (வடபழனி),100; vadapalani|வடபழனி,synthetic; style=painted; layout=from_to; size=0.33; aug=none; ocr=ok
+images/bus/syn_bus_00146.jpg,bus,,Route: 172C; Destination: Chromepet (குரோம்பேட்டை),172c; chromepet|குரோம்பேட்டை,synthetic; style=painted; layout=from_to; tamil_only; size=0.88; aug=none; ocr=ok
+images/bus/syn_bus_00147.jpg,bus,,Route: 145A; Destination: Chromepet (குரோம்பேட்டை),145a; chromepet|குரோம்பேட்டை,synthetic; style=led; layout=from_to; size=0.38; aug=glare; ocr=ok
+images/bus/syn_bus_00148.jpg,bus,,Route: 1; Destination: Kanchipuram (காஞ்சிபுரம்),1; kanchipuram|காஞ்சிபுரம்|kancheepuram,synthetic; style=printed; layout=from_to; size=0.42; aug=glare; ocr=ok
+images/bus/syn_bus_00149.jpg,bus,,Route: 583E; Destination: Adyar (அடையாறு),583e; adyar|அடையாறு,synthetic; style=led; layout=dest; size=0.66; aug=blur5; ocr=ok
+images/bus/syn_bus_00150.jpg,bus,,Route: D452; Destination: Karur (கரூர்),d452; karur|கரூர்,synthetic; style=printed; layout=from_to; tamil_only; size=0.41; aug=none; ocr=ok
+images/bus/syn_bus_00151.jpg,bus,,Route: 384X; Destination: Kelambakkam (கேளம்பாக்கம்),384x; kelambakkam|கேளம்பாக்கம்,synthetic; style=painted; layout=via; tamil_only; size=0.63; aug=dark+glare; ocr=ok
+images/bus/syn_bus_00152.jpg,bus,,Route: D73; Destination: Vellore (வேலூர்),d73; vellore|வேலூர்,synthetic; style=painted; layout=dest; size=0.51; aug=dark; ocr=ok
+images/bus/syn_bus_00153.jpg,bus,,Route: D546; Destination: Adyar (அடையாறு),d546; adyar|அடையாறு,synthetic; style=led; layout=dest; tamil_only; size=0.56; aug=dark; ocr=ok
+images/bus/syn_bus_00154.jpg,bus,,Route: 186G; Destination: Thirukanur (திருக்கனூர்),186g; thirukanur|திருக்கனூர்|thirukkanur,synthetic; style=led; layout=from_to; size=0.78; aug=glare; ocr=ok
+images/bus/syn_bus_00155.jpg,bus,,Route: 84M; Destination: Pallavaram (பல்லாவரம்),84m; pallavaram|பல்லாவரம்,synthetic; style=led; layout=dest; size=0.57; aug=dark; ocr=ok
+images/bus/syn_bus_00156.jpg,bus,,Route: 154; Destination: Panruti (பண்ருட்டி),154; panruti|பண்ருட்டி,synthetic; style=printed; layout=dest; size=0.84; aug=motion; ocr=ok
+images/bus/syn_bus_00157.jpg,bus,,Route: D365; Destination: Vellore (வேலூர்),d365; vellore|வேலூர்,synthetic; style=painted; layout=from_to; size=0.44; aug=none; ocr=ok
+images/bus/syn_bus_00158.jpg,bus,,Route: 544G; Destination: Kanchipuram (காஞ்சிபுரம்),544g; kanchipuram|காஞ்சிபுரம்|kancheepuram,synthetic; style=led; layout=via; size=0.59; aug=blur5+dark; ocr=miss
+images/bus/syn_bus_00159.jpg,bus,,Route: S83; Destination: Mylapore (மயிலாப்பூர்),s83; mylapore|மயிலாப்பூர்,synthetic; style=led; layout=dest; size=0.37; aug=glare; ocr=ok
+images/bus/syn_bus_00160.jpg,bus,,Route: 138; Destination: Salem (சேலம்),138; salem|சேலம்,synthetic; style=printed; layout=dest; size=0.44; aug=none; ocr=ok
+images/bus/syn_bus_00161.jpg,bus,,Route: 450S; Destination: Rameswaram (ராமேஸ்வரம்),450s; rameswaram|ராமேஸ்வரம்,synthetic; style=painted; layout=from_to; size=0.56; aug=none; ocr=ok
+images/bus/syn_bus_00162.jpg,bus,,Route: M530; Destination: Hosur (ஓசூர்),m530; hosur|ஓசூர்,synthetic; style=led; layout=from_to; size=0.81; aug=blur5+motion+glare+finger; ocr=ok
+images/bus/syn_bus_00163.jpg,bus,,Route: 461; Destination: Thiruvottiyur (திருவொற்றியூர்),461; thiruvottiyur|திருவொற்றியூர்,synthetic; style=led; layout=dest; size=0.48; aug=none; ocr=ok
+images/bus/syn_bus_00164.jpg,bus,,Route: 416; Destination: Anna Nagar (அண்ணா நகர்),416; anna nagar|அண்ணா நகர்,synthetic; style=painted; layout=dest; size=0.67; aug=blur5+dark; ocr=ok
+images/bus/syn_bus_00165.jpg,bus,,Route: 225N; Destination: Anna Nagar (அண்ணா நகர்),225n; anna nagar|அண்ணா நகர்,synthetic; style=printed; layout=dest; size=0.70; aug=motion+glare; ocr=ok
+images/bus/syn_bus_00166.jpg,bus,,Route: M314; Destination: Ulundurpet (உளுந்தூர்பேட்டை),m314; ulundurpet|உளுந்தூர்பேட்டை|ulundurpettai,synthetic; style=painted; layout=dest; size=0.79; aug=blur3+dark; ocr=ok
+images/bus/syn_bus_00167.jpg,bus,,Route: 250S; Destination: Chidambaram (சிதம்பரம்),250s; chidambaram|சிதம்பரம்,synthetic; style=painted; layout=dest; size=0.34; aug=none; ocr=ok
+images/bus/syn_bus_00168.jpg,bus,,Route: 1; Destination: Vellore (வேலூர்),1; vellore|வேலூர்,synthetic; style=painted; layout=from_to; size=0.77; aug=none; ocr=ok
+images/bus/syn_bus_00169.jpg,bus,,Route: 591K; Destination: Thoothukudi (தூத்துக்குடி),591k; thoothukudi|தூத்துக்குடி|tuticorin,synthetic; style=painted; layout=dest; size=0.87; aug=glare; ocr=ok
+images/bus/syn_bus_00170.jpg,bus,,Route: 497C; Destination: Auroville (ஆரோவில்),497c; auroville|ஆரோவில்,synthetic; style=painted; layout=from_to; size=0.57; aug=blur7; ocr=ok
+images/bus/syn_bus_00171.jpg,bus,,Route: D91; Destination: Tirupati (திருப்பதி),d91; tirupati|திருப்பதி,synthetic; style=led; layout=dest; size=0.65; aug=dark+glare; ocr=ok
+images/bus/syn_bus_00172.jpg,bus,,Route: 438X; Destination: Nagapattinam (நாகப்பட்டினம்),438x; nagapattinam|நாகப்பட்டினம்,synthetic; style=printed; layout=via; size=0.39; aug=none; ocr=ok
+images/bus/syn_bus_00173.jpg,bus,,Route: 189E; Destination: Salem (சேலம்),189e; salem|சேலம்,synthetic; style=painted; layout=from_to; size=0.31; aug=blur5; ocr=ok
+images/bus/syn_bus_00174.jpg,bus,,Route: 16M; Destination: Kumbakonam (கும்பகோணம்),16m; kumbakonam|கும்பகோணம்,synthetic; style=printed; layout=from_to; size=0.78; aug=dark; ocr=ok
+images/bus/syn_bus_00175.jpg,bus,,Route: 528B; Destination: Tindivanam (திண்டிவனம்),528b; tindivanam|திண்டிவனம்,synthetic; style=led; layout=dest; size=0.36; aug=none; ocr=ok
+images/bus/syn_bus_00176.jpg,bus,,Route: M406; Destination: Ulundurpet (உளுந்தூர்பேட்டை),m406; ulundurpet|உளுந்தூர்பேட்டை|ulundurpettai,synthetic; style=painted; layout=dest; size=0.66; aug=blur5+dark; ocr=ok
+images/bus/syn_bus_00177.jpg,bus,,Route: 398M; Destination: Saidapet (சைதாப்பேட்டை),398m; saidapet|சைதாப்பேட்டை,synthetic; style=painted; layout=from_to; size=0.37; aug=motion; ocr=miss
+images/bus/syn_bus_00178.jpg,bus,,Route: S27; Destination: Marakkanam (மரக்காணம்),s27; marakkanam|மரக்காணம்,synthetic; style=printed; layout=via; size=0.67; aug=none; ocr=ok
+images/bus/syn_bus_00179.jpg,bus,,Route: M556; Destination: Madurai (மதுரை),m556; madurai|மதுரை,synthetic; style=led; layout=via; size=0.68; aug=motion+glare; ocr=ok
+images/bus/syn_bus_00180.jpg,bus,,Route: 249C; Destination: Tirupati (திருப்பதி),249c; tirupati|திருப்பதி,synthetic; style=printed; layout=dest; size=0.68; aug=blur5; ocr=ok
+images/bus/syn_bus_00181.jpg,bus,,Route: 485D; Destination: Trichy (திருச்சி),485d; trichy|திருச்சி|tiruchirappalli|tiruchi,synthetic; style=painted; layout=dest; size=0.43; aug=none; ocr=ok
+images/bus/syn_bus_00182.jpg,bus,,Route: 494M; Destination: Tirupati (திருப்பதி),494m; tirupati|திருப்பதி,synthetic; style=painted; layout=from_to; size=0.48; aug=none; ocr=ok
+images/bus/syn_bus_00183.jpg,bus,,Route: 176N; Destination: Thiruvarur (திருவாரூர்),176n; thiruvarur|திருவாரூர்|tiruvarur,synthetic; style=painted; layout=dest; size=0.50; aug=dark; ocr=ok
+images/bus/syn_bus_00184.jpg,bus,,Route: 233X; Destination: Kallakurichi (கள்ளக்குறிச்சி),233x; kallakurichi|கள்ளக்குறிச்சி,synthetic; style=led; layout=from_to; size=0.41; aug=dark; ocr=miss
+images/bus/syn_bus_00185.jpg,bus,,Route: 186; Destination: Saidapet (சைதாப்பேட்டை),186; saidapet|சைதாப்பேட்டை,synthetic; style=led; layout=from_to; size=0.70; aug=none; ocr=ok
+images/bus/syn_bus_00186.jpg,bus,,Route: 394K; Destination: Panruti (பண்ருட்டி),394k; panruti|பண்ருட்டி,synthetic; style=printed; layout=dest; size=0.34; aug=none; ocr=ok
+images/bus/syn_bus_00187.jpg,bus,,Route: 3; Destination: Guindy (கிண்டி),3; guindy|கிண்டி,synthetic; style=printed; layout=from_to; tamil_only; size=0.58; aug=blur3+motion+glare; ocr=ok
+images/bus/syn_bus_00188.jpg,bus,,Route: 586C; Destination: Nagapattinam (நாகப்பட்டினம்),586c; nagapattinam|நாகப்பட்டினம்,synthetic; style=led; layout=dest; size=0.58; aug=glare; ocr=ok
+images/bus/syn_bus_00189.jpg,bus,,Route: 180; Destination: Panruti (பண்ருட்டி),180; panruti|பண்ருட்டி,synthetic; style=led; layout=via; size=0.84; aug=dark; ocr=ok
+images/bus/syn_bus_00190.jpg,bus,,Route: 36; Destination: Uzhavarkarai (உழவர்கரை),36; uzhavarkarai|உழவர்கரை,synthetic; style=led; layout=via; tamil_only; size=0.43; aug=finger; ocr=ok
+images/bus/syn_bus_00191.jpg,bus,,Route: 23X; Destination: Karur (கரூர்),23x; karur|கரூர்,synthetic; style=printed; layout=via; size=0.83; aug=none; ocr=ok
+images/bus/syn_bus_00192.jpg,bus,,Route: 552M; Destination: Uzhavarkarai (உழவர்கரை),552m; uzhavarkarai|உழவர்கரை,synthetic; style=painted; layout=dest; size=0.83; aug=blur7; ocr=ok
+images/bus/syn_bus_00193.jpg,bus,,Route: 526K; Destination: Koyambedu (கோயம்பேடு),526k; koyambedu|கோயம்பேடு|cmbt,synthetic; style=led; layout=from_to; size=0.58; aug=blur7; ocr=ok
+images/bus/syn_bus_00194.jpg,bus,,Route: 206B; Destination: Gingee (செஞ்சி),206b; gingee|செஞ்சி|senji,synthetic; style=painted; layout=via; size=0.30; aug=none; ocr=ok
+images/bus/syn_bus_00195.jpg,bus,,Route: 375S; Destination: Trichy (திருச்சி),375s; trichy|திருச்சி|tiruchirappalli|tiruchi,synthetic; style=painted; layout=via; size=0.65; aug=dark; ocr=ok
+images/bus/syn_bus_00196.jpg,bus,,Route: 453C; Destination: Tiruppur (திருப்பூர்),453c; tiruppur|திருப்பூர்,synthetic; style=printed; layout=dest; size=0.64; aug=dark; ocr=ok
+images/bus/syn_bus_00197.jpg,bus,,Route: 268M; Destination: Madurai (மதுரை),268m; madurai|மதுரை,synthetic; style=led; layout=dest; tamil_only; size=0.81; aug=dark; ocr=ok
+images/bus/syn_bus_00198.jpg,bus,,Route: 91A; Destination: Koyambedu (கோயம்பேடு),91a; koyambedu|கோயம்பேடு|cmbt,synthetic; style=painted; layout=from_to; tamil_only; size=0.83; aug=none; ocr=ok
+images/bus/syn_bus_00199.jpg,bus,,Route: 278; Destination: Kallakurichi (கள்ளக்குறிச்சி),278; kallakurichi|கள்ளக்குறிச்சி,synthetic; style=painted; layout=from_to; size=0.61; aug=none; ocr=ok
+images/bus/syn_bus_00200.jpg,bus,,Route: 248; Destination: Kanchipuram (காஞ்சிபுரம்),248; kanchipuram|காஞ்சிபுரம்|kancheepuram,synthetic; style=printed; layout=via; size=0.90; aug=none; ocr=ok
+images/bus/syn_bus_00201.jpg,bus,,Route: 564B; Destination: Kalapet (காலாப்பட்டு),564b; kalapet|காலாப்பட்டு,synthetic; style=printed; layout=dest; size=0.45; aug=blur7+motion; ocr=ok
+images/bus/syn_bus_00202.jpg,bus,,Route: 361N; Destination: Kanyakumari (கன்னியாகுமரி),361n; kanyakumari|கன்னியாகுமரி,synthetic; style=painted; layout=from_to; size=0.85; aug=motion; ocr=ok
+images/bus/syn_bus_00203.jpg,bus,,Route: 146M; Destination: Ramanathapuram (ராமநாதபுரம்),146m; ramanathapuram|ராமநாதபுரம்,synthetic; style=led; layout=via; size=0.45; aug=dark+glare; ocr=miss
+images/bus/syn_bus_00204.jpg,bus,,Route: 579A; Destination: Uzhavarkarai (உழவர்கரை),579a; uzhavarkarai|உழவர்கரை,synthetic; style=led; layout=dest; size=0.48; aug=blur7; ocr=ok
+images/bus/syn_bus_00205.jpg,bus,,Route: 117; Destination: Ariyankuppam (அரியாங்குப்பம்),117; ariyankuppam|அரியாங்குப்பம்,synthetic; style=led; layout=dest; size=0.85; aug=none; ocr=ok
+images/bus/syn_bus_00206.jpg,bus,,Route: 280S; Destination: Kalitheerthalkuppam (கலிதீர்த்தாள்குப்பம்),280s; kalitheerthalkuppam|கலிதீர்த்தாள்குப்பம்,synthetic; style=painted; layout=via; size=0.48; aug=motion; ocr=ok
+images/bus/syn_bus_00207.jpg,bus,,Route: D505; Destination: Kanyakumari (கன்னியாகுமரி),d505; kanyakumari|கன்னியாகுமரி,synthetic; style=led; layout=via; size=0.43; aug=none; ocr=ok
+images/bus/syn_bus_00208.jpg,bus,,Route: 476D; Destination: Auroville (ஆரோவில்),476d; auroville|ஆரோவில்,synthetic; style=painted; layout=from_to; tamil_only; size=0.56; aug=none; ocr=ok
+images/bus/syn_bus_00209.jpg,bus,,Route: 37M; Destination: Karaikal (காரைக்கால்),37m; karaikal|காரைக்கால்,synthetic; style=led; layout=dest; size=0.53; aug=none; ocr=ok
+images/bus/syn_bus_00210.jpg,bus,,Route: 342; Destination: Cuddalore (கடலூர்),342; cuddalore|கடலூர்,synthetic; style=led; layout=dest; size=0.86; aug=none; ocr=ok
+images/bus/syn_bus_00211.jpg,bus,,Route: 135K; Destination: Bengaluru (பெங்களூரு),135k; bengaluru|பெங்களூரு|bangalore,synthetic; style=led; layout=from_to; size=0.85; aug=none; ocr=ok
+images/bus/syn_bus_00212.jpg,bus,,Route: 226D; Destination: Anna Nagar (அண்ணா நகர்),226d; anna nagar|அண்ணா நகர்,synthetic; style=led; layout=via; size=0.66; aug=motion; ocr=ok
+images/bus/syn_bus_00213.jpg,bus,,Route: 516B; Destination: Avadi (ஆவடி),516b; avadi|ஆவடி,synthetic; style=led; layout=dest; size=0.60; aug=blur5+motion; ocr=ok
+images/bus/syn_bus_00214.jpg,bus,,Route: 368; Destination: Bahour (பாகூர்),368; bahour|பாகூர்|bahur,synthetic; style=led; layout=from_to; size=0.35; aug=none; ocr=ok
+images/bus/syn_bus_00215.jpg,bus,,Route: 187E; Destination: Neyveli (நெய்வேலி),187e; neyveli|நெய்வேலி,synthetic; style=printed; layout=dest; size=0.52; aug=finger; ocr=ok
+images/bus/syn_bus_00216.jpg,bus,,Route: 562; Destination: Virudhachalam (விருத்தாசலம்),562; virudhachalam|விருத்தாசலம்|vriddhachalam,synthetic; style=painted; layout=dest; size=0.69; aug=motion+dark; ocr=ok
+images/bus/syn_bus_00217.jpg,bus,,Route: 503X; Destination: Marapalam (மரப்பாலம்),503x; marapalam|மரப்பாலம்,synthetic; style=painted; layout=from_to; size=0.51; aug=glare; ocr=ok
+images/bus/syn_bus_00218.jpg,bus,,Route: D226; Destination: Ulundurpet (உளுந்தூர்பேட்டை),d226; ulundurpet|உளுந்தூர்பேட்டை|ulundurpettai,synthetic; style=led; layout=via; size=0.90; aug=none; ocr=ok
+images/bus/syn_bus_00219.jpg,bus,,Route: 378; Destination: Neyveli (நெய்வேலி),378; neyveli|நெய்வேலி,synthetic; style=led; layout=via; size=0.50; aug=none; ocr=ok
+images/bus/syn_bus_00220.jpg,bus,,Route: 452; Destination: Muthialpet (முத்தியால்பேட்டை),452; muthialpet|முத்தியால்பேட்டை,synthetic; style=painted; layout=from_to; size=0.44; aug=blur3; ocr=ok
+images/bus/syn_bus_00221.jpg,bus,,Route: D97; Destination: Marapalam (மரப்பாலம்),d97; marapalam|மரப்பாலம்,synthetic; style=printed; layout=via; tamil_only; size=0.40; aug=none; ocr=ok
+images/bus/syn_bus_00222.jpg,bus,,Route: 463X; Destination: Gorimedu (கோரிமேடு),463x; gorimedu|கோரிமேடு,synthetic; style=painted; layout=from_to; size=0.50; aug=glare; ocr=ok
+images/bus/syn_bus_00223.jpg,bus,,Route: M273; Destination: Uzhavarkarai (உழவர்கரை),m273; uzhavarkarai|உழவர்கரை,synthetic; style=printed; layout=dest; size=0.83; aug=blur5+dark; ocr=ok
+images/bus/syn_bus_00224.jpg,bus,,Route: 431D; Destination: Trichy (திருச்சி),431d; trichy|திருச்சி|tiruchirappalli|tiruchi,synthetic; style=printed; layout=via; tamil_only; size=0.45; aug=blur3+dark+finger; ocr=ok
+images/bus/syn_bus_00225.jpg,bus,,Route: 252; Destination: Villupuram (விழுப்புரம்),252; villupuram|விழுப்புரம்|viluppuram,synthetic; style=painted; layout=via; size=0.53; aug=blur3+dark; ocr=ok
+images/bus/syn_bus_00226.jpg,bus,,Route: S39; Destination: Tirupati (திருப்பதி),s39; tirupati|திருப்பதி,synthetic; style=painted; layout=from_to; size=0.67; aug=none; ocr=ok
+images/bus/syn_bus_00227.jpg,bus,,Route: 7B; Destination: Trichy (திருச்சி),7b; trichy|திருச்சி|tiruchirappalli|tiruchi,synthetic; style=led; layout=dest; tamil_only; size=0.44; aug=blur5+dark; ocr=miss
+images/bus/syn_bus_00228.jpg,bus,,Route: 587; Destination: Krishnagiri (கிருஷ்ணகிரி),587; krishnagiri|கிருஷ்ணகிரி,synthetic; style=printed; layout=dest; size=0.78; aug=none; ocr=ok
+images/bus/syn_bus_00229.jpg,bus,,Route: 40D; Destination: Kalapet (காலாப்பட்டு),40d; kalapet|காலாப்பட்டு,synthetic; style=led; layout=via; size=0.77; aug=dark; ocr=miss
+images/bus/syn_bus_00230.jpg,bus,,Route: 127N; Destination: Ariyankuppam (அரியாங்குப்பம்),127n; ariyankuppam|அரியாங்குப்பம்,synthetic; style=led; layout=dest; size=0.41; aug=blur5+motion+glare; ocr=miss
+images/bus/syn_bus_00231.jpg,bus,,Route: S475; Destination: Tindivanam (திண்டிவனம்),s475; tindivanam|திண்டிவனம்,synthetic; style=painted; layout=via; tamil_only; size=0.86; aug=blur7; ocr=ok
+images/bus/syn_bus_00232.jpg,bus,,Route: 42B; Destination: Velachery (வேளச்சேரி),42b; velachery|வேளச்சேரி,synthetic; style=painted; layout=dest; size=0.45; aug=glare; ocr=ok
+images/bus/syn_bus_00233.jpg,bus,,Route: 39E; Destination: Cuddalore (கடலூர்),39e; cuddalore|கடலூர்,synthetic; style=led; layout=dest; tamil_only; size=0.46; aug=motion+dark; ocr=miss
+images/bus/syn_bus_00234.jpg,bus,,Route: S587; Destination: Pudukkottai (புதுக்கோட்டை),s587; pudukkottai|புதுக்கோட்டை,synthetic; style=printed; layout=dest; tamil_only; size=0.75; aug=none; ocr=ok
+images/bus/syn_bus_00235.jpg,bus,,Route: 199; Destination: Gingee (செஞ்சி),199; gingee|செஞ்சி|senji,synthetic; style=led; layout=via; size=0.62; aug=none; ocr=ok
+images/bus/syn_bus_00236.jpg,bus,,Route: 137; Destination: Uzhavarkarai (உழவர்கரை),137; uzhavarkarai|உழவர்கரை,synthetic; style=printed; layout=from_to; size=0.85; aug=dark+finger; ocr=ok
+images/bus/syn_bus_00237.jpg,bus,,Route: 391N; Destination: Madhavaram (மாதவரம்),391n; madhavaram|மாதவரம்,synthetic; style=led; layout=dest; size=0.45; aug=finger; ocr=ok
+images/bus/syn_bus_00238.jpg,bus,,Route: 436N; Destination: Red Hills (செங்குன்றம்),436n; red hills|செங்குன்றம்|sengundram,synthetic; style=painted; layout=from_to; size=0.45; aug=none; ocr=ok
+images/bus/syn_bus_00239.jpg,bus,,Route: 265M; Destination: Neyveli (நெய்வேலி),265m; neyveli|நெய்வேலி,synthetic; style=led; layout=dest; tamil_only; size=0.63; aug=blur5; ocr=ok
+images/bus/syn_bus_00240.jpg,bus,,Route: 276; Destination: Koyambedu (கோயம்பேடு),276; koyambedu|கோயம்பேடு|cmbt,synthetic; style=painted; layout=dest; tamil_only; size=0.38; aug=blur3+glare; ocr=ok
+images/bus/syn_bus_00241.jpg,bus,,Route: 50M; Destination: Rameswaram (ராமேஸ்வரம்),50m; rameswaram|ராமேஸ்வரம்,synthetic; style=painted; layout=from_to; size=0.84; aug=motion; ocr=ok
+images/bus/syn_bus_00242.jpg,bus,,Route: S389; Destination: Thanjavur (தஞ்சாவூர்),s389; thanjavur|தஞ்சாவூர்|tanjore,synthetic; style=led; layout=from_to; size=0.30; aug=glare; ocr=ok
+images/bus/syn_bus_00243.jpg,bus,,Route: 521S; Destination: Lawspet (லாஸ்பேட்டை),521s; lawspet|லாஸ்பேட்டை,synthetic; style=led; layout=via; size=0.66; aug=none; ocr=ok
+images/bus/syn_bus_00244.jpg,bus,,Route: 101N; Destination: Salem (சேலம்),101n; salem|சேலம்,synthetic; style=painted; layout=dest; size=0.40; aug=dark; ocr=ok
+images/bus/syn_bus_00245.jpg,bus,,Route: 557C; Destination: Madagadipet (மதகடிப்பட்டு),557c; madagadipet|மதகடிப்பட்டு,synthetic; style=led; layout=from_to; size=0.36; aug=glare; ocr=ok
+images/bus/syn_bus_00246.jpg,bus,,Route: 566X; Destination: Ooty (ஊட்டி),566x; ooty|ஊட்டி|udhagamandalam,synthetic; style=painted; layout=via; size=0.72; aug=none; ocr=ok
+images/bus/syn_bus_00247.jpg,bus,,Route: D328; Destination: Kanyakumari (கன்னியாகுமரி),d328; kanyakumari|கன்னியாகுமரி,synthetic; style=painted; layout=via; tamil_only; size=0.70; aug=none; ocr=ok
+images/bus/syn_bus_00248.jpg,bus,,Route: 595M; Destination: Thanjavur (தஞ்சாவூர்),595m; thanjavur|தஞ்சாவூர்|tanjore,synthetic; style=painted; layout=dest; size=0.84; aug=dark; ocr=ok
+images/bus/syn_bus_00249.jpg,bus,,Route: 92N; Destination: Villupuram (விழுப்புரம்),92n; villupuram|விழுப்புரம்|viluppuram,synthetic; style=led; layout=via; size=0.50; aug=none; ocr=ok
+images/bus/syn_bus_00250.jpg,bus,,Route: 58D; Destination: Ambattur (அம்பத்தூர்),58d; ambattur|அம்பத்தூர்,synthetic; style=painted; layout=via; tamil_only; size=0.85; aug=blur7+glare; ocr=ok
+images/bus/syn_bus_00251.jpg,bus,,Route: 135C; Destination: Mylapore (மயிலாப்பூர்),135c; mylapore|மயிலாப்பூர்,synthetic; style=led; layout=from_to; size=0.43; aug=blur3; ocr=ok
+images/bus/syn_bus_00252.jpg,bus,,Route: 259X; Destination: Kilambakkam (கிளாம்பாக்கம்),259x; kilambakkam|கிளாம்பாக்கம்,synthetic; style=painted; layout=dest; size=0.37; aug=none; ocr=ok
+images/bus/syn_bus_00253.jpg,bus,,Route: 533M; Destination: Avadi (ஆவடி),533m; avadi|ஆவடி,synthetic; style=printed; layout=via; size=0.90; aug=blur3; ocr=ok
+images/bus/syn_bus_00254.jpg,bus,,Route: 270D; Destination: Pallavaram (பல்லாவரம்),270d; pallavaram|பல்லாவரம்,synthetic; style=led; layout=from_to; size=0.55; aug=blur3; ocr=ok
+images/bus/syn_bus_00255.jpg,bus,,Route: 457C; Destination: Thiruvottiyur (திருவொற்றியூர்),457c; thiruvottiyur|திருவொற்றியூர்,synthetic; style=led; layout=dest; size=0.89; aug=none; ocr=ok
+images/bus/syn_bus_00256.jpg,bus,,Route: 275N; Destination: Pallavaram (பல்லாவரம்),275n; pallavaram|பல்லாவரம்,synthetic; style=painted; layout=via; size=0.85; aug=motion+dark; ocr=ok
+images/bus/syn_bus_00257.jpg,bus,,Route: 352; Destination: Panruti (பண்ருட்டி),352; panruti|பண்ருட்டி,synthetic; style=led; layout=dest; size=0.55; aug=dark; ocr=ok
+images/bus/syn_bus_00258.jpg,bus,,Route: 583; Destination: Gorimedu (கோரிமேடு),583; gorimedu|கோரிமேடு,synthetic; style=led; layout=via; size=0.36; aug=none; ocr=ok
+images/bus/syn_bus_00259.jpg,bus,,Route: 490; Destination: Ariyankuppam (அரியாங்குப்பம்),490; ariyankuppam|அரியாங்குப்பம்,synthetic; style=painted; layout=dest; size=0.41; aug=none; ocr=ok
+images/bus/syn_bus_00260.jpg,bus,,Route: 409M; Destination: Ariyankuppam (அரியாங்குப்பம்),409m; ariyankuppam|அரியாங்குப்பம்,synthetic; style=printed; layout=via; tamil_only; size=0.55; aug=none; ocr=ok
+images/bus/syn_bus_00261.jpg,bus,,Route: 200X; Destination: Pudukkottai (புதுக்கோட்டை),200x; pudukkottai|புதுக்கோட்டை,synthetic; style=led; layout=via; tamil_only; size=0.68; aug=none; ocr=ok
+images/bus/syn_bus_00262.jpg,bus,,Route: 160N; Destination: Marapalam (மரப்பாலம்),160n; marapalam|மரப்பாலம்,synthetic; style=painted; layout=dest; tamil_only; size=0.71; aug=motion; ocr=ok
+images/bus/syn_bus_00263.jpg,bus,,Route: 12; Destination: Chidambaram (சிதம்பரம்),12; chidambaram|சிதம்பரம்,synthetic; style=led; layout=from_to; size=0.45; aug=blur3+motion+dark; ocr=miss
+images/bus/syn_bus_00264.jpg,bus,,Route: M365; Destination: Marapalam (மரப்பாலம்),m365; marapalam|மரப்பாலம்,synthetic; style=painted; layout=dest; size=0.56; aug=none; ocr=ok
+images/bus/syn_bus_00265.jpg,bus,,Route: 171G; Destination: Kelambakkam (கேளம்பாக்கம்),171g; kelambakkam|கேளம்பாக்கம்,synthetic; style=printed; layout=dest; size=0.48; aug=motion+dark; ocr=ok
+images/bus/syn_bus_00266.jpg,bus,,Route: 288D; Destination: Karur (கரூர்),288d; karur|கரூர்,synthetic; style=led; layout=via; size=0.55; aug=blur3+dark; ocr=ok
+images/bus/syn_bus_00267.jpg,bus,,Route: 57M; Destination: Lawspet (லாஸ்பேட்டை),57m; lawspet|லாஸ்பேட்டை,synthetic; style=led; layout=from_to; size=0.53; aug=dark; ocr=ok
+images/bus/syn_bus_00268.jpg,bus,,Route: 483B; Destination: Salem (சேலம்),483b; salem|சேலம்,synthetic; style=printed; layout=via; size=0.47; aug=none; ocr=ok
+images/bus/syn_bus_00269.jpg,bus,,Route: 147G; Destination: Vadapalani (வடபழனி),147g; vadapalani|வடபழனி,synthetic; style=led; layout=dest; size=0.53; aug=motion+dark+finger; ocr=miss
+images/bus/syn_bus_00270.jpg,bus,,Route: 321M; Destination: Koyambedu (கோயம்பேடு),321m; koyambedu|கோயம்பேடு|cmbt,synthetic; style=led; layout=via; size=0.50; aug=none; ocr=ok
+images/bus/syn_bus_00271.jpg,bus,,Route: 566; Destination: Kodaikanal (கொடைக்கானல்),566; kodaikanal|கொடைக்கானல்,synthetic; style=led; layout=dest; tamil_only; size=0.57; aug=glare; ocr=miss
+images/bus/syn_bus_00272.jpg,bus,,Route: 481A; Destination: Neyveli (நெய்வேலி),481a; neyveli|நெய்வேலி,synthetic; style=painted; layout=dest; size=0.36; aug=blur7; ocr=ok
+images/bus/syn_bus_00273.jpg,bus,,Route: 261B; Destination: Chengalpattu (செங்கல்பட்டு),261b; chengalpattu|செங்கல்பட்டு|chengalpet,synthetic; style=printed; layout=dest; tamil_only; size=0.48; aug=none; ocr=ok
+images/bus/syn_bus_00274.jpg,bus,,Route: 342N; Destination: Madhavaram (மாதவரம்),342n; madhavaram|மாதவரம்,synthetic; style=led; layout=dest; tamil_only; size=0.67; aug=motion+dark; ocr=miss
+images/bus/syn_bus_00275.jpg,bus,,Route: 110C; Destination: Gorimedu (கோரிமேடு),110c; gorimedu|கோரிமேடு,synthetic; style=printed; layout=from_to; size=0.49; aug=glare; ocr=ok
+images/bus/syn_bus_00276.jpg,bus,,Route: M250; Destination: Dindigul (திண்டுக்கல்),m250; dindigul|திண்டுக்கல்,synthetic; style=painted; layout=dest; size=0.54; aug=none; ocr=ok
+images/bus/syn_bus_00277.jpg,bus,,Route: 515E; Destination: Rameswaram (ராமேஸ்வரம்),515e; rameswaram|ராமேஸ்வரம்,synthetic; style=led; layout=via; size=0.63; aug=motion; ocr=ok
+images/bus/syn_bus_00278.jpg,bus,,Route: 258; Destination: Thirukanur (திருக்கனூர்),258; thirukanur|திருக்கனூர்|thirukkanur,synthetic; style=printed; layout=via; size=0.57; aug=none; ocr=ok
+images/bus/syn_bus_00279.jpg,bus,,Route: 81X; Destination: Namakkal (நாமக்கல்),81x; namakkal|நாமக்கல்,synthetic; style=painted; layout=dest; size=0.87; aug=none; ocr=ok
+images/bus/syn_bus_00280.jpg,bus,,Route: 9X; Destination: Mamallapuram (மாமல்லபுரம்),9x; mamallapuram|மாமல்லபுரம்|mahabalipuram,synthetic; style=painted; layout=via; size=0.62; aug=blur3+motion; ocr=ok
+images/bus/syn_bus_00281.jpg,bus,,Route: M278; Destination: Thoothukudi (தூத்துக்குடி),m278; thoothukudi|தூத்துக்குடி|tuticorin,synthetic; style=printed; layout=via; size=0.69; aug=blur7+dark+glare; ocr=ok
+images/bus/syn_bus_00282.jpg,bus,,Route: S331; Destination: Red Hills (செங்குன்றம்),s331; red hills|செங்குன்றம்|sengundram,synthetic; style=led; layout=dest; size=0.32; aug=blur3; ocr=ok
+images/bus/syn_bus_00283.jpg,bus,,Route: D74; Destination: Kalapet (காலாப்பட்டு),d74; kalapet|காலாப்பட்டு,synthetic; style=led; layout=dest; tamil_only; size=0.89; aug=blur7; ocr=ok
+images/bus/syn_bus_00284.jpg,bus,,Route: 405X; Destination: Chennai (சென்னை),405x; chennai|சென்னை|madras,synthetic; style=led; layout=from_to; size=0.70; aug=dark; ocr=ok
+images/bus/syn_bus_00285.jpg,bus,,Route: 434E; Destination: Thiruvottiyur (திருவொற்றியூர்),434e; thiruvottiyur|திருவொற்றியூர்,synthetic; style=printed; layout=via; size=0.30; aug=dark; ocr=ok
+images/bus/syn_bus_00286.jpg,bus,,Route: 316G; Destination: Bengaluru (பெங்களூரு),316g; bengaluru|பெங்களூரு|bangalore,synthetic; style=led; layout=via; size=0.90; aug=dark; ocr=miss
+images/bus/syn_bus_00287.jpg,bus,,Route: M36; Destination: Tirupati (திருப்பதி),m36; tirupati|திருப்பதி,synthetic; style=printed; layout=via; size=0.46; aug=none; ocr=ok
+images/bus/syn_bus_00288.jpg,bus,,Route: 505; Destination: Thiruvanmiyur (திருவான்மியூர்),505; thiruvanmiyur|திருவான்மியூர்,synthetic; style=painted; layout=via; tamil_only; size=0.86; aug=dark; ocr=ok
+images/bus/syn_bus_00289.jpg,bus,,Route: 32K; Destination: Tindivanam (திண்டிவனம்),32k; tindivanam|திண்டிவனம்,synthetic; style=led; layout=from_to; size=0.38; aug=none; ocr=miss
+images/bus/syn_bus_00290.jpg,bus,,Route: S338; Destination: Velankanni (வேளாங்கண்ணி),s338; velankanni|வேளாங்கண்ணி,synthetic; style=led; layout=dest; size=0.86; aug=blur5+motion; ocr=ok
+images/bus/syn_bus_00291.jpg,bus,,Route: 319S; Destination: Panruti (பண்ருட்டி),319s; panruti|பண்ருட்டி,synthetic; style=led; layout=dest; tamil_only; size=0.38; aug=none; ocr=ok
+images/bus/syn_bus_00292.jpg,bus,,Route: 199X; Destination: Kumbakonam (கும்பகோணம்),199x; kumbakonam|கும்பகோணம்,synthetic; style=printed; layout=from_to; size=0.41; aug=glare; ocr=ok
+images/bus/syn_bus_00293.jpg,bus,,Route: 458D; Destination: Chennai (சென்னை),458d; chennai|சென்னை|madras,synthetic; style=painted; layout=via; size=0.53; aug=motion+dark; ocr=ok
+images/bus/syn_bus_00294.jpg,bus,,Route: 447; Destination: Kanyakumari (கன்னியாகுமரி),447; kanyakumari|கன்னியாகுமரி,synthetic; style=led; layout=from_to; tamil_only; size=0.33; aug=finger; ocr=ok
+images/bus/syn_bus_00295.jpg,bus,,Route: 467K; Destination: Gorimedu (கோரிமேடு),467k; gorimedu|கோரிமேடு,synthetic; style=printed; layout=from_to; size=0.90; aug=blur5; ocr=ok
+images/bus/syn_bus_00296.jpg,bus,,Route: 18M; Destination: Cuddalore (கடலூர்),18m; cuddalore|கடலூர்,synthetic; style=painted; layout=from_to; size=0.85; aug=blur3; ocr=ok
+images/bus/syn_bus_00297.jpg,bus,,Route: 535B; Destination: Mylapore (மயிலாப்பூர்),535b; mylapore|மயிலாப்பூர்,synthetic; style=printed; layout=from_to; size=0.42; aug=none; ocr=ok
+images/bus/syn_bus_00298.jpg,bus,,Route: 285G; Destination: Poonamallee (பூந்தமல்லி),285g; poonamallee|பூந்தமல்லி,synthetic; style=led; layout=from_to; size=0.55; aug=blur3; ocr=ok
+images/bus/syn_bus_00299.jpg,bus,,Route: S125; Destination: Thanjavur (தஞ்சாவூர்),s125; thanjavur|தஞ்சாவூர்|tanjore,synthetic; style=led; layout=via; tamil_only; size=0.85; aug=dark; ocr=ok
+images/text/syn_text_00000.jpg,text,,எழும்பூர் / Egmore / 12 கி.மீ / 12 km,egmore|எழும்பூர்,synthetic; style=sign; kind=road; size=0.74; aug=none; ocr=ok
+images/text/syn_text_00001.jpg,text,,வடபழனி / Vadapalani / 91 கி.மீ / 91 km,vadapalani|வடபழனி,synthetic; style=sign; kind=road; size=0.36; aug=none; ocr=ok
+images/text/syn_text_00002.jpg,text,,கடற்கரை சாலை / Beach Road,கடற்கரை|beach,synthetic; style=sign; kind=street; size=0.58; aug=blur3+motion; ocr=ok
+images/text/syn_text_00003.jpg,text,,பல்லாவரம் / Pallavaram / 14 கி.மீ / 14 km,pallavaram|பல்லாவரம்,synthetic; style=sign; kind=road; size=0.62; aug=finger; ocr=ok
+images/text/syn_text_00004.jpg,text,,திருச்சி / Trichy / 94 கி.மீ / 94 km,trichy|திருச்சி|tiruchirappalli|tiruchi,synthetic; style=sign; kind=road; size=0.38; aug=none; ocr=ok
+images/text/syn_text_00005.jpg,text,,மிஷன் சாலை / Mission Road,மிஷன்|mission,synthetic; style=sign; kind=street; size=0.39; aug=finger; ocr=ok
+images/text/syn_text_00006.jpg,text,,கோவில் தெரு / Kovil Street,கோவில்|kovil,synthetic; style=sign; kind=street; size=0.80; aug=dark; ocr=ok
+images/text/syn_text_00007.jpg,text,,SCHOOL,பள்ளி|school,synthetic; style=sign; kind=notice; size=0.61; aug=none; ocr=ok
+images/text/syn_text_00008.jpg,text,,அண்ணா நகர் / Anna Nagar,anna nagar|அண்ணா நகர்,synthetic; style=sign; kind=road; size=0.78; aug=blur3; ocr=ok
+images/text/syn_text_00009.jpg,text,,செஞ்சி / Gingee / 144 கி.மீ / 144 km,gingee|செஞ்சி|senji,synthetic; style=sign; kind=road; size=0.52; aug=none; ocr=ok
+images/text/syn_text_00010.jpg,text,,காரைக்கால் / Karaikal,karaikal|காரைக்கால்,synthetic; style=sign; kind=road; size=0.40; aug=glare+finger; ocr=ok
+images/text/syn_text_00011.jpg,text,,அம்பேத்கர் வீதி / Ambedkar Veedhi,அம்பேத்கர்|ambedkar,synthetic; style=sign; kind=street; size=0.76; aug=glare; ocr=ok
+images/text/syn_text_00012.jpg,text,,நூலகம் / LIBRARY,நூலகம்|library,synthetic; style=sign; kind=notice; size=0.81; aug=motion; ocr=ok
+images/text/syn_text_00013.jpg,text,,கோயம்பேடு / Koyambedu / 164 கி.மீ / 164 km,koyambedu|கோயம்பேடு|cmbt,synthetic; style=sign; kind=road; size=0.32; aug=none; ocr=ok
+images/text/syn_text_00014.jpg,text,,ஏரிக்கரை வீதி / Lake Veedhi,ஏரிக்கரை|lake,synthetic; style=sign; kind=street; size=0.77; aug=none; ocr=ok
+images/text/syn_text_00015.jpg,text,,கடற்கரை தெரு / Beach Street,கடற்கரை|beach,synthetic; style=sign; kind=street; size=0.83; aug=blur7+motion; ocr=ok
+images/text/syn_text_00016.jpg,text,,SCHOOL,பள்ளி|school,synthetic; style=sign; kind=notice; size=0.57; aug=motion+glare; ocr=ok
+images/text/syn_text_00017.jpg,text,,மிஷன் நகர் / Mission Nagar,மிஷன்|mission,synthetic; style=sign; kind=street; size=0.68; aug=dark; ocr=ok
+images/text/syn_text_00018.jpg,text,,திண்டுக்கல் / Dindigul / 156 கி.மீ / 156 km,dindigul|திண்டுக்கல்,synthetic; style=sign; kind=road; size=0.64; aug=dark; ocr=ok
+images/text/syn_text_00019.jpg,text,,பள்ளி மண்டலம் / SCHOOL ZONE,பள்ளி மண்டலம்|school zone,synthetic; style=sign; kind=notice; size=0.71; aug=none; ocr=ok
+images/text/syn_text_00020.jpg,text,,மிஷன் சாலை / Mission Road,மிஷன்|mission,synthetic; style=sign; kind=street; size=0.82; aug=none; ocr=ok
+images/text/syn_text_00021.jpg,text,,திண்டிவனம் / Tindivanam,tindivanam|திண்டிவனம்,synthetic; style=sign; kind=road; size=0.57; aug=dark; ocr=ok
+images/text/syn_text_00022.jpg,text,,காரைக்கால் / Karaikal / 176 கி.மீ / 176 km,karaikal|காரைக்கால்,synthetic; style=sign; kind=road; size=0.67; aug=blur5+glare; ocr=ok
+images/text/syn_text_00023.jpg,text,,ஆவடி / Avadi / 165 கி.மீ / 165 km,avadi|ஆவடி,synthetic; style=sign; kind=road; size=0.75; aug=none; ocr=ok
+images/text/syn_text_00024.jpg,text,,மாதவரம் / Madhavaram / 121 கி.மீ / 121 km,madhavaram|மாதவரம்,synthetic; style=sign; kind=road; size=0.41; aug=none; ocr=ok
+images/text/syn_text_00025.jpg,text,,காலாப்பட்டு / Kalapet,kalapet|காலாப்பட்டு,synthetic; style=sign; kind=road; size=0.35; aug=none; ocr=ok
+images/text/syn_text_00026.jpg,text,,மூடப்பட்டுள்ளது / CLOSED,மூடப்பட்டுள்ளது|closed,synthetic; style=sign; kind=notice; size=0.86; aug=blur3; ocr=ok
+images/text/syn_text_00027.jpg,text,,கோவில் சாலை / Kovil Road,கோவில்|kovil,synthetic; style=sign; kind=street; size=0.43; aug=glare; ocr=ok
+images/text/syn_text_00028.jpg,text,,செங்குன்றம் / Red Hills,red hills|செங்குன்றம்|sengundram,synthetic; style=sign; kind=road; size=0.38; aug=none; ocr=ok
+images/text/syn_text_00029.jpg,text,,வேளாங்கண்ணி / Velankanni / 96 கி.மீ / 96 km,velankanni|வேளாங்கண்ணி,synthetic; style=sign; kind=road; size=0.38; aug=none; ocr=ok
+images/text/syn_text_00030.jpg,text,,ஏரிக்கரை வீதி / Lake Veedhi,ஏரிக்கரை|lake,synthetic; style=sign; kind=street; size=0.75; aug=blur3+motion; ocr=ok
+images/text/syn_text_00031.jpg,text,,திருநெல்வேலி / Tirunelveli,tirunelveli|திருநெல்வேலி,synthetic; style=sign; kind=road; size=0.48; aug=none; ocr=ok
+images/text/syn_text_00032.jpg,text,,பெரம்பூர் / Perambur / 117 கி.மீ / 117 km,perambur|பெரம்பூர்,synthetic; style=sign; kind=road; size=0.88; aug=none; ocr=ok
+images/text/syn_text_00033.jpg,text,,அம்பேத்கர் தெரு / Ambedkar Street,அம்பேத்கர்|ambedkar,synthetic; style=sign; kind=street; size=0.77; aug=motion+glare+finger; ocr=ok
+images/text/syn_text_00034.jpg,text,,குடிநீர் / DRINKING WATER,குடிநீர்|drinking water,synthetic; style=sign; kind=notice; size=0.56; aug=blur3; ocr=ok
+images/text/syn_text_00035.jpg,text,,பெங்களூரு / Bengaluru / 24 கி.மீ / 24 km,bengaluru|பெங்களூரு|bangalore,synthetic; style=sign; kind=road; size=0.83; aug=none; ocr=ok
+images/text/syn_text_00036.jpg,text,,திண்டுக்கல் / Dindigul / 158 கி.மீ / 158 km,dindigul|திண்டுக்கல்,synthetic; style=sign; kind=road; size=0.70; aug=none; ocr=ok
+images/text/syn_text_00037.jpg,text,,திருநெல்வேலி / Tirunelveli / 4 கி.மீ / 4 km,tirunelveli|திருநெல்வேலி,synthetic; style=sign; kind=road; size=0.48; aug=dark; ocr=ok
+images/text/syn_text_00038.jpg,text,,மாதவரம் / Madhavaram / 37 கி.மீ / 37 km,madhavaram|மாதவரம்,synthetic; style=sign; kind=road; size=0.36; aug=motion; ocr=ok
+images/text/syn_text_00039.jpg,text,,பல்லாவரம் / Pallavaram / 139 கி.மீ / 139 km,pallavaram|பல்லாவரம்,synthetic; style=sign; kind=road; size=0.72; aug=glare+finger; ocr=ok
+images/text/syn_text_00040.jpg,text,,தபால் நிலையம் / POST OFFICE,தபால் நிலையம்|post office,synthetic; style=sign; kind=notice; size=0.76; aug=glare; ocr=ok
+images/text/syn_text_00041.jpg,text,,மின்சார அபாயம் / DANGER HIGH VOLTAGE,மின்சார அபாயம்|danger high voltage,synthetic; style=sign; kind=notice; size=0.37; aug=finger; ocr=ok
+images/text/syn_text_00042.jpg,text,,கரூர் / Karur,karur|கரூர்,synthetic; style=sign; kind=road; size=0.40; aug=none; ocr=ok
+images/text/syn_text_00043.jpg,text,,பேருந்து நிறுத்தம் / BUS STOP,பேருந்து நிறுத்தம்|bus stop,synthetic; style=sign; kind=notice; size=0.58; aug=none; ocr=ok
+images/text/syn_text_00044.jpg,text,,திருக்கனூர் / Thirukanur / 116 கி.மீ / 116 km,thirukanur|திருக்கனூர்|thirukkanur,synthetic; style=sign; kind=road; size=0.44; aug=none; ocr=ok
+images/text/syn_text_00045.jpg,text,,பேருந்து நிறுத்தம்,பேருந்து நிறுத்தம்|bus stop,synthetic; style=sign; kind=notice; tamil_only; size=0.85; aug=dark; ocr=ok
+images/text/syn_text_00046.jpg,text,,DANGER HIGH VOLTAGE,மின்சார அபாயம்|danger high voltage,synthetic; style=sign; kind=notice; size=0.39; aug=finger; ocr=ok
+images/text/syn_text_00047.jpg,text,,கிருஷ்ணகிரி / Krishnagiri / 14 கி.மீ / 14 km,krishnagiri|கிருஷ்ணகிரி,synthetic; style=sign; kind=road; size=0.31; aug=none; ocr=ok
+images/text/syn_text_00048.jpg,text,,லாஸ்பேட்டை / Lawspet / 129 கி.மீ / 129 km,lawspet|லாஸ்பேட்டை,synthetic; style=sign; kind=road; size=0.44; aug=none; ocr=ok
+images/text/syn_text_00049.jpg,text,,கலிதீர்த்தாள்குப்பம் / Kalitheerthalkuppam / 145 கி.மீ / 145 km,kalitheerthalkuppam|கலிதீர்த்தாள்குப்பம்,synthetic; style=sign; kind=road; size=0.37; aug=blur3; ocr=ok
+images/text/syn_text_00050.jpg,text,,ரயில் நிலையம்,ரயில் நிலையம்|railway station,synthetic; style=sign; kind=notice; tamil_only; size=0.40; aug=none; ocr=ok
+images/text/syn_text_00051.jpg,text,,பல்லாவரம் / Pallavaram / 53 கி.மீ / 53 km,pallavaram|பல்லாவரம்,synthetic; style=sign; kind=road; size=0.62; aug=none; ocr=ok
+images/text/syn_text_00052.jpg,text,,நேரு சாலை / Nehru Road,நேரு|nehru,synthetic; style=sign; kind=street; size=0.80; aug=none; ocr=ok
+images/text/syn_text_00053.jpg,text,,காரைக்கால் / Karaikal / 70 கி.மீ / 70 km,karaikal|காரைக்கால்,synthetic; style=sign; kind=road; size=0.64; aug=none; ocr=ok
+images/text/syn_text_00054.jpg,text,,பாகூர் / Bahour / 130 கி.மீ / 130 km,bahour|பாகூர்|bahur,synthetic; style=sign; kind=road; size=0.44; aug=blur5; ocr=ok
+images/text/syn_text_00055.jpg,text,,ஓசூர் / Hosur,hosur|ஓசூர்,synthetic; style=sign; kind=road; size=0.47; aug=none; ocr=ok
+images/text/syn_text_00056.jpg,text,,காமராஜர் நகர் / Kamarajar Nagar,காமராஜர்|kamarajar,synthetic; style=sign; kind=street; size=0.41; aug=motion; ocr=ok
+images/text/syn_text_00057.jpg,text,,பள்ளி மண்டலம்,பள்ளி மண்டலம்|school zone,synthetic; style=sign; kind=notice; tamil_only; size=0.52; aug=none; ocr=ok
+images/text/syn_text_00058.jpg,text,,பேருந்து நிறுத்தம் / BUS STOP,பேருந்து நிறுத்தம்|bus stop,synthetic; style=sign; kind=notice; size=0.43; aug=motion+glare; ocr=ok
+images/text/syn_text_00059.jpg,text,,பள்ளி,பள்ளி|school,synthetic; style=sign; kind=notice; tamil_only; size=0.80; aug=motion; ocr=ok
+images/text/syn_text_00060.jpg,text,,உணவகம்,உணவகம்|restaurant,synthetic; style=sign; kind=notice; tamil_only; size=0.46; aug=none; ocr=ok
+images/text/syn_text_00061.jpg,text,,புகை பிடிக்கக் கூடாது,புகை பிடிக்கக் கூடாது|no smoking,synthetic; style=sign; kind=notice; tamil_only; size=0.55; aug=dark; ocr=ok
+images/text/syn_text_00062.jpg,text,,காலாப்பட்டு / Kalapet / 101 கி.மீ / 101 km,kalapet|காலாப்பட்டு,synthetic; style=sign; kind=road; size=0.48; aug=blur5; ocr=ok
+images/text/syn_text_00063.jpg,text,,EXIT,வெளியேறும் வழி|exit,synthetic; style=sign; kind=notice; size=0.86; aug=blur5; ocr=miss
+images/text/syn_text_00064.jpg,text,,வேலூர் / Vellore,vellore|வேலூர்,synthetic; style=sign; kind=road; size=0.67; aug=none; ocr=ok
+images/text/syn_text_00065.jpg,text,,ஏரிக்கரை தெரு / Lake Street,ஏரிக்கரை|lake,synthetic; style=sign; kind=street; size=0.39; aug=none; ocr=ok
+images/text/syn_text_00066.jpg,text,,ராமநாதபுரம் / Ramanathapuram / 14 கி.மீ / 14 km,ramanathapuram|ராமநாதபுரம்,synthetic; style=sign; kind=road; size=0.76; aug=blur7+motion; ocr=ok
+images/text/syn_text_00067.jpg,text,,கடற்கரை சாலை / Beach Road,கடற்கரை|beach,synthetic; style=sign; kind=street; size=0.34; aug=none; ocr=ok
+images/text/syn_text_00068.jpg,text,,கோவில் நகர் / Kovil Nagar,கோவில்|kovil,synthetic; style=sign; kind=street; size=0.80; aug=blur3+motion; ocr=ok
+images/text/syn_text_00069.jpg,text,,வாகன நிறுத்தம் / PARKING,வாகன நிறுத்தம்|parking,synthetic; style=sign; kind=notice; size=0.58; aug=none; ocr=ok
+images/text/syn_text_00070.jpg,text,,கடற்கரை தெரு / Beach Street,கடற்கரை|beach,synthetic; style=sign; kind=street; size=0.52; aug=none; ocr=ok
+images/text/syn_text_00071.jpg,text,,மதுரை / Madurai,madurai|மதுரை,synthetic; style=sign; kind=road; size=0.35; aug=glare; ocr=ok
+images/text/syn_text_00072.jpg,text,,நூலகம் / LIBRARY,நூலகம்|library,synthetic; style=sign; kind=notice; size=0.90; aug=blur5; ocr=ok
+images/text/syn_text_00073.jpg,text,,புதுச்சேரி / Puducherry / 155 கி.மீ / 155 km,puducherry|புதுச்சேரி|pondicherry|pondy,synthetic; style=sign; kind=road; size=0.51; aug=finger; ocr=ok
+images/text/syn_text_00074.jpg,text,,காஞ்சிபுரம் / Kanchipuram / 150 கி.மீ / 150 km,kanchipuram|காஞ்சிபுரம்|kancheepuram,synthetic; style=sign; kind=road; size=0.79; aug=blur5; ocr=ok
+images/text/syn_text_00075.jpg,text,,வள்ளுவர் சாலை / Valluvar Road,வள்ளுவர்|valluvar,synthetic; style=sign; kind=street; size=0.75; aug=blur5; ocr=ok
+images/text/syn_text_00076.jpg,text,,கலிதீர்த்தாள்குப்பம் / Kalitheerthalkuppam / 130 கி.மீ / 130 km,kalitheerthalkuppam|கலிதீர்த்தாள்குப்பம்,synthetic; style=sign; kind=road; size=0.77; aug=dark; ocr=ok
+images/text/syn_text_00077.jpg,text,,ஆரோவில் / Auroville,auroville|ஆரோவில்,synthetic; style=sign; kind=road; size=0.56; aug=blur3+dark+finger; ocr=ok
+images/text/syn_text_00078.jpg,text,,ஓசூர் / Hosur / 52 கி.மீ / 52 km,hosur|ஓசூர்,synthetic; style=sign; kind=road; size=0.45; aug=blur5; ocr=ok
+images/text/syn_text_00079.jpg,text,,மூடப்பட்டுள்ளது / CLOSED,மூடப்பட்டுள்ளது|closed,synthetic; style=sign; kind=notice; size=0.54; aug=dark+glare+finger; ocr=ok
+images/text/syn_text_00080.jpg,text,,நேரு சாலை / Nehru Road,நேரு|nehru,synthetic; style=sign; kind=street; size=0.67; aug=blur7; ocr=ok
+images/text/syn_text_00081.jpg,text,,அவசர வழி / EMERGENCY EXIT,அவசர வழி|emergency exit,synthetic; style=sign; kind=notice; size=0.37; aug=none; ocr=ok
+images/text/syn_text_00082.jpg,text,,ஆவடி / Avadi / 61 கி.மீ / 61 km,avadi|ஆவடி,synthetic; style=sign; kind=road; size=0.34; aug=none; ocr=ok
+images/text/syn_text_00083.jpg,text,,குடிநீர் / DRINKING WATER,குடிநீர்|drinking water,synthetic; style=sign; kind=notice; size=0.53; aug=blur7+motion+dark; ocr=ok
+images/text/syn_text_00084.jpg,text,,மயிலாடுதுறை / Mayiladuthurai / 71 கி.மீ / 71 km,mayiladuthurai|மயிலாடுதுறை,synthetic; style=sign; kind=road; size=0.77; aug=blur5; ocr=ok
+images/text/syn_text_00085.jpg,text,,மிஷன் நகர் / Mission Nagar,மிஷன்|mission,synthetic; style=sign; kind=street; size=0.42; aug=dark; ocr=ok
+images/text/syn_text_00086.jpg,text,,பஜார் தெரு / Bazaar Street,பஜார்|bazaar,synthetic; style=sign; kind=street; size=0.74; aug=dark; ocr=ok
+images/text/syn_text_00087.jpg,text,,கோயம்பேடு / Koyambedu / 173 கி.மீ / 173 km,koyambedu|கோயம்பேடு|cmbt,synthetic; style=sign; kind=road; size=0.54; aug=none; ocr=ok
+images/text/syn_text_00088.jpg,text,,மாதவரம் / Madhavaram,madhavaram|மாதவரம்,synthetic; style=sign; kind=road; size=0.56; aug=blur7+dark; ocr=ok
+images/text/syn_text_00089.jpg,text,,பாரதி நகர் / Bharathi Nagar,பாரதி|bharathi,synthetic; style=sign; kind=street; size=0.74; aug=blur3; ocr=ok
+images/text/syn_text_00090.jpg,text,,BANK,வங்கி|bank,synthetic; style=sign; kind=notice; size=0.55; aug=blur5+dark; ocr=ok
+images/text/syn_text_00091.jpg,text,,வேளாங்கண்ணி / Velankanni / 128 கி.மீ / 128 km,velankanni|வேளாங்கண்ணி,synthetic; style=sign; kind=road; size=0.64; aug=none; ocr=ok
+images/text/syn_text_00092.jpg,text,,DANGER,அபாயம்|danger,synthetic; style=sign; kind=notice; size=0.62; aug=dark; ocr=ok
+images/text/syn_text_00093.jpg,text,,வேளாங்கண்ணி / Velankanni,velankanni|வேளாங்கண்ணி,synthetic; style=sign; kind=road; size=0.37; aug=blur5; ocr=ok
+images/text/syn_text_00094.jpg,text,,பெரியார் சாலை / Periyar Road,பெரியார்|periyar,synthetic; style=sign; kind=street; size=0.51; aug=dark; ocr=ok
+images/text/syn_text_00095.jpg,text,,கோவில் நகர் / Kovil Nagar,கோவில்|kovil,synthetic; style=sign; kind=street; size=0.54; aug=blur3; ocr=ok
+images/text/syn_text_00096.jpg,text,,பேருந்து நிறுத்தம் / BUS STOP,பேருந்து நிறுத்தம்|bus stop,synthetic; style=sign; kind=notice; size=0.34; aug=none; ocr=ok
+images/text/syn_text_00097.jpg,text,,திறந்துள்ளது / OPEN,திறந்துள்ளது|open,synthetic; style=sign; kind=notice; size=0.60; aug=motion; ocr=ok
+images/text/syn_text_00098.jpg,text,,காந்தி தெரு / Gandhi Street,காந்தி|gandhi,synthetic; style=sign; kind=street; size=0.42; aug=none; ocr=ok
+images/text/syn_text_00099.jpg,text,,திண்டுக்கல் / Dindigul,dindigul|திண்டுக்கல்,synthetic; style=sign; kind=road; size=0.60; aug=blur7+motion; ocr=ok
+images/text/syn_text_00100.jpg,text,,தர்மபுரி / Dharmapuri / 82 கி.மீ / 82 km,dharmapuri|தர்மபுரி,synthetic; style=sign; kind=road; size=0.43; aug=glare; ocr=ok
+images/text/syn_text_00101.jpg,text,,TOILET,கழிப்பறை|toilet,synthetic; style=sign; kind=notice; size=0.87; aug=blur7; ocr=ok
+images/text/syn_text_00102.jpg,text,,பள்ளி / SCHOOL,பள்ளி|school,synthetic; style=sign; kind=notice; size=0.65; aug=motion+dark; ocr=ok
+images/text/syn_text_00103.jpg,text,,மரக்காணம் / Marakkanam,marakkanam|மரக்காணம்,synthetic; style=sign; kind=road; size=0.57; aug=none; ocr=ok
+images/text/syn_text_00104.jpg,text,,மருந்தகம் / PHARMACY,மருந்தகம்|pharmacy,synthetic; style=sign; kind=notice; size=0.58; aug=blur3+dark; ocr=ok
+images/text/syn_text_00105.jpg,text,,அம்பேத்கர் தெரு / Ambedkar Street,அம்பேத்கர்|ambedkar,synthetic; style=sign; kind=street; size=0.56; aug=dark+glare+finger; ocr=ok
+images/text/syn_text_00106.jpg,text,,கிளாம்பாக்கம் / Kilambakkam / 86 கி.மீ / 86 km,kilambakkam|கிளாம்பாக்கம்,synthetic; style=sign; kind=road; size=0.72; aug=none; ocr=ok
+images/text/syn_text_00107.jpg,text,,மிஷன் வீதி / Mission Veedhi,மிஷன்|mission,synthetic; style=sign; kind=street; size=0.59; aug=glare; ocr=ok
+images/text/syn_text_00108.jpg,text,,காந்தி வீதி / Gandhi Veedhi,காந்தி|gandhi,synthetic; style=sign; kind=street; size=0.47; aug=blur5; ocr=ok
+images/text/syn_text_00109.jpg,text,,பெங்களூரு / Bengaluru / 35 கி.மீ / 35 km,bengaluru|பெங்களூரு|bangalore,synthetic; style=sign; kind=road; size=0.34; aug=none; ocr=ok
+images/text/syn_text_00110.jpg,text,,கிருஷ்ணகிரி / Krishnagiri,krishnagiri|கிருஷ்ணகிரி,synthetic; style=sign; kind=road; size=0.40; aug=none; ocr=ok
+images/text/syn_text_00111.jpg,text,,அம்பேத்கர் நகர் / Ambedkar Nagar,அம்பேத்கர்|ambedkar,synthetic; style=sign; kind=street; size=0.88; aug=none; ocr=ok
+images/text/syn_text_00112.jpg,text,,கன்னியாகுமரி / Kanyakumari,kanyakumari|கன்னியாகுமரி,synthetic; style=sign; kind=road; size=0.52; aug=none; ocr=ok
+images/text/syn_text_00113.jpg,text,,பாரதி நகர் / Bharathi Nagar,பாரதி|bharathi,synthetic; style=sign; kind=street; size=0.36; aug=none; ocr=ok
+images/text/syn_text_00114.jpg,text,,பஜார் நகர் / Bazaar Nagar,பஜார்|bazaar,synthetic; style=sign; kind=street; size=0.44; aug=motion; ocr=ok
+images/text/syn_text_00115.jpg,text,,கோயம்புத்தூர் / Coimbatore,coimbatore|கோயம்புத்தூர்|kovai,synthetic; style=sign; kind=road; size=0.65; aug=dark+glare+finger; ocr=ok
+images/text/syn_text_00116.jpg,text,,ஏரிக்கரை வீதி / Lake Veedhi,ஏரிக்கரை|lake,synthetic; style=sign; kind=street; size=0.82; aug=none; ocr=ok
+images/text/syn_text_00117.jpg,text,,பெரியார் வீதி / Periyar Veedhi,பெரியார்|periyar,synthetic; style=sign; kind=street; size=0.40; aug=glare; ocr=ok
+images/text/syn_text_00118.jpg,text,,மரக்காணம் / Marakkanam / 97 கி.மீ / 97 km,marakkanam|மரக்காணம்,synthetic; style=sign; kind=road; size=0.54; aug=motion; ocr=ok
+images/text/syn_text_00119.jpg,text,,வள்ளுவர் வீதி / Valluvar Veedhi,வள்ளுவர்|valluvar,synthetic; style=sign; kind=street; size=0.46; aug=blur5+dark+finger; ocr=ok
+images/text/syn_text_00120.jpg,text,,வெளியேறும் வழி / EXIT,வெளியேறும் வழி|exit,synthetic; style=sign; kind=notice; size=0.34; aug=none; ocr=ok
+images/text/syn_text_00121.jpg,text,,மருத்துவமனை,மருத்துவமனை|hospital,synthetic; style=sign; kind=notice; tamil_only; size=0.74; aug=motion+glare; ocr=ok
+images/text/syn_text_00122.jpg,text,,பஜார் வீதி / Bazaar Veedhi,பஜார்|bazaar,synthetic; style=sign; kind=street; size=0.57; aug=blur3+dark; ocr=ok
+images/text/syn_text_00123.jpg,text,,தபால் நிலையம் / POST OFFICE,தபால் நிலையம்|post office,synthetic; style=sign; kind=notice; size=0.56; aug=blur5+motion+dark; ocr=ok
+images/text/syn_text_00124.jpg,text,,மருந்தகம்,மருந்தகம்|pharmacy,synthetic; style=sign; kind=notice; tamil_only; size=0.82; aug=blur5; ocr=ok
+images/text/syn_text_00125.jpg,text,,DANGER HIGH VOLTAGE,மின்சார அபாயம்|danger high voltage,synthetic; style=sign; kind=notice; size=0.67; aug=none; ocr=ok
+images/text/syn_text_00126.jpg,text,,பெரியார் சாலை / Periyar Road,பெரியார்|periyar,synthetic; style=sign; kind=street; size=0.88; aug=dark; ocr=ok
+images/text/syn_text_00127.jpg,text,,கேளம்பாக்கம் / Kelambakkam,kelambakkam|கேளம்பாக்கம்,synthetic; style=sign; kind=road; size=0.74; aug=blur3; ocr=ok
+images/text/syn_text_00128.jpg,text,,பாரதி தெரு / Bharathi Street,பாரதி|bharathi,synthetic; style=sign; kind=street; size=0.38; aug=none; ocr=ok
+images/text/syn_text_00129.jpg,text,,காவல் நிலையம்,காவல் நிலையம்|police station,synthetic; style=sign; kind=notice; tamil_only; size=0.38; aug=dark; ocr=ok
+images/text/syn_text_00130.jpg,text,,கோவில் நகர் / Kovil Nagar,கோவில்|kovil,synthetic; style=sign; kind=street; size=0.47; aug=blur5+motion; ocr=ok
+images/text/syn_text_00131.jpg,text,,பல்லாவரம் / Pallavaram,pallavaram|பல்லாவரம்,synthetic; style=sign; kind=road; size=0.49; aug=blur7; ocr=ok
+images/text/syn_text_00132.jpg,text,,உணவகம்,உணவகம்|restaurant,synthetic; style=sign; kind=notice; tamil_only; size=0.56; aug=motion; ocr=ok
+images/text/syn_text_00133.jpg,text,,காமராஜர் வீதி / Kamarajar Veedhi,காமராஜர்|kamarajar,synthetic; style=sign; kind=street; size=0.67; aug=blur3+dark+glare; ocr=ok
+images/text/syn_text_00134.jpg,text,,மருத்துவமனை / HOSPITAL,மருத்துவமனை|hospital,synthetic; style=sign; kind=notice; size=0.76; aug=blur5; ocr=ok
+images/text/syn_text_00135.jpg,text,,பாரதி சாலை / Bharathi Road,பாரதி|bharathi,synthetic; style=sign; kind=street; size=0.85; aug=none; ocr=ok
+images/text/syn_text_00136.jpg,text,,காமராஜர் தெரு / Kamarajar Street,காமராஜர்|kamarajar,synthetic; style=sign; kind=street; size=0.58; aug=dark+glare; ocr=ok
+images/text/syn_text_00137.jpg,text,,கிளாம்பாக்கம் / Kilambakkam / 84 கி.மீ / 84 km,kilambakkam|கிளாம்பாக்கம்,synthetic; style=sign; kind=road; size=0.46; aug=none; ocr=ok
+images/text/syn_text_00138.jpg,text,,கிண்டி / Guindy / 126 கி.மீ / 126 km,guindy|கிண்டி,synthetic; style=sign; kind=road; size=0.59; aug=dark+finger; ocr=ok
+images/text/syn_text_00139.jpg,text,,தபால் நிலையம் / POST OFFICE,தபால் நிலையம்|post office,synthetic; style=sign; kind=notice; size=0.57; aug=dark; ocr=ok
+images/text/syn_text_00140.jpg,text,,மிஷன் தெரு / Mission Street,மிஷன்|mission,synthetic; style=sign; kind=street; size=0.61; aug=dark; ocr=ok
+images/text/syn_text_00141.jpg,text,,தபால் நிலையம் / POST OFFICE,தபால் நிலையம்|post office,synthetic; style=sign; kind=notice; size=0.79; aug=dark; ocr=ok
+images/text/syn_text_00142.jpg,text,,பல்லாவரம் / Pallavaram / 65 கி.மீ / 65 km,pallavaram|பல்லாவரம்,synthetic; style=sign; kind=road; size=0.40; aug=none; ocr=ok
+images/text/syn_text_00143.jpg,text,,கழிப்பறை / TOILET,கழிப்பறை|toilet,synthetic; style=sign; kind=notice; size=0.52; aug=none; ocr=ok
+images/text/syn_text_00144.jpg,text,,விருத்தாசலம் / Virudhachalam / 135 கி.மீ / 135 km,virudhachalam|விருத்தாசலம்|vriddhachalam,synthetic; style=sign; kind=road; size=0.34; aug=none; ocr=ok
+images/text/syn_text_00145.jpg,text,,வேளச்சேரி / Velachery / 27 கி.மீ / 27 km,velachery|வேளச்சேரி,synthetic; style=sign; kind=road; size=0.75; aug=none; ocr=ok
+images/text/syn_text_00146.jpg,text,,குடிநீர்,குடிநீர்|drinking water,synthetic; style=sign; kind=notice; tamil_only; size=0.52; aug=blur5+dark; ocr=ok
+images/text/syn_text_00147.jpg,text,,கோவில் சாலை / Kovil Road,கோவில்|kovil,synthetic; style=sign; kind=street; size=0.36; aug=blur7; ocr=ok
+images/text/syn_text_00148.jpg,text,,வெளியேறும் வழி / EXIT,வெளியேறும் வழி|exit,synthetic; style=sign; kind=notice; size=0.48; aug=none; ocr=ok
+images/text/syn_text_00149.jpg,text,,வேளச்சேரி / Velachery,velachery|வேளச்சேரி,synthetic; style=sign; kind=road; size=0.74; aug=blur3+dark; ocr=ok
+images/text/syn_text_00150.jpg,text,,பள்ளி நகர் / School Nagar,பள்ளி|school,synthetic; style=sign; kind=street; size=0.40; aug=none; ocr=ok
+images/text/syn_text_00151.jpg,text,,நாமக்கல் / Namakkal / 54 கி.மீ / 54 km,namakkal|நாமக்கல்,synthetic; style=sign; kind=road; size=0.57; aug=blur5+motion; ocr=ok
+images/text/syn_text_00152.jpg,text,,பஜார் சாலை / Bazaar Road,பஜார்|bazaar,synthetic; style=sign; kind=street; size=0.71; aug=blur5+glare; ocr=ok
+images/text/syn_text_00153.jpg,text,,மூடப்பட்டுள்ளது / CLOSED,மூடப்பட்டுள்ளது|closed,synthetic; style=sign; kind=notice; size=0.33; aug=blur3+motion; ocr=ok
+images/text/syn_text_00154.jpg,text,,நேரு தெரு / Nehru Street,நேரு|nehru,synthetic; style=sign; kind=street; size=0.87; aug=none; ocr=ok
+images/text/syn_text_00155.jpg,text,,நேரு நகர் / Nehru Nagar,நேரு|nehru,synthetic; style=sign; kind=street; size=0.88; aug=none; ocr=ok
+images/text/syn_text_00156.jpg,text,,பள்ளி நகர் / School Nagar,பள்ளி|school,synthetic; style=sign; kind=street; size=0.33; aug=blur7; ocr=ok
+images/text/syn_text_00157.jpg,text,,கடற்கரை தெரு / Beach Street,கடற்கரை|beach,synthetic; style=sign; kind=street; size=0.74; aug=dark+finger; ocr=ok
+images/text/syn_text_00158.jpg,text,,பஜார் தெரு / Bazaar Street,பஜார்|bazaar,synthetic; style=sign; kind=street; size=0.87; aug=blur5+glare; ocr=ok
+images/text/syn_text_00159.jpg,text,,கழிப்பறை / TOILET,கழிப்பறை|toilet,synthetic; style=sign; kind=notice; size=0.50; aug=none; ocr=ok
+images/text/syn_text_00160.jpg,text,,ஆவடி / Avadi,avadi|ஆவடி,synthetic; style=sign; kind=road; size=0.39; aug=dark; ocr=ok
+images/text/syn_text_00161.jpg,text,,அம்பேத்கர் தெரு / Ambedkar Street,அம்பேத்கர்|ambedkar,synthetic; style=sign; kind=street; size=0.35; aug=none; ocr=ok
+images/text/syn_text_00162.jpg,text,,மின்சார அபாயம்,மின்சார அபாயம்|danger high voltage,synthetic; style=sign; kind=notice; tamil_only; size=0.60; aug=glare; ocr=ok
+images/text/syn_text_00163.jpg,text,,SCHOOL ZONE,பள்ளி மண்டலம்|school zone,synthetic; style=sign; kind=notice; size=0.36; aug=glare; ocr=ok
+images/text/syn_text_00164.jpg,text,,கடற்கரை சாலை / Beach Road,கடற்கரை|beach,synthetic; style=sign; kind=street; size=0.35; aug=none; ocr=ok
+images/text/syn_text_00165.jpg,text,,காமராஜர் தெரு / Kamarajar Street,காமராஜர்|kamarajar,synthetic; style=sign; kind=street; size=0.88; aug=none; ocr=ok
+images/text/syn_text_00166.jpg,text,,தர்மபுரி / Dharmapuri / 166 கி.மீ / 166 km,dharmapuri|தர்மபுரி,synthetic; style=sign; kind=road; size=0.67; aug=blur5; ocr=ok
+images/text/syn_text_00167.jpg,text,,தபால் நிலையம்,தபால் நிலையம்|post office,synthetic; style=sign; kind=notice; tamil_only; size=0.46; aug=motion; ocr=ok
+images/text/syn_text_00168.jpg,text,,ரயில் நிலையம் / RAILWAY STATION,ரயில் நிலையம்|railway station,synthetic; style=sign; kind=notice; size=0.52; aug=motion; ocr=ok
+images/text/syn_text_00169.jpg,text,,திருச்சி / Trichy,trichy|திருச்சி|tiruchirappalli|tiruchi,synthetic; style=sign; kind=road; size=0.75; aug=blur7; ocr=ok
+images/text/syn_text_00170.jpg,text,,திருவண்ணாமலை / Tiruvannamalai,tiruvannamalai|திருவண்ணாமலை|thiruvannamalai,synthetic; style=sign; kind=road; size=0.71; aug=motion; ocr=ok
+images/text/syn_text_00171.jpg,text,,அபாயம் / DANGER,அபாயம்|danger,synthetic; style=sign; kind=notice; size=0.61; aug=none; ocr=ok
+images/text/syn_text_00172.jpg,text,,தபால் நிலையம் / POST OFFICE,தபால் நிலையம்|post office,synthetic; style=sign; kind=notice; size=0.50; aug=none; ocr=ok
+images/text/syn_text_00173.jpg,text,,அபாயம்,அபாயம்|danger,synthetic; style=sign; kind=notice; tamil_only; size=0.41; aug=none; ocr=ok
+images/text/syn_text_00174.jpg,text,,ஏரிக்கரை வீதி / Lake Veedhi,ஏரிக்கரை|lake,synthetic; style=sign; kind=street; size=0.43; aug=none; ocr=ok
+images/text/syn_text_00175.jpg,text,,அம்பேத்கர் தெரு / Ambedkar Street,அம்பேத்கர்|ambedkar,synthetic; style=sign; kind=street; size=0.77; aug=dark; ocr=ok
+images/text/syn_text_00176.jpg,text,,பேருந்து நிறுத்தம்,பேருந்து நிறுத்தம்|bus stop,synthetic; style=sign; kind=notice; tamil_only; size=0.70; aug=none; ocr=ok
+images/text/syn_text_00177.jpg,text,,வெளியேறும் வழி / EXIT,வெளியேறும் வழி|exit,synthetic; style=sign; kind=notice; size=0.82; aug=blur5; ocr=ok
+images/text/syn_text_00178.jpg,text,,அண்ணா சாலை / Anna Road,அண்ணா|anna,synthetic; style=sign; kind=street; size=0.50; aug=motion; ocr=ok
+images/text/syn_text_00179.jpg,text,,நூலகம் / LIBRARY,நூலகம்|library,synthetic; style=sign; kind=notice; size=0.49; aug=none; ocr=ok
+images/text/syn_text_00180.jpg,text,,தஞ்சாவூர் / Thanjavur,thanjavur|தஞ்சாவூர்|tanjore,synthetic; style=sign; kind=road; size=0.83; aug=blur3+glare; ocr=ok
+images/text/syn_text_00181.jpg,text,,தஞ்சாவூர் / Thanjavur,thanjavur|தஞ்சாவூர்|tanjore,synthetic; style=sign; kind=road; size=0.36; aug=motion; ocr=ok
+images/text/syn_text_00182.jpg,text,,குடிநீர் / DRINKING WATER,குடிநீர்|drinking water,synthetic; style=sign; kind=notice; size=0.63; aug=none; ocr=ok
+images/text/syn_text_00183.jpg,text,,ராமேஸ்வரம் / Rameswaram / 67 கி.மீ / 67 km,rameswaram|ராமேஸ்வரம்,synthetic; style=sign; kind=road; size=0.77; aug=none; ocr=ok
+images/text/syn_text_00184.jpg,text,,சென்னை / Chennai / 167 கி.மீ / 167 km,chennai|சென்னை|madras,synthetic; style=sign; kind=road; size=0.60; aug=motion; ocr=ok
+images/text/syn_text_00185.jpg,text,,வங்கி,வங்கி|bank,synthetic; style=sign; kind=notice; tamil_only; size=0.63; aug=none; ocr=ok
+images/text/syn_text_00186.jpg,text,,அரியாங்குப்பம் / Ariyankuppam,ariyankuppam|அரியாங்குப்பம்,synthetic; style=sign; kind=road; size=0.50; aug=motion+glare; ocr=ok
+images/text/syn_text_00187.jpg,text,,நேரு நகர் / Nehru Nagar,நேரு|nehru,synthetic; style=sign; kind=street; size=0.36; aug=none; ocr=ok
+images/text/syn_text_00188.jpg,text,,பள்ளி,பள்ளி|school,synthetic; style=sign; kind=notice; tamil_only; size=0.74; aug=motion; ocr=ok
+images/text/syn_text_00189.jpg,text,,திருவாரூர் / Thiruvarur,thiruvarur|திருவாரூர்|tiruvarur,synthetic; style=sign; kind=road; size=0.56; aug=none; ocr=ok
+images/text/syn_text_00190.jpg,text,,வாகன நிறுத்தம்,வாகன நிறுத்தம்|parking,synthetic; style=sign; kind=notice; tamil_only; size=0.45; aug=glare; ocr=ok
+images/text/syn_text_00191.jpg,text,,பெரியார் நகர் / Periyar Nagar,பெரியார்|periyar,synthetic; style=sign; kind=street; size=0.69; aug=motion+dark; ocr=ok
+images/text/syn_text_00192.jpg,text,,காவல் நிலையம்,காவல் நிலையம்|police station,synthetic; style=sign; kind=notice; tamil_only; size=0.75; aug=blur3+dark; ocr=ok
+images/text/syn_text_00193.jpg,text,,ராமநாதபுரம் / Ramanathapuram,ramanathapuram|ராமநாதபுரம்,synthetic; style=sign; kind=road; size=0.65; aug=blur3+dark; ocr=ok
+images/text/syn_text_00194.jpg,text,,மருத்துவமனை / HOSPITAL,மருத்துவமனை|hospital,synthetic; style=sign; kind=notice; size=0.55; aug=finger; ocr=ok
+images/text/syn_text_00195.jpg,text,,கோவில் தெரு / Kovil Street,கோவில்|kovil,synthetic; style=sign; kind=street; size=0.34; aug=glare; ocr=ok
+images/text/syn_text_00196.jpg,text,,பள்ளி சாலை / School Road,பள்ளி|school,synthetic; style=sign; kind=street; size=0.59; aug=none; ocr=ok
+images/text/syn_text_00197.jpg,text,,பேருந்து நிறுத்தம் / BUS STOP,பேருந்து நிறுத்தம்|bus stop,synthetic; style=sign; kind=notice; size=0.52; aug=motion; ocr=ok
+images/text/syn_text_00198.jpg,text,,மிஷன் வீதி / Mission Veedhi,மிஷன்|mission,synthetic; style=sign; kind=street; size=0.38; aug=blur7; ocr=ok
+images/text/syn_text_00199.jpg,text,,அவசர வழி / EMERGENCY EXIT,அவசர வழி|emergency exit,synthetic; style=sign; kind=notice; size=0.86; aug=blur5+motion+glare+finger; ocr=ok
+images/text/syn_text_00200.jpg,text,,கரூர் / Karur,karur|கரூர்,synthetic; style=sign; kind=road; size=0.77; aug=finger; ocr=ok
+images/text/syn_text_00201.jpg,text,,காந்தி வீதி / Gandhi Veedhi,காந்தி|gandhi,synthetic; style=sign; kind=street; size=0.54; aug=none; ocr=ok
+images/text/syn_text_00202.jpg,text,,கரூர் / Karur / 11 கி.மீ / 11 km,karur|கரூர்,synthetic; style=sign; kind=road; size=0.80; aug=none; ocr=ok
+images/text/syn_text_00203.jpg,text,,நேரு சாலை / Nehru Road,நேரு|nehru,synthetic; style=sign; kind=street; size=0.68; aug=none; ocr=ok
+images/text/syn_text_00204.jpg,text,,மிஷன் சாலை / Mission Road,மிஷன்|mission,synthetic; style=sign; kind=street; size=0.64; aug=blur5; ocr=ok
+images/text/syn_text_00205.jpg,text,,காமராஜர் சாலை / Kamarajar Road,காமராஜர்|kamarajar,synthetic; style=sign; kind=street; size=0.37; aug=none; ocr=ok
+images/text/syn_text_00206.jpg,text,,ஏரிக்கரை நகர் / Lake Nagar,ஏரிக்கரை|lake,synthetic; style=sign; kind=street; size=0.57; aug=motion; ocr=ok
+images/text/syn_text_00207.jpg,text,,கோவில் நகர் / Kovil Nagar,கோவில்|kovil,synthetic; style=sign; kind=street; size=0.66; aug=motion+glare; ocr=ok
+images/text/syn_text_00208.jpg,text,,பள்ளி நகர் / School Nagar,பள்ளி|school,synthetic; style=sign; kind=street; size=0.44; aug=glare+finger; ocr=ok
+images/text/syn_text_00209.jpg,text,,அண்ணா நகர் / Anna Nagar,anna nagar|அண்ணா நகர்,synthetic; style=sign; kind=road; size=0.85; aug=none; ocr=ok
+images/text/syn_text_00210.jpg,text,,ரயில் நிலையம்,ரயில் நிலையம்|railway station,synthetic; style=sign; kind=notice; tamil_only; size=0.62; aug=blur5; ocr=ok
+images/text/syn_text_00211.jpg,text,,அபாயம் / DANGER,அபாயம்|danger,synthetic; style=sign; kind=notice; size=0.83; aug=dark; ocr=ok
+images/text/syn_text_00212.jpg,text,,கோவில் தெரு / Kovil Street,கோவில்|kovil,synthetic; style=sign; kind=street; size=0.71; aug=none; ocr=ok
+images/text/syn_text_00213.jpg,text,,பெரியார் தெரு / Periyar Street,பெரியார்|periyar,synthetic; style=sign; kind=street; size=0.34; aug=none; ocr=ok
+images/text/syn_text_00214.jpg,text,,பாரதி நகர் / Bharathi Nagar,பாரதி|bharathi,synthetic; style=sign; kind=street; size=0.66; aug=dark; ocr=ok
+images/text/syn_text_00215.jpg,text,,மருத்துவமனை / HOSPITAL,மருத்துவமனை|hospital,synthetic; style=sign; kind=notice; size=0.47; aug=motion; ocr=ok
+images/text/syn_text_00216.jpg,text,,அபாயம்,அபாயம்|danger,synthetic; style=sign; kind=notice; tamil_only; size=0.39; aug=none; ocr=ok
+images/text/syn_text_00217.jpg,text,,பேருந்து நிறுத்தம்,பேருந்து நிறுத்தம்|bus stop,synthetic; style=sign; kind=notice; tamil_only; size=0.67; aug=none; ocr=ok
+images/text/syn_text_00218.jpg,text,,EMERGENCY EXIT,அவசர வழி|emergency exit,synthetic; style=sign; kind=notice; size=0.89; aug=motion; ocr=ok
+images/text/syn_text_00219.jpg,text,,பஜார் சாலை / Bazaar Road,பஜார்|bazaar,synthetic; style=sign; kind=street; size=0.55; aug=finger; ocr=ok
+images/text/syn_text_00220.jpg,text,,எச்சரிக்கை / CAUTION,எச்சரிக்கை|caution,synthetic; style=sign; kind=notice; size=0.45; aug=dark; ocr=ok
+images/text/syn_text_00221.jpg,text,,பல்லாவரம் / Pallavaram / 62 கி.மீ / 62 km,pallavaram|பல்லாவரம்,synthetic; style=sign; kind=road; size=0.78; aug=dark; ocr=ok
+images/text/syn_text_00222.jpg,text,,பள்ளி மண்டலம் / SCHOOL ZONE,பள்ளி மண்டலம்|school zone,synthetic; style=sign; kind=notice; size=0.80; aug=dark; ocr=ok
+images/text/syn_text_00223.jpg,text,,பள்ளி நகர் / School Nagar,பள்ளி|school,synthetic; style=sign; kind=street; size=0.63; aug=dark; ocr=ok
+images/text/syn_text_00224.jpg,text,,ரயில் நிலையம் / RAILWAY STATION,ரயில் நிலையம்|railway station,synthetic; style=sign; kind=notice; size=0.48; aug=blur5; ocr=ok
+images/text/syn_text_00225.jpg,text,,மிஷன் வீதி / Mission Veedhi,மிஷன்|mission,synthetic; style=sign; kind=street; size=0.49; aug=none; ocr=ok
+images/text/syn_text_00226.jpg,text,,காலாப்பட்டு / Kalapet / 28 கி.மீ / 28 km,kalapet|காலாப்பட்டு,synthetic; style=sign; kind=road; size=0.54; aug=glare; ocr=ok
+images/text/syn_text_00227.jpg,text,,கழிப்பறை,கழிப்பறை|toilet,synthetic; style=sign; kind=notice; tamil_only; size=0.65; aug=motion+dark; ocr=ok
+images/text/syn_text_00228.jpg,text,,உணவகம் / RESTAURANT,உணவகம்|restaurant,synthetic; style=sign; kind=notice; size=0.74; aug=dark; ocr=ok
+images/text/syn_text_00229.jpg,text,,திருச்சி / Trichy,trichy|திருச்சி|tiruchirappalli|tiruchi,synthetic; style=sign; kind=road; size=0.84; aug=none; ocr=ok
+images/text/syn_text_00230.jpg,text,,உழவர்கரை / Uzhavarkarai,uzhavarkarai|உழவர்கரை,synthetic; style=sign; kind=road; size=0.31; aug=none; ocr=ok
+images/text/syn_text_00231.jpg,text,,திறந்துள்ளது / OPEN,திறந்துள்ளது|open,synthetic; style=sign; kind=notice; size=0.69; aug=blur5; ocr=ok
+images/text/syn_text_00232.jpg,text,,கடற்கரை வீதி / Beach Veedhi,கடற்கரை|beach,synthetic; style=sign; kind=street; size=0.75; aug=dark; ocr=ok
+images/text/syn_text_00233.jpg,text,,அம்பேத்கர் வீதி / Ambedkar Veedhi,அம்பேத்கர்|ambedkar,synthetic; style=sign; kind=street; size=0.57; aug=blur5+motion; ocr=ok
+images/text/syn_text_00234.jpg,text,,நாகப்பட்டினம் / Nagapattinam,nagapattinam|நாகப்பட்டினம்,synthetic; style=sign; kind=road; size=0.48; aug=glare; ocr=ok
+images/text/syn_text_00235.jpg,text,,வேலூர் / Vellore,vellore|வேலூர்,synthetic; style=sign; kind=road; size=0.55; aug=blur3+finger; ocr=ok
+images/text/syn_text_00236.jpg,text,,அவசர வழி / EMERGENCY EXIT,அவசர வழி|emergency exit,synthetic; style=sign; kind=notice; size=0.32; aug=glare; ocr=ok
+images/text/syn_text_00237.jpg,text,,கழிப்பறை,கழிப்பறை|toilet,synthetic; style=sign; kind=notice; tamil_only; size=0.87; aug=dark; ocr=ok
+images/text/syn_text_00238.jpg,text,,காந்தி நகர் / Gandhi Nagar,காந்தி|gandhi,synthetic; style=sign; kind=street; size=0.61; aug=motion+dark; ocr=ok
+images/text/syn_text_00239.jpg,text,,கடற்கரை தெரு / Beach Street,கடற்கரை|beach,synthetic; style=sign; kind=street; size=0.80; aug=motion; ocr=ok
+images/text/syn_text_00240.jpg,text,,கிருஷ்ணகிரி / Krishnagiri / 75 கி.மீ / 75 km,krishnagiri|கிருஷ்ணகிரி,synthetic; style=sign; kind=road; size=0.69; aug=blur3; ocr=ok
+images/text/syn_text_00241.jpg,text,,அபாயம் / DANGER,அபாயம்|danger,synthetic; style=sign; kind=notice; size=0.71; aug=motion; ocr=ok
+images/text/syn_text_00242.jpg,text,,பஜார் தெரு / Bazaar Street,பஜார்|bazaar,synthetic; style=sign; kind=street; size=0.74; aug=dark; ocr=ok
+images/text/syn_text_00243.jpg,text,,வேகத்தடை / SPEED BREAKER,வேகத்தடை|speed breaker,synthetic; style=sign; kind=notice; size=0.51; aug=blur5; ocr=ok
+images/text/syn_text_00244.jpg,text,,நேரு சாலை / Nehru Road,நேரு|nehru,synthetic; style=sign; kind=street; size=0.41; aug=blur7; ocr=ok
+images/text/syn_text_00245.jpg,text,,செங்குன்றம் / Red Hills,red hills|செங்குன்றம்|sengundram,synthetic; style=sign; kind=road; size=0.57; aug=none; ocr=ok
+images/text/syn_text_00246.jpg,text,,மயிலாப்பூர் / Mylapore,mylapore|மயிலாப்பூர்,synthetic; style=sign; kind=road; size=0.84; aug=none; ocr=ok
+images/text/syn_text_00247.jpg,text,,பாரதி வீதி / Bharathi Veedhi,பாரதி|bharathi,synthetic; style=sign; kind=street; size=0.77; aug=dark; ocr=ok
+images/text/syn_text_00248.jpg,text,,தபால் நிலையம்,தபால் நிலையம்|post office,synthetic; style=sign; kind=notice; tamil_only; size=0.74; aug=dark; ocr=miss
+images/text/syn_text_00249.jpg,text,,வள்ளுவர் நகர் / Valluvar Nagar,வள்ளுவர்|valluvar,synthetic; style=sign; kind=street; size=0.49; aug=blur7; ocr=ok
+images/text/syn_text_00250.jpg,text,,நூலகம் / LIBRARY,நூலகம்|library,synthetic; style=sign; kind=notice; size=0.38; aug=none; ocr=ok
+images/text/syn_text_00251.jpg,text,,பஜார் சாலை / Bazaar Road,பஜார்|bazaar,synthetic; style=sign; kind=street; size=0.44; aug=none; ocr=ok
+images/text/syn_text_00252.jpg,text,,நாமக்கல் / Namakkal / 32 கி.மீ / 32 km,namakkal|நாமக்கல்,synthetic; style=sign; kind=road; size=0.58; aug=blur7; ocr=ok
+images/text/syn_text_00253.jpg,text,,நேரு தெரு / Nehru Street,நேரு|nehru,synthetic; style=sign; kind=street; size=0.61; aug=blur3+motion; ocr=ok
+images/text/syn_text_00254.jpg,text,,வேளச்சேரி / Velachery,velachery|வேளச்சேரி,synthetic; style=sign; kind=road; size=0.79; aug=dark; ocr=ok
+images/text/syn_text_00255.jpg,text,,வாகன நிறுத்தம் / PARKING,வாகன நிறுத்தம்|parking,synthetic; style=sign; kind=notice; size=0.34; aug=blur7; ocr=ok
+images/text/syn_text_00256.jpg,text,,காந்தி தெரு / Gandhi Street,காந்தி|gandhi,synthetic; style=sign; kind=street; size=0.43; aug=blur3; ocr=ok
+images/text/syn_text_00257.jpg,text,,கடற்கரை நகர் / Beach Nagar,கடற்கரை|beach,synthetic; style=sign; kind=street; size=0.30; aug=blur3; ocr=ok
+images/text/syn_text_00258.jpg,text,,மருந்தகம் / PHARMACY,மருந்தகம்|pharmacy,synthetic; style=sign; kind=notice; size=0.48; aug=dark+glare; ocr=ok
+images/text/syn_text_00259.jpg,text,,பேருந்து நிறுத்தம் / BUS STOP,பேருந்து நிறுத்தம்|bus stop,synthetic; style=sign; kind=notice; size=0.31; aug=none; ocr=ok
+images/text/syn_text_00260.jpg,text,,ஏரிக்கரை நகர் / Lake Nagar,ஏரிக்கரை|lake,synthetic; style=sign; kind=street; size=0.50; aug=dark; ocr=ok
+images/text/syn_text_00261.jpg,text,,நேரு வீதி / Nehru Veedhi,நேரு|nehru,synthetic; style=sign; kind=street; size=0.65; aug=blur7+dark; ocr=ok
+images/text/syn_text_00262.jpg,text,,மிஷன் நகர் / Mission Nagar,மிஷன்|mission,synthetic; style=sign; kind=street; size=0.46; aug=dark; ocr=ok
+images/text/syn_text_00263.jpg,text,,குடிநீர் / DRINKING WATER,குடிநீர்|drinking water,synthetic; style=sign; kind=notice; size=0.85; aug=glare; ocr=ok
+images/text/syn_text_00264.jpg,text,,விருத்தாசலம் / Virudhachalam,virudhachalam|விருத்தாசலம்|vriddhachalam,synthetic; style=sign; kind=road; size=0.47; aug=blur3; ocr=ok
+images/text/syn_text_00265.jpg,text,,கோவில் தெரு / Kovil Street,கோவில்|kovil,synthetic; style=sign; kind=street; size=0.64; aug=blur7; ocr=ok
+images/text/syn_text_00266.jpg,text,,மின்சார அபாயம் / DANGER HIGH VOLTAGE,மின்சார அபாயம்|danger high voltage,synthetic; style=sign; kind=notice; size=0.83; aug=blur7+dark+glare+finger; ocr=ok
+images/text/syn_text_00267.jpg,text,,அண்ணா நகர் / Anna Nagar,அண்ணா|anna,synthetic; style=sign; kind=street; size=0.79; aug=none; ocr=ok
+images/text/syn_text_00268.jpg,text,,பள்ளி நகர் / School Nagar,பள்ளி|school,synthetic; style=sign; kind=street; size=0.32; aug=glare; ocr=ok
+images/text/syn_text_00269.jpg,text,,தபால் நிலையம் / POST OFFICE,தபால் நிலையம்|post office,synthetic; style=sign; kind=notice; size=0.31; aug=blur7; ocr=ok
+images/text/syn_text_00270.jpg,text,,பண்ருட்டி / Panruti / 47 கி.மீ / 47 km,panruti|பண்ருட்டி,synthetic; style=sign; kind=road; size=0.50; aug=none; ocr=ok
+images/text/syn_text_00271.jpg,text,,CLOSED,மூடப்பட்டுள்ளது|closed,synthetic; style=sign; kind=notice; size=0.63; aug=blur7+dark+glare; ocr=ok
+images/text/syn_text_00272.jpg,text,,விருத்தாசலம் / Virudhachalam / 156 கி.மீ / 156 km,virudhachalam|விருத்தாசலம்|vriddhachalam,synthetic; style=sign; kind=road; size=0.81; aug=blur7+dark+glare; ocr=ok
+images/text/syn_text_00273.jpg,text,,வள்ளுவர் சாலை / Valluvar Road,வள்ளுவர்|valluvar,synthetic; style=sign; kind=street; size=0.87; aug=motion+dark; ocr=ok
+images/text/syn_text_00274.jpg,text,,தபால் நிலையம் / POST OFFICE,தபால் நிலையம்|post office,synthetic; style=sign; kind=notice; size=0.84; aug=none; ocr=ok
+images/text/syn_text_00275.jpg,text,,காவல் நிலையம் / POLICE STATION,காவல் நிலையம்|police station,synthetic; style=sign; kind=notice; size=0.32; aug=none; ocr=ok
+images/text/syn_text_00276.jpg,text,,திருவண்ணாமலை / Tiruvannamalai,tiruvannamalai|திருவண்ணாமலை|thiruvannamalai,synthetic; style=sign; kind=road; size=0.70; aug=none; ocr=ok
+images/text/syn_text_00277.jpg,text,,தபால் நிலையம்,தபால் நிலையம்|post office,synthetic; style=sign; kind=notice; tamil_only; size=0.41; aug=none; ocr=ok
+images/text/syn_text_00278.jpg,text,,கொடைக்கானல் / Kodaikanal,kodaikanal|கொடைக்கானல்,synthetic; style=sign; kind=road; size=0.53; aug=blur5+dark; ocr=ok
+images/text/syn_text_00279.jpg,text,,வேகத்தடை,வேகத்தடை|speed breaker,synthetic; style=sign; kind=notice; tamil_only; size=0.72; aug=none; ocr=ok
+images/text/syn_text_00280.jpg,text,,மின்சார அபாயம் / DANGER HIGH VOLTAGE,மின்சார அபாயம்|danger high voltage,synthetic; style=sign; kind=notice; size=0.80; aug=blur7; ocr=ok
+images/text/syn_text_00281.jpg,text,,மதகடிப்பட்டு / Madagadipet,madagadipet|மதகடிப்பட்டு,synthetic; style=sign; kind=road; size=0.35; aug=none; ocr=ok
+images/text/syn_text_00282.jpg,text,,நெய்வேலி / Neyveli,neyveli|நெய்வேலி,synthetic; style=sign; kind=road; size=0.45; aug=glare; ocr=ok
+images/text/syn_text_00283.jpg,text,,பூந்தமல்லி / Poonamallee / 101 கி.மீ / 101 km,poonamallee|பூந்தமல்லி,synthetic; style=sign; kind=road; size=0.49; aug=blur5; ocr=ok
+images/text/syn_text_00284.jpg,text,,காமராஜர் சாலை / Kamarajar Road,காமராஜர்|kamarajar,synthetic; style=sign; kind=street; size=0.38; aug=none; ocr=ok
+images/text/syn_text_00285.jpg,text,,வங்கி / BANK,வங்கி|bank,synthetic; style=sign; kind=notice; size=0.36; aug=motion; ocr=ok
+images/text/syn_text_00286.jpg,text,,நாமக்கல் / Namakkal / 175 கி.மீ / 175 km,namakkal|நாமக்கல்,synthetic; style=sign; kind=road; size=0.88; aug=glare; ocr=ok
+images/text/syn_text_00287.jpg,text,,அண்ணா வீதி / Anna Veedhi,அண்ணா|anna,synthetic; style=sign; kind=street; size=0.48; aug=dark; ocr=ok
+images/text/syn_text_00288.jpg,text,,காமராஜர் சாலை / Kamarajar Road,காமராஜர்|kamarajar,synthetic; style=sign; kind=street; size=0.32; aug=none; ocr=ok
+images/text/syn_text_00289.jpg,text,,தபால் நிலையம் / POST OFFICE,தபால் நிலையம்|post office,synthetic; style=sign; kind=notice; size=0.89; aug=blur3+motion+dark; ocr=ok
+images/text/syn_text_00290.jpg,text,,மருந்தகம்,மருந்தகம்|pharmacy,synthetic; style=sign; kind=notice; tamil_only; size=0.35; aug=none; ocr=ok
+images/text/syn_text_00291.jpg,text,,காமராஜர் தெரு / Kamarajar Street,காமராஜர்|kamarajar,synthetic; style=sign; kind=street; size=0.52; aug=motion; ocr=ok
+images/text/syn_text_00292.jpg,text,,கடற்கரை நகர் / Beach Nagar,கடற்கரை|beach,synthetic; style=sign; kind=street; size=0.86; aug=none; ocr=ok
+images/text/syn_text_00293.jpg,text,,கடற்கரை நகர் / Beach Nagar,கடற்கரை|beach,synthetic; style=sign; kind=street; size=0.52; aug=none; ocr=ok
+images/text/syn_text_00294.jpg,text,,மிஷன் தெரு / Mission Street,மிஷன்|mission,synthetic; style=sign; kind=street; size=0.67; aug=none; ocr=ok
+images/text/syn_text_00295.jpg,text,,கடலூர் / Cuddalore / 53 கி.மீ / 53 km,cuddalore|கடலூர்,synthetic; style=sign; kind=road; size=0.72; aug=none; ocr=ok
+images/text/syn_text_00296.jpg,text,,வங்கி / BANK,வங்கி|bank,synthetic; style=sign; kind=notice; size=0.35; aug=dark; ocr=ok
+images/text/syn_text_00297.jpg,text,,பெரம்பூர் / Perambur / 166 கி.மீ / 166 km,perambur|பெரம்பூர்,synthetic; style=sign; kind=road; size=0.45; aug=none; ocr=ok
+images/text/syn_text_00298.jpg,text,,ரயில் நிலையம் / RAILWAY STATION,ரயில் நிலையம்|railway station,synthetic; style=sign; kind=notice; size=0.35; aug=none; ocr=ok
+images/text/syn_text_00299.jpg,text,,புகை பிடிக்கக் கூடாது / NO SMOKING,புகை பிடிக்கக் கூடாது|no smoking,synthetic; style=sign; kind=notice; size=0.53; aug=blur5+motion; ocr=ok

@@ -21,6 +21,14 @@ data/test_set/images/**/*.jpg
 data/test_set/images/**/*.png
 data/raw/
 
+# Training frames from videos (frames.csv is kept)
+data/train_pool/images/
+
+# Synthetic images (re-made any time by ml/data/make_synthetic.py; labels.csv is kept)
+data/synthetic/images/
+data/public/images/
+data/test_generated/images/
+
 # OS / editors
 .DS_Store
 .vscode/
@@ -29,3 +37,6 @@ data/raw/
 # Flutter (Phase 4)
 app/build/
 app/.dart_tool/
+
+# Upload for Kaggle (re-made any time by ml/train/pack_kaggle.py)
+data/kaggle/

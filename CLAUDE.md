@@ -22,7 +22,7 @@ confidence check, hazard alerts, medicine reminders.
 | VLM | SmolVLM2 family (256M for weak phones, 500M main) |
 | Fine-tuning | QLoRA (PEFT) on Kaggle free GPU; MLX LoRA on the Mac as an option |
 | Phone runtime for VLM | llama.cpp (GGUF, 4-bit) — works on Android and iOS |
-| Detector / depth | YOLO (small) + Depth Anything V2 Small via LiteRT / ONNX Runtime / Core ML |
+| Detector / depth | YOLO26n (nano) + Depth Anything V2 Small via LiteRT / ONNX Runtime / Core ML |
 | App | Flutter (one codebase, Android + iOS) |
 | Voice | Phone's built-in TTS (Tamil + English), offline |
 | Reminders | Local notifications + SQLite |
@@ -44,13 +44,14 @@ confidence check, hazard alerts, medicine reminders.
 - `app/` — Flutter app (Phase 4)
 
 ## Current status
-Phase 1 done (Dec 2026): Python env = conda `vision-assist` (Python 3.11). Test set = 30 Wikimedia Commons
-photos (`data/test_set/sources.csv`; photos not in git). Baselines: all models 23–33 %; analysis and decisions in
-`results/baseline_analysis.md` (Tamil via OCR, fine-tune 256M first, medicine expiry only if OCR confirms).
-Waiting on Sivabalan: ~20 own iPhone test photos (task 1.10).
+Phase 1 done (Dec 2026): Python env = conda `vision-assist` (Python 3.11). Test set = 50 photos: 40 Wikimedia
+Commons + 10 own iPhone medicine strips (`data/test_set/sources.csv`; photos not in git). Baselines: all models 18–24 %
+(23–33 % on the first 30); analysis and decisions in `results/baseline_analysis.md` (Tamil via OCR, fine-tune 256M first,
+medicine expiry only if OCR confirms). Waiting on Sivabalan: check the 10 strip labels. Do not ask for more photos: use open-licence web photos or generate them.
 Phase 2 started: Tamil OCR test done (`results/ocr_tamil_analysis.md`): PaddleOCR PP-OCRv5 mobile chosen
 (4/7 Tamil keywords exact vs 1/7 Tesseract); near misses to be fixed with a place-name list.
-Next: place-name list, then Tamil text and bus route board data collection.
+Phase 2 data is ready. Phase 3 started: QLoRA code in `ml/train/`; next is running the Kaggle notebook.
+**Latest state and next steps: `docs/HANDOVER.md` (read it first).**
 
 ## Working rules
 - Run `python ml/tests/test_pipeline.py` after changing anything in `ml/baseline/`.

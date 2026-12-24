@@ -1,0 +1,601 @@
+image_path,mode,near,readable,route_found,ocr_text
+images/bus/syn_bus_00000.jpg,bus,1.00,yes,yes,கடலூர் 510G வழி: ஓதூர் CUDDALORE 50
+images/bus/syn_bus_00001.jpg,bus,1.00,yes,yes,மயிலாப்பூர் - ராமேஸ்வரம் D233 MYLAPORE - RAMESWARAM
+images/bus/syn_bus_00002.jpg,bus,1.00,yes,yes,உழவர். ரகரை 197X a கிருன்ணகிரி UZHAVARKARAI
+images/bus/syn_bus_00003.jpg,bus,0.79,yes,yes,11X ்வரம்-செங்குன்றம் ROAMESWAGRAN-SED HLLS
+images/bus/syn_bus_00004.jpg,bus,1.00,yes,yes,திண்டிவனம் 178X வழி: மரப்பாலம்
+images/bus/syn_bus_00005.jpg,bus,1.00,yes,yes,வடபழனி 247M VADAPALANI
+images/bus/syn_bus_00006.jpg,bus,1.00,yes,yes,266 திருவொற்றியூர் - திண்டிவனம் THIRUVOTTIYUR - TINDIVANAM
+images/bus/syn_bus_00007.jpg,bus,1.00,yes,yes,ஊட்டி 239 வழி: மயிலாடுதுறை OOTY
+images/bus/syn_bus_00008.jpg,bus,1.00,yes,yes,எழும்பூர் 304N வழி: வில்லியனூர்
+images/bus/syn_bus_00009.jpg,bus,1.00,yes,yes,திருக்கனூர் 122M வழி புதுக்காட்டை THIRUKANUR
+images/bus/syn_bus_00010.jpg,bus,1.00,yes,yes,கலிதீர்த்தாள்குப்பம் 178S KALITHEERTHALKUPPAM
+images/bus/syn_bus_00011.jpg,bus,1.00,yes,yes,S189 உளுந்தூர்பேட்டை - புதுச்சேரி
+images/bus/syn_bus_00012.jpg,bus,1.00,yes,yes,361D கோயம்பேடு
+images/bus/syn_bus_00013.jpg,bus,1.00,yes,yes,கோரிமேடு 464E GORIMEDU
+images/bus/syn_bus_00014.jpg,bus,1.00,yes,yes,கோரிமேடு 312C GORIMEDU
+images/bus/syn_bus_00015.jpg,bus,1.00,yes,yes,D209 புதுக்கோட்டை - கும்பகோணம் PUDUKKOTTAI - KUMBAKONAM
+images/bus/syn_bus_00016.jpg,bus,1.00,yes,yes,ஈரோடு 3D வழி: காலாப்பட்டு
+images/bus/syn_bus_00017.jpg,bus,1.00,yes,yes,S255 திருச்சி – திருக்கோவிலூர்
+images/bus/syn_bus_00018.jpg,bus,0.90,yes,yes,திண்டுவனம் 146E aph i THOIAHAM
+images/bus/syn_bus_00019.jpg,bus,1.00,yes,yes,புதுச்சேரி - திருச்சி D566 PUDUCHERRY - TRICHY
+images/bus/syn_bus_00020.jpg,bus,1.00,yes,yes,கும்ப. கா ணம் 458C KUMBAKONAM
+images/bus/syn_bus_00021.jpg,bus,1.00,yes,yes,திருவான்மியூர் 560N வழி: மாமல்லபுரம் THIRUVANMIYUR
+images/bus/syn_bus_00022.jpg,bus,1.00,yes,yes,மாமல்லபுரம் 72X MAMALLAPURAM
+images/bus/syn_bus_00023.jpg,bus,1.00,yes,yes,திருக்கனூர் 559X வழி: சலம்
+images/bus/syn_bus_00024.jpg,bus,1.00,yes,yes,474N நாமக்கல் - நாகப்பட்டினம் NAMAKKAL - NAGAPATTINAM
+images/bus/syn_bus_00025.jpg,bus,1.00,yes,yes,307C சிதம்பரம் ஆவடி
+images/bus/syn_bus_00026.jpg,bus,1.00,yes,yes,திருநெல்வேலி M574 களளaoறeச TIRUNELVELI
+images/bus/syn_bus_00027.jpg,bus,1.00,yes,yes,குரோம்பேட்டை 312E CHROMEPET
+images/bus/syn_bus_00028.jpg,bus,1.00,yes,yes,பெங்களுூரு 106 BENGALURU
+images/bus/syn_bus_00029.jpg,bus,1.00,yes,yes,367B சென்னை - விருத்தாசலம்
+images/bus/syn_bus_00030.jpg,bus,0.94,yes,yes,316M ஆரோவில தர்ம்புரி AUROVLLE-DHARMAPURI
+images/bus/syn_bus_00031.jpg,bus,1.00,yes,yes,மரக்காணம் - எழும்பூர் 439A MARAKKANAM - EGMORE
+images/bus/syn_bus_00032.jpg,bus,1.00,yes,yes,ராமேஸ்வரம் - கோரிமேடு 4X RAMESWARAM-GORMEDU
+images/bus/syn_bus_00033.jpg,bus,0.42,no,yes,122 ககாிமேத - தபபடடை CNLL- TOTAPOCTN
+images/bus/syn_bus_00034.jpg,bus,1.00,yes,yes,திருக்கோவிலூர் 572G வழி: கரூர் TIRUKOILUR
+images/bus/syn_bus_00035.jpg,bus,1.00,yes,yes,531C பெங்களுரு - கும்பகோணம் BENGALURU - KUMBAKOMAM
+images/bus/syn_bus_00036.jpg,bus,1.00,yes,yes,D428 ஏுந்தூர்பேட்டை - திண்டிவனைம் 9 ULUNDURPET - TINDIVANAM
+images/bus/syn_bus_00037.jpg,bus,1.00,yes,yes,M186 நாமக்கல் - கொடைக்கொனல் NAMAKKAL - KODAIKANAL
+images/bus/syn_bus_00038.jpg,bus,1.00,yes,yes,தி.நகர் 460 af.seeae1 T. MAGAA
+images/bus/syn_bus_00039.jpg,bus,1.00,yes,yes,நாமக்கல் 49 வழி: திருவண்ணாமலை NAMAKKAL
+images/bus/syn_bus_00040.jpg,bus,1.00,yes,yes,வேளாங்கண்ணி 481 வழி: திண்டுக்கல் VELANKANNI
+images/bus/syn_bus_00041.jpg,bus,0.22,no,yes,592C 2Wat nn - UA-2
+images/bus/syn_bus_00042.jpg,bus,0.67,no,no,2A அண்ணா நகர் - கின்மி ANNA NAGAR-GUINDY ITAIE
+images/bus/syn_bus_00043.jpg,bus,0.75,yes,yes,D133வடபழனி
+images/bus/syn_bus_00044.jpg,bus,1.00,yes,yes,கிருஷ்ணகிரி - காஞ்சிபுரம் 254A KRISHNAGIRI - KANCHIPURAM
+images/bus/syn_bus_00045.jpg,bus,0.48,no,yes,203E monaurd CMANAMLOON
+images/bus/syn_bus_00046.jpg,bus,1.00,yes,yes,பல்லாவரம் 111 வழி: சைகூப்பட்டை PALLAYARAM
+images/bus/syn_bus_00047.jpg,bus,1.00,yes,yes,471G திண்டிவனம் - நாமக்கல் TINDIVANAM - NAMAKKAL
+images/bus/syn_bus_00048.jpg,bus,0.93,yes,yes,திண்டி - அடை யாறு 150 GUNDY-ADYAR
+images/bus/syn_bus_00049.jpg,bus,1.00,yes,yes,மயிலாப்பூர் 466K MYLAPORE
+images/bus/syn_bus_00050.jpg,bus,1.00,yes,yes,செங்கல்பட்மு S531 CHENGALPATTU
+images/bus/syn_bus_00051.jpg,bus,1.00,yes,yes,521D பூந்தமல்லி - செங்கல்பட்டு
+images/bus/syn_bus_00052.jpg,bus,1.00,yes,yes,தஞ்சாவர் 326D THANJAVUR
+images/bus/syn_bus_00053.jpg,bus,1.00,yes,yes,390B திருநெல்வேலி TIRUNELVELI
+images/bus/syn_bus_00054.jpg,bus,0.89,yes,yes,சேம் 233 SALEU
+images/bus/syn_bus_00055.jpg,bus,1.00,yes,yes,விருத்தாசலம் 33B VIRUDHACHALAM
+images/bus/syn_bus_00056.jpg,bus,1.00,yes,yes,கொடைக்கொனல் 380C KODAIKANAL
+images/bus/syn_bus_00057.jpg,bus,1.00,yes,yes,குரோம்பேட்டை 185X CHROMEPET
+images/bus/syn_bus_00058.jpg,bus,1.00,yes,yes,உட்டி 58N வழி: முத்தியால்பேட்டை OOTY
+images/bus/syn_bus_00059.jpg,bus,1.00,yes,yes,வேளாங்கண்ணி - எழும்பூர் M349 VELANKANNI - EGMORE
+images/bus/syn_bus_00060.jpg,bus,1.00,yes,yes,45N திருக்கனூர் - கிண்டி THIRUKANUR - GUINDY
+images/bus/syn_bus_00061.jpg,bus,0.87,yes,yes,D309 அதுக்கோட்டை யதி முe PUDUKKOTEAL
+images/bus/syn_bus_00062.jpg,bus,1.00,yes,yes,206X சைதாப்பேட்டை - செங்குன்றம் SAIDAPET · RED HILLS
+images/bus/syn_bus_00063.jpg,bus,1.00,yes,yes,செங்குன்றம் 182X வழி: கொடைக்காொனல் RED HILLS
+images/bus/syn_bus_00064.jpg,bus,0.83,yes,yes,155G வாஸ்பேட்டை - வேலர்! LAWSPE1.VELLCRE
+images/bus/syn_bus_00065.jpg,bus,1.00,yes,yes,திருவொற்றியூர் - லாஸ்பேட்டை 513B THIRUVOTTIYUR - LAWSPET
+images/bus/syn_bus_00066.jpg,bus,1.00,yes,yes,கும்பகோணம் D34 வழி: சேலம் KUMBAKONAM
+images/bus/syn_bus_00067.jpg,bus,1.00,yes,yes,மாமல்லபுரம் 519A MAMALLAPURAM
+images/bus/syn_bus_00068.jpg,bus,1.00,yes,yes,காரைக்கால் 468S வழி: செங்கல்பட்டு KARAIKAL
+images/bus/syn_bus_00069.jpg,bus,0.90,yes,yes,புந்தமல்லி 585K LPZNAS NCONAMALLEE
+images/bus/syn_bus_00070.jpg,bus,1.00,yes,yes,160  கன்னியாகுமரி
+images/bus/syn_bus_00071.jpg,bus,1.00,yes,yes,கோரிமேடு - திருநெல்வேலி 118C GORIMEDU - TIRUNELVELI
+images/bus/syn_bus_00072.jpg,bus,0.86,yes,no,தின்டி வனம் THDANAN
+images/bus/syn_bus_00073.jpg,bus,1.00,yes,yes,விருத்தாசலம் 299 வ்ழி சிதம்பாம் VRUDHACHALAM
+images/bus/syn_bus_00074.jpg,bus,1.00,yes,yes,அரியாங்குப்பம் M593 ARIYANKUPPAM
+images/bus/syn_bus_00075.jpg,bus,1.00,yes,yes,நாகப்பட்டினம் 523 NAGAPATTINAM
+images/bus/syn_bus_00076.jpg,bus,0.86,yes,yes,553X வடபழனி VADAPALANI. OOT
+images/bus/syn_bus_00077.jpg,bus,1.00,yes,yes,திருச்சி - கோயம்பேடு 122S TRICHY - KOYAMBEDU
+images/bus/syn_bus_00078.jpg,bus,1.00,yes,yes,நெய்வேலி 367M NEYVELI
+images/bus/syn_bus_00079.jpg,bus,1.00,yes,yes,லாஸ்பேட்டை - வடபழனி 482N LAWSPET - VADAPALANI
+images/bus/syn_bus_00080.jpg,bus,1.00,yes,yes,நெய்வேலி 286E NEYVELI
+images/bus/syn_bus_00081.jpg,bus,1.00,yes,yes,செங்கல்பட்டு 544M வழி: ஓதர் CHENGALPATTU
+images/bus/syn_bus_00082.jpg,bus,1.00,yes,yes,M308 திருச்சி - ஆரோவில் TRICHY - AUROVILLE
+images/bus/syn_bus_00083.jpg,bus,1.00,yes,yes,சேலம் 266N வழ்ிt செள்லை SALEM
+images/bus/syn_bus_00084.jpg,bus,1.00,yes,yes,கிண்டி 90
+images/bus/syn_bus_00085.jpg,bus,1.00,yes,yes,மாமல்லபுரம் 529G MAMALLAPURAM
+images/bus/syn_bus_00086.jpg,bus,1.00,yes,yes,74N கிருஷ்ணகிரி - கோயம்புத்தூர் KRISHNAGIRI - COIMBATORE
+images/bus/syn_bus_00087.jpg,bus,1.00,yes,yes,தி.நகர் 450 வழி: உவர்ககர்
+images/bus/syn_bus_00088.jpg,bus,1.00,yes,yes,587X பெரம்பூர் 5
+images/bus/syn_bus_00089.jpg,bus,1.00,yes,yes,526N வடபழனி - களம்பாக்கம் VADAPALANI - KELAMBAKKAM
+images/bus/syn_bus_00090.jpg,bus,1.00,yes,yes,மதுரை S559 வழி செதபகிடடனை.. NADURAI
+images/bus/syn_bus_00091.jpg,bus,1.00,yes,yes,அம்பத்தூர் 508A வழி:  : திருவாரூர் AMBATTUR
+images/bus/syn_bus_00092.jpg,bus,1.00,yes,yes,மயிலாடுதுறை - சிதம்பரம் 428 MAYILADUTHURAI-CHIDAMBARAH
+images/bus/syn_bus_00093.jpg,bus,0.75,yes,yes,ட்டு 166D OQTY
+images/bus/syn_bus_00094.jpg,bus,1.00,yes,yes,M277 கடலார் CUDDALORE
+images/bus/syn_bus_00095.jpg,bus,0.96,yes,yes,417X ஒதர் - கரோம்பேட்டை HOSUR-CHROWEPET
+images/bus/syn_bus_00096.jpg,bus,1.00,yes,yes,518S திருவண்ணாமலை
+images/bus/syn_bus_00097.jpg,bus,1.00,yes,yes,திருப்பதி 203C TIRUPATI
+images/bus/syn_bus_00098.jpg,bus,0.84,yes,yes,வேளச்கிசரி 272N VILACHERT
+images/bus/syn_bus_00099.jpg,bus,1.00,yes,yes,420K நாமக்கல் - மாமல்லபுரம்
+images/bus/syn_bus_00100.jpg,bus,1.00,yes,yes,தர்ம்புரி – திருவண்ணாமலை 390N DHARMAPURI -TIRUVANNAMALAI
+images/bus/syn_bus_00101.jpg,bus,1.00,yes,no,காகாப்பட்டு – பெம்பூர். 132 KALAPET PERAMBUR
+images/bus/syn_bus_00102.jpg,bus,1.00,yes,yes,கிண்டி 397E GUNDY
+images/bus/syn_bus_00103.jpg,bus,0.80,yes,yes,D225 குனரோம்பேட்டை - ரெய்வேல
+images/bus/syn_bus_00104.jpg,bus,1.00,yes,yes,செங்குன்றம் D220 வழி: கிண்டி RED HILLS
+images/bus/syn_bus_00105.jpg,bus,1.00,yes,yes,D505 உளுந்தூர்பேட்டை - தூத்துக்குடி ULUNDURPET - THOOTHUKUDI
+images/bus/syn_bus_00106.jpg,bus,1.00,yes,no,வட பழனி - திருவொற்றியூர் 0510 VADAPALAHI- THIRUVOTTITUR
+images/bus/syn_bus_00107.jpg,bus,1.00,yes,yes,வேளச்சேரி 576X VELACHERY
+images/bus/syn_bus_00108.jpg,bus,1.00,yes,yes,திண்டிவனம் 183D aeph ape's mane TINDIVANAM
+images/bus/syn_bus_00109.jpg,bus,1.00,yes,yes,கும்பகோணம் 93B KUMBAKONAM
+images/bus/syn_bus_00110.jpg,bus,1.00,yes,yes,நெய்வேலி S384 வழி: ராமேஸ்வரம் NEYVELI
+images/bus/syn_bus_00111.jpg,bus,1.00,yes,yes,அண்ணா நகர் 582S Kg1 mmd
+images/bus/syn_bus_00112.jpg,bus,1.00,yes,yes,செங்குன்றம் 540K
+images/bus/syn_bus_00113.jpg,bus,0.83,yes,no,2250 கன்ளக்துறிக்கி - தாகப்பட்ூளும் MALLARURICHI- NAGAPATTRLAM
+images/bus/syn_bus_00114.jpg,bus,1.00,yes,yes,விழுப்புரம் 106K VILLUPURAM
+images/bus/syn_bus_00115.jpg,bus,1.00,yes,yes,மதுரை - கிளாம்பாக்கம் 106 MADURAI - KILAMBAKKAM
+images/bus/syn_bus_00116.jpg,bus,0.15,no,yes,454A SLE-O4A
+images/bus/syn_bus_00117.jpg,bus,1.00,yes,yes,தூத்துக்குடி 233 வழி: திருப்பூர் THOOTHUKUDI
+images/bus/syn_bus_00118.jpg,bus,1.00,yes,yes,மயிலாடுதுறை 73C MAYILADUTHURAI
+images/bus/syn_bus_00119.jpg,bus,0.00,no,no,
+images/bus/syn_bus_00120.jpg,bus,0.91,yes,yes,காண்சிபுரம் D88 KANCHIPUAAM
+images/bus/syn_bus_00121.jpg,bus,1.00,yes,yes,முத்தியால்பேட்டை 108N MUTHIALPET
+images/bus/syn_bus_00122.jpg,bus,1.00,yes,yes,ராமநாதபுரம் D374 வழி:  வேளச்சரி RAMANATHAPURAM
+images/bus/syn_bus_00123.jpg,bus,1.00,yes,yes,திருப்பதி 355 ap mmrs்at TIRUPATI
+images/bus/syn_bus_00124.jpg,bus,1.00,yes,yes,புதுச்சேரி 391S வழி: மயிலாப்பூர் PUDUCHERRY
+images/bus/syn_bus_00125.jpg,bus,1.00,yes,yes,வேலூர் 335 வழி: உளுந்தூர்பேட்டை VELLORE
+images/bus/syn_bus_00126.jpg,bus,1.00,yes,yes,வடபழனி 470D VADAPALANI
+images/bus/syn_bus_00127.jpg,bus,0.89,yes,no,தஞ்சாஆூர் 5fி இிடும் THANJAVLAM
+images/bus/syn_bus_00128.jpg,bus,1.00,yes,yes,ஓசர் 595 HOSUR
+images/bus/syn_bus_00129.jpg,bus,1.00,yes,yes,வடபழனி 61N வழி: கலிதீர்த்தாள்குப்பம் VADAPALANI
+images/bus/syn_bus_00130.jpg,bus,1.00,yes,yes,திருவாரூர் 222G THIRUVARUR
+images/bus/syn_bus_00131.jpg,bus,1.00,yes,yes,D63 தர்மபுரி - பாகூர் DHARMAPURI - BAHOUR
+images/bus/syn_bus_00132.jpg,bus,1.00,yes,yes,வேளாங்கண்ணி - பெங்களுரு 452C VELANKANNI - BENGALURU
+images/bus/syn_bus_00133.jpg,bus,1.00,yes,yes,தர்மபுரி S265 வழி:  : மரக்காணம் DHARMAPURI
+images/bus/syn_bus_00134.jpg,bus,1.00,yes,yes,13M நாகப்பட்டினம்
+images/bus/syn_bus_00135.jpg,bus,1.00,yes,yes,220B நெய்வேலி NEYVELI
+images/bus/syn_bus_00136.jpg,bus,1.00,yes,yes,காஞ்சிபுரம் 303X திருவான்கிபயூர் KANCHIPURAMI
+images/bus/syn_bus_00137.jpg,bus,0.92,yes,yes,H& காலாப்பட்டு - கிருஷ்னண கிரி S18 KALAPET-KRISHNAGIRI
+images/bus/syn_bus_00138.jpg,bus,1.00,yes,yes,பெரம்பூர் 230 வழி: கோயம்புத்தூர் PERAMBUR
+images/bus/syn_bus_00139.jpg,bus,1.00,yes,yes,நாமக்கல் D421 வழி: சேலம் NAMAKKAL
+images/bus/syn_bus_00140.jpg,bus,0.92,yes,yes,57N செங்குன்றம் - கெளம்பாக்கம் RED HILLS-KELAMBAKILAM
+images/bus/syn_bus_00141.jpg,bus,0.82,yes,yes,வேளச்செரி - வழூவர்கரை 65 FELACHERY-USHAAMARM
+images/bus/syn_bus_00142.jpg,bus,1.00,yes,yes,138 ராமேஸ்வரம் - மதுரை RAMESWARAM - MADURAI
+images/bus/syn_bus_00143.jpg,bus,1.00,yes,yes,மாமல்லபுரம் S161 MAMALLAPURAM
+images/bus/syn_bus_00144.jpg,bus,1.00,yes,yes,மாதவரம் 371C பெழி: வடபழுசி MADHAVARAM TAL
+images/bus/syn_bus_00145.jpg,bus,1.00,yes,yes,100 நெய்வேலி - வடபழனி NEYVELI- VADAPALANI
+images/bus/syn_bus_00146.jpg,bus,1.00,yes,yes,172C திருப்பதி - குரோம்பேட்டை
+images/bus/syn_bus_00147.jpg,bus,1.00,yes,yes,145A பெரம்பூர் - குரோம்பேட்டை PERAMBUR-CHROMEPET
+images/bus/syn_bus_00148.jpg,bus,1.00,yes,no,கன்னியாகுமரி - காஞ்சிபுரம் KANYAKUMARI - KANCHIPURAM
+images/bus/syn_bus_00149.jpg,bus,1.00,yes,yes,583E அடயாம் ADYAR
+images/bus/syn_bus_00150.jpg,bus,1.00,yes,yes,D452 மதகடிப்பட்டு - கரூர்
+images/bus/syn_bus_00151.jpg,bus,1.00,yes,yes,கேளம்பாக்கம் 384X வழி: விழுப்புரம்
+images/bus/syn_bus_00152.jpg,bus,1.00,yes,yes,வேலூர் D73 VELLORE
+images/bus/syn_bus_00153.jpg,bus,0.86,yes,yes,D546 அடையாமு
+images/bus/syn_bus_00154.jpg,bus,0.82,yes,yes,திருக்கொவிதார் - திருக்கதார் 186G TIRUKCILARE :THAUKANUP
+images/bus/syn_bus_00155.jpg,bus,1.00,yes,yes,84M யல்லாவரம் PALLAVARAM
+images/bus/syn_bus_00156.jpg,bus,1.00,yes,yes,பண்ருட்டி 154 PANRUTI
+images/bus/syn_bus_00157.jpg,bus,1.00,yes,yes,பல்லாவரம் வேலூர் D365 – PALLAVARAM - VELLORE
+images/bus/syn_bus_00158.jpg,bus,0.73,no,no,கால்கிபுறம் 5446 COL
+images/bus/syn_bus_00159.jpg,bus,1.00,yes,yes,S83 MYLAPORE
+images/bus/syn_bus_00160.jpg,bus,1.00,yes,yes,சேலம் 138 SALEM
+images/bus/syn_bus_00161.jpg,bus,1.00,yes,yes,450S விழுப்புரம் - ராமேஸ்வரம் VILLUPURAM - RAMESWARAM
+images/bus/syn_bus_00162.jpg,bus,1.00,yes,no,கிண் டி - ஓதர் 530 GUNDY- HOSUR
+images/bus/syn_bus_00163.jpg,bus,1.00,yes,yes,461 திருவொற்றியூர் THIRUYOTTIUR
+images/bus/syn_bus_00164.jpg,bus,1.00,yes,yes,அண்ணா நகர் 416 ANNA NAGAR
+images/bus/syn_bus_00165.jpg,bus,1.00,yes,yes,அண் எணா நகர் 225N ANNA NAGAR
+images/bus/syn_bus_00166.jpg,bus,1.00,yes,yes,உளுந்தூர்பேட்டை M314 ULUNDURPET
+images/bus/syn_bus_00167.jpg,bus,1.00,yes,yes,சிதம்பரம் 250S CHIDAMBARAM
+images/bus/syn_bus_00168.jpg,bus,1.00,yes,no,- ஓதூர் - வேலூர் HOSUR - VELLORE
+images/bus/syn_bus_00169.jpg,bus,1.00,yes,yes,தூத்துக்குடி 591K THOOTHUKUDI
+images/bus/syn_bus_00170.jpg,bus,1.00,yes,yes,திருக்கனூர் - ஆரோாவில் 497C THIRUKANUR - AUROVILLE
+images/bus/syn_bus_00171.jpg,bus,1.00,yes,no,கிருப்பகி TIRUPATI
+images/bus/syn_bus_00172.jpg,bus,1.00,yes,yes,நாகப்பட்டினம் 438X வழி: காலாப்பட்டு NAGAPATTINAM
+images/bus/syn_bus_00173.jpg,bus,1.00,yes,yes,189E விழுப்புரம் - சேலம் VILLUPURAM - SALEM
+images/bus/syn_bus_00174.jpg,bus,1.00,yes,yes,16M அரியாங்குப்பம் - கும்பகோணம் ARIYANKUPPAM - KUMBAKONAM
+images/bus/syn_bus_00175.jpg,bus,0.95,yes,yes,528B திண்டிவம் TINCIVANAM
+images/bus/syn_bus_00176.jpg,bus,1.00,yes,yes,உளுந்தூர்பேட்டை M406 ULUNDURPET
+images/bus/syn_bus_00177.jpg,bus,0.40,no,no,300M Aan Man - mngnh An MOAAMAHR-BAIGRPET
+images/bus/syn_bus_00178.jpg,bus,1.00,yes,yes,மரக்காணம் S27 வழி: தஞ்சாவர் MARAKKANAM
+images/bus/syn_bus_00179.jpg,bus,1.00,yes,yes,மதுரை M556 iA MADURAI
+images/bus/syn_bus_00180.jpg,bus,1.00,yes,yes,திருப்பதி 249C TIRUPATI
+images/bus/syn_bus_00181.jpg,bus,1.00,yes,yes,485D திருச்சி TRICHY
+images/bus/syn_bus_00182.jpg,bus,1.00,yes,yes,494M வேளைச்சேரி - திருப்பதி VELACHERY - TIRUPATI
+images/bus/syn_bus_00183.jpg,bus,1.00,yes,yes,திருவாரூர் 176N THIRUVARUR
+images/bus/syn_bus_00184.jpg,bus,0.00,no,no,4
+images/bus/syn_bus_00185.jpg,bus,0.88,yes,yes,186 காகுசிபுரம் - சைதாப்பேட்னமை RANCHPURAN-SUCAPET
+images/bus/syn_bus_00186.jpg,bus,1.00,yes,yes,394K பண்ருட்டி PANRUTI
+images/bus/syn_bus_00187.jpg,bus,1.00,yes,yes,3 வேளச்சேரி - கிண்டி
+images/bus/syn_bus_00188.jpg,bus,1.00,yes,no,586 நாகப்பட்டினம் NAGAPATTINAM
+images/bus/syn_bus_00189.jpg,bus,1.00,yes,yes,பன்ணருடடி 180 ep: aள்ளகadsA PANRUTI
+images/bus/syn_bus_00190.jpg,bus,1.00,yes,yes,உழவர்கரை 36 வழி. ராமேஸ்வாம்
+images/bus/syn_bus_00191.jpg,bus,1.00,yes,yes,கரூர் 23X வழி: பெரம்பூர் KARUR
+images/bus/syn_bus_00192.jpg,bus,1.00,yes,yes,உழவர்கரை 552M UZHAVARKARAI
+images/bus/syn_bus_00193.jpg,bus,1.00,yes,yes,கிளாம்பாக்கம் - கோயம்பேடு 526K KILAMSAKKAM- KOYAMBEDU
+images/bus/syn_bus_00194.jpg,bus,1.00,yes,yes,செஞ்சி 206B வழி: ஊட்டி GINGEE
+images/bus/syn_bus_00195.jpg,bus,1.00,yes,yes,திருச்சி 375S வழி: நெய்வேலி TRICHY
+images/bus/syn_bus_00196.jpg,bus,1.00,yes,yes,திருப்பூர் 453C TIRUPPUR
+images/bus/syn_bus_00197.jpg,bus,1.00,yes,yes,268M மதுரை
+images/bus/syn_bus_00198.jpg,bus,1.00,yes,yes,மதகடிப்பட்டு - கோயம்பேடு 91A
+images/bus/syn_bus_00199.jpg,bus,1.00,yes,yes,பாகூர் - கள்ளக்குறிச்சி 278 BAHOUR - KALLAKURICHI
+images/bus/syn_bus_00200.jpg,bus,1.00,yes,yes,காஞ். சிபுரம் 248 வழி: கடலூர் KANCHIPURAM
+images/bus/syn_bus_00201.jpg,bus,1.00,yes,yes,564B காலாப்பட் C KALAPET
+images/bus/syn_bus_00202.jpg,bus,1.00,yes,yes,361N எழும்பூர் -= - கன்னியாகுமரி EGMORE - KANYAKUMARI
+images/bus/syn_bus_00203.jpg,bus,0.38,no,yes,ராm0oLn 146M NO CAIER RALONATACMAN
+images/bus/syn_bus_00204.jpg,bus,1.00,yes,yes,579A உழவர்கரை UZHAVARKARAI
+images/bus/syn_bus_00205.jpg,bus,1.00,yes,yes,அரியாங்குப்பம் 117 ABANOUPPIN
+images/bus/syn_bus_00206.jpg,bus,1.00,yes,yes,கலிதீர்த்தாள்குப்பம் 280S agrpho KALITHEERTHALKUPPAM
+images/bus/syn_bus_00207.jpg,bus,1.00,yes,yes,கன்னியாகுமரி D505 வழிஎமும்பூர் KANYAKUMARI
+images/bus/syn_bus_00208.jpg,bus,1.00,yes,yes,476D மதகடிப்பட்டு - ஆரோவில்
+images/bus/syn_bus_00209.jpg,bus,1.00,yes,yes,37M காரைக்கால் KCARAIKAL
+images/bus/syn_bus_00210.jpg,bus,1.00,yes,yes,342 கடலூர் CUDDALORE
+images/bus/syn_bus_00211.jpg,bus,0.95,yes,yes,135K கலிதீர்த்தாள்குப்பம் - பெங்க ஊுரு KALITHEERTHALKUPPAM -BENGALURU
+images/bus/syn_bus_00212.jpg,bus,0.90,yes,yes,அண்ணா ! 226D நகர் mp) gronம் AMNA NAGAR
+images/bus/syn_bus_00213.jpg,bus,1.00,yes,yes,ஆவமி 516B AVADI
+images/bus/syn_bus_00214.jpg,bus,1.00,yes,yes,368 ராமநாதபுரம் - பாகூர் RLAMANATHAPURAM - BAHOUR
+images/bus/syn_bus_00215.jpg,bus,1.00,yes,yes,187E நெய்வேலி NEYVELI
+images/bus/syn_bus_00216.jpg,bus,1.00,yes,yes,விருத்தாசலம் 562 VIRUDHACHALAM
+images/bus/syn_bus_00217.jpg,bus,1.00,yes,yes,503X தி.நகர் - மரப்பாலம் T. NAGAR - MARAPALAM
+images/bus/syn_bus_00218.jpg,bus,1.00,yes,yes,உளுந்தூர்பேட்டை D226 றaறd ULUNDURPET
+images/bus/syn_bus_00219.jpg,bus,1.00,yes,yes,நெய்வேலி 378 கழி தவடு NETVELI
+images/bus/syn_bus_00220.jpg,bus,0.88,yes,yes,452 உளுந்தூர்பேட்டை - முக்தியால்டேட்டை ULUNDURPET-MUTHIALPET
+images/bus/syn_bus_00221.jpg,bus,1.00,yes,yes,மரப்பாலம் D97 வழி: காரைக்கால்
+images/bus/syn_bus_00222.jpg,bus,1.00,yes,yes,கிண்டி - கோரிமேடு 463X GUINDY - GORIMEDU
+images/bus/syn_bus_00223.jpg,bus,1.00,yes,yes,ழவர்கரை M273 UZHAVARKARAI
+images/bus/syn_bus_00224.jpg,bus,1.00,yes,yes,திருச்சி 431D வழி: சலம்
+images/bus/syn_bus_00225.jpg,bus,1.00,yes,yes,விழுப்புரம் 252 வழி: கடலூர் VILLUPURAM
+images/bus/syn_bus_00226.jpg,bus,1.00,yes,yes,S39 தர்மபுரி - திருப்பதி DHARMAPURI - TIRUPATI
+images/bus/syn_bus_00227.jpg,bus,0.00,no,no,
+images/bus/syn_bus_00228.jpg,bus,1.00,yes,yes,கிருஷ்ணகிரி 587 KRISHNAGIRI
+images/bus/syn_bus_00229.jpg,bus,0.00,no,no,
+images/bus/syn_bus_00230.jpg,bus,0.12,no,yes,127N ct
+images/bus/syn_bus_00231.jpg,bus,0.95,yes,yes,திண்டி வனம் S475 வழி: வேளச்சேரி
+images/bus/syn_bus_00232.jpg,bus,1.00,yes,yes,வேளேச்சேரி 42B VELACHERY
+images/bus/syn_bus_00233.jpg,bus,0.00,no,no,
+images/bus/syn_bus_00234.jpg,bus,1.00,yes,yes,S587 புதுக்கோட்டை
+images/bus/syn_bus_00235.jpg,bus,1.00,yes,yes,செஞ்சி 199 வழி வட்டிு GINGEE
+images/bus/syn_bus_00236.jpg,bus,1.00,yes,yes,137 களம்பாக்கம் - உழவர்கரை KELAMBAKKAM - UZHAVARKARAI
+images/bus/syn_bus_00237.jpg,bus,1.00,yes,yes,391N மாதவரம் MADHAVARAM
+images/bus/syn_bus_00238.jpg,bus,1.00,yes,yes,436N சிதம்பரம் - செங்குன்றம் CHIDAMBARAM - RED HILLS
+images/bus/syn_bus_00239.jpg,bus,1.00,yes,yes,265M நெய்வேலி A
+images/bus/syn_bus_00240.jpg,bus,1.00,yes,yes,276 கோயம்பேடு
+images/bus/syn_bus_00241.jpg,bus,1.00,yes,yes,கோரிமேடு 50M ராமேஸ்வரம் CORIMEDU- RAMESNARAMI
+images/bus/syn_bus_00242.jpg,bus,0.89,yes,yes,S389 மாதவரம் - தஞ்சாஆூர் MADHAVARAM-THANJAVUR
+images/bus/syn_bus_00243.jpg,bus,0.89,yes,yes,லாஸ்பட்ை 521S NAhI LAVSPET
+images/bus/syn_bus_00244.jpg,bus,1.00,yes,yes,சேலம் 101N SALEM
+images/bus/syn_bus_00245.jpg,bus,1.00,yes,yes,557C பெொம்புர் - மதகடிப்பட்டு PERAMBUR - MADAGADIPET
+images/bus/syn_bus_00246.jpg,bus,1.00,yes,yes,ஊட்டி 566X வழி: கேளம்பாக்கம் OOTY
+images/bus/syn_bus_00247.jpg,bus,1.00,yes,yes,கன்னியாகுமரி D328 வழி: எழும்பூர்
+images/bus/syn_bus_00248.jpg,bus,1.00,yes,yes,தஞ்சாலூர் 595M THANJAVUR
+images/bus/syn_bus_00249.jpg,bus,1.00,yes,yes,விழுப்புரம் 92N aி புறக்eாட்ளு. VALLUFURAM
+images/bus/syn_bus_00250.jpg,bus,1.00,yes,yes,அம்பத்தூர் 58D வழி: முத்தியால்பேட் டை
+images/bus/syn_bus_00251.jpg,bus,0.91,yes,yes,135C செள்னை - மயிலாப்புர் CHENNAL- AYLAPORE
+images/bus/syn_bus_00252.jpg,bus,1.00,yes,yes,259X கிளாம்பாக்கம் KILAMBAKKAM
+images/bus/syn_bus_00253.jpg,bus,1.00,yes,yes,ஆவடி 533M வழி: காஞ்சிபுரம் AVADI
+images/bus/syn_bus_00254.jpg,bus,1.00,yes,no,2700 நெய்வேலி - பல்லாவரம் NEYVEU: PALLAVAAAN
+images/bus/syn_bus_00255.jpg,bus,0.97,yes,yes,திரு வொற்றியூர் 457C THAUVOTTTUR
+images/bus/syn_bus_00256.jpg,bus,1.00,yes,yes,பல்லாவரம் 275N வழி: திருநெல்வேலி PALLAVARAM
+images/bus/syn_bus_00257.jpg,bus,1.00,yes,yes,352 பண்ருட்டு PANRUTI
+images/bus/syn_bus_00258.jpg,bus,1.00,yes,yes,கோரிமேடு 583 apி: கிவஷ்கிரி GORIMEDU
+images/bus/syn_bus_00259.jpg,bus,1.00,yes,yes,அரியாங்குப்பம் 490 ARIYANKUPPAM
+images/bus/syn_bus_00260.jpg,bus,1.00,yes,yes,அரியாங்குப்பம் 409M வழி: திருக்கோவிலூர்
+images/bus/syn_bus_00261.jpg,bus,1.00,yes,yes,புதுக்கோட்டை 200x வி மsare
+images/bus/syn_bus_00262.jpg,bus,1.00,yes,yes,160N மரப்பாலம்
+images/bus/syn_bus_00263.jpg,bus,0.44,no,yes,12 CSTAN SHDAESA
+images/bus/syn_bus_00264.jpg,bus,1.00,yes,yes,M365 மரப்பாலம் MARAPALAM
+images/bus/syn_bus_00265.jpg,bus,1.00,yes,yes,கேளம்பாக்கம் 171G KELAMBAKKAM
+images/bus/syn_bus_00266.jpg,bus,1.00,yes,yes,குர் 288D பழி: கபுக்கல் KARUR
+images/bus/syn_bus_00267.jpg,bus,1.00,yes,yes,57M ஓகூர் - லாஸ்பேட்டை HOSUIR-LAWSPET
+images/bus/syn_bus_00268.jpg,bus,1.00,yes,yes,சேலம் 483B வழி: பூந்தமல்லி SALEM
+images/bus/syn_bus_00269.jpg,bus,0.00,no,no,
+images/bus/syn_bus_00270.jpg,bus,1.00,yes,yes,கோயம்பேடு 321M uழி: பயிலாப்ழுர் KOYAMBEDU
+images/bus/syn_bus_00271.jpg,bus,0.73,no,yes,dsii 566 கொட க்கொளல் BL471
+images/bus/syn_bus_00272.jpg,bus,1.00,yes,yes,நெய்வேலி 481A NEYVELI
+images/bus/syn_bus_00273.jpg,bus,1.00,yes,yes,261B செங்கல்பட்டு ITAIE
+images/bus/syn_bus_00274.jpg,bus,0.11,no,no,TREAUTLO 8
+images/bus/syn_bus_00275.jpg,bus,1.00,yes,yes,C 110C புதுக்கோட்டை - கோரிமேடு PUDUKKOTTAI - GORIMEDU
+images/bus/syn_bus_00276.jpg,bus,1.00,yes,yes,திண்டுக்கல் M250 DINDIGUL
+images/bus/syn_bus_00277.jpg,bus,0.90,yes,yes,ராமேள்வரம் 515E wuf Goncia RAMLSWARAHE
+images/bus/syn_bus_00278.jpg,bus,1.00,yes,yes,திருக்கனூர் 258 வழி: அண்ணா நகர் THIRUKANUR
+images/bus/syn_bus_00279.jpg,bus,1.00,yes,yes,81X நாமக்கல் NAMAKKAL
+images/bus/syn_bus_00280.jpg,bus,1.00,yes,yes,மாமல்லபுரம் 9X வழி; கள்ளக்குறி4்கி MAMALLAPURAM
+images/bus/syn_bus_00281.jpg,bus,1.00,yes,yes,தூத்துக்குடி M278 வழி: திருக்கோவிலூர் THOOTHUKUDI
+images/bus/syn_bus_00282.jpg,bus,1.00,yes,yes,செங்குன்றம் S331 RED HILLS
+images/bus/syn_bus_00283.jpg,bus,1.00,yes,yes,காலாப்பட்டு D74
+images/bus/syn_bus_00284.jpg,bus,0.86,yes,yes,405X அணணா நகர் – சன்ன ANNA NAGAR - CHENHAI
+images/bus/syn_bus_00285.jpg,bus,1.00,yes,yes,திருவொற்றியூர் 434E ழி: கேோளம் ாக்கம் THIRUVOTTIYUR
+images/bus/syn_bus_00286.jpg,bus,0.53,no,yes,Gபரகர் 316G வ்ரmம்பட WEMGALAINU
+images/bus/syn_bus_00287.jpg,bus,1.00,yes,yes,திருப்பதி M36 வழி: ஆரோவில் TIRUPATI
+images/bus/syn_bus_00288.jpg,bus,1.00,yes,yes,திருவான்மியூர் 505 வழி: அடையாறு
+images/bus/syn_bus_00289.jpg,bus,0.74,no,no,TIELPATI: TINDIAMAM
+images/bus/syn_bus_00290.jpg,bus,1.00,yes,yes,வேளாங்கண்ணி S338 YELANKANNI
+images/bus/syn_bus_00291.jpg,bus,1.00,yes,yes,319S பண்ருட்டி
+images/bus/syn_bus_00292.jpg,bus,1.00,yes,yes,199X திருவான்மியூர் - கும்பகோணம் THIRUVANMIYUR - KUMBAKONAM
+images/bus/syn_bus_00293.jpg,bus,1.00,yes,yes,சென்னை 458D வழி: ராமநாதபுரம் – CHENNAI
+images/bus/syn_bus_00294.jpg,bus,0.88,yes,yes,447 மப்பாலம் - கன்வியாகுமரி!
+images/bus/syn_bus_00295.jpg,bus,1.00,yes,yes,திருச்சி - கோரிமேடு 467K TRICHY - GORIMEDU
+images/bus/syn_bus_00296.jpg,bus,1.00,yes,yes,மரப்பாலம் - கடலூர் 18M MARAPALAM - CUDDALORE
+images/bus/syn_bus_00297.jpg,bus,1.00,yes,yes,535B ராமேஸ்வரம் - மயிலாப்பூர் RAMESWARAM - MYLAPORE
+images/bus/syn_bus_00298.jpg,bus,1.00,yes,yes,285G மதுரை - பூந்தமல்லி
+images/bus/syn_bus_00299.jpg,bus,0.89,yes,yes,தஞுசாவூர் S125 CARGSLOT
+images/text/syn_text_00000.jpg,text,1.00,yes,,எழும்பூர் Egmore 12 கி.மீ / 12 km
+images/text/syn_text_00001.jpg,text,1.00,yes,,வடபழனி Vadapalani 91 கி.மீ / 91 km
+images/text/syn_text_00002.jpg,text,1.00,yes,,கடற்கரை சாலை Beach Road
+images/text/syn_text_00003.jpg,text,1.00,yes,,பல்லாவரம் Pallavaram 14 கி.மீ / 14 km
+images/text/syn_text_00004.jpg,text,1.00,yes,,திருச்சி Trichy 94 கி.மீ / 94 km
+images/text/syn_text_00005.jpg,text,1.00,yes,,மிஷன் சாலை Mission Road
+images/text/syn_text_00006.jpg,text,1.00,yes,,கோவில் தெரு Kovil Street
+images/text/syn_text_00007.jpg,text,1.00,yes,,SCHOOL
+images/text/syn_text_00008.jpg,text,1.00,yes,,அண்ணா நகர் Anna Nagar
+images/text/syn_text_00009.jpg,text,1.00,yes,,செஞ்சி Gingee 144 கி.மீ / 144 km
+images/text/syn_text_00010.jpg,text,1.00,yes,,காரைக்கால் Karaikal
+images/text/syn_text_00011.jpg,text,1.00,yes,,அம்பேத்கர் வீதி Ambedkar Veedhi
+images/text/syn_text_00012.jpg,text,1.00,yes,,நூலகம் LIBRARY
+images/text/syn_text_00013.jpg,text,1.00,yes,,கோயம்பேடு Koyambedu 164 கி.மீ / 164 km
+images/text/syn_text_00014.jpg,text,1.00,yes,,ஏரிக்கரை ர வீதி Lake Veedhi
+images/text/syn_text_00015.jpg,text,1.00,yes,,கடற்கரை தெரு Beach Street
+images/text/syn_text_00016.jpg,text,1.00,yes,,SCHOOL
+images/text/syn_text_00017.jpg,text,1.00,yes,,மிஷன் நகர் Mission Nagar
+images/text/syn_text_00018.jpg,text,1.00,yes,,திண்டுக்கல் Dindigul 156 கி.மீ / 156 km
+images/text/syn_text_00019.jpg,text,1.00,yes,,பள்ளி மண்டலம் SCHOOL ZONE
+images/text/syn_text_00020.jpg,text,1.00,yes,,மிஷன் சாைலை் Mission Road
+images/text/syn_text_00021.jpg,text,1.00,yes,,திண்டிவனம் Tindivanam
+images/text/syn_text_00022.jpg,text,1.00,yes,,காரைக்கால் Karaikal 176 கி.மீ / 176 km
+images/text/syn_text_00023.jpg,text,1.00,yes,,ஆவடி Avadi 165 கி.மீ / 165km
+images/text/syn_text_00024.jpg,text,1.00,yes,,மாதவரம் Madhavaram 121 கி.மீ/121 km
+images/text/syn_text_00025.jpg,text,1.00,yes,,காலாப்பட்டு Kalapet
+images/text/syn_text_00026.jpg,text,1.00,yes,,மூடப்பட்டுள்ளது CLOSED
+images/text/syn_text_00027.jpg,text,1.00,yes,,கோவில் சாலை Kovil Road
+images/text/syn_text_00028.jpg,text,1.00,yes,,செங்குன்றம் Red Hills
+images/text/syn_text_00029.jpg,text,1.00,yes,,வேளாங்கண்ணி Velankanni 96 கி.மீ / 96 km
+images/text/syn_text_00030.jpg,text,1.00,yes,,ஏரிக்கரை வீதி Lake Veedhi
+images/text/syn_text_00031.jpg,text,1.00,yes,,திருநெல்வேலி Tirunelveli
+images/text/syn_text_00032.jpg,text,1.00,yes,,பெரம்பூர் Perambur கி.மீ / 1 117 117km
+images/text/syn_text_00033.jpg,text,1.00,yes,,அம்பேத்கர் தெரு Ambedkar Street
+images/text/syn_text_00034.jpg,text,1.00,yes,,குடிநீர் DRINKING WATER
+images/text/syn_text_00035.jpg,text,1.00,yes,,பெங்களுூரு Bengaluru 24 கி.மீ / 24 km
+images/text/syn_text_00036.jpg,text,1.00,yes,,திண் டுக்கல் Dindigul 158 கி.மீ / 158 km
+images/text/syn_text_00037.jpg,text,1.00,yes,,திருநெல்வேலி Tirunelveli 4 கி.மீ / 4 km
+images/text/syn_text_00038.jpg,text,1.00,yes,,மாதவரம் Madhavaram 37aud/37km
+images/text/syn_text_00039.jpg,text,1.00,yes,,பல்லாவரம் Pallavaram 139 கி.மீ / 139 km
+images/text/syn_text_00040.jpg,text,1.00,yes,,தபால் நிலையம் POST OFFICE
+images/text/syn_text_00041.jpg,text,1.00,yes,,மின்சார அபாயம் DANGER HIGH VOLTAGE
+images/text/syn_text_00042.jpg,text,1.00,yes,,கரூர் Karur
+images/text/syn_text_00043.jpg,text,1.00,yes,,பேருந்து நிறுத்தம் BUS STOP
+images/text/syn_text_00044.jpg,text,1.00,yes,,திருக்கனூர் Thirukanur 116 கி.மீ / 116 km
+images/text/syn_text_00045.jpg,text,1.00,yes,,பேருந்து நிறுத்தம்
+images/text/syn_text_00046.jpg,text,1.00,yes,,DANGER HIGH VOLTAGE
+images/text/syn_text_00047.jpg,text,1.00,yes,,கிருஷ்ணகிரி Krishnagiri 14 கி.மீ /14 km
+images/text/syn_text_00048.jpg,text,1.00,yes,,லாஸ்பேட்டை Lawspet 129 கி.மீ / 129 km
+images/text/syn_text_00049.jpg,text,1.00,yes,,5 கலிதீர்த்தாள்குப்பம் Kalitheerthalkuppam 145 கி.மீ/145 km
+images/text/syn_text_00050.jpg,text,1.00,yes,,ரயில் நிலையம்
+images/text/syn_text_00051.jpg,text,1.00,yes,,பல்லாவரம் Pallavaram 53 கி.மீ / 53 km
+images/text/syn_text_00052.jpg,text,1.00,yes,,நேரு சாலை Nehru Road
+images/text/syn_text_00053.jpg,text,1.00,yes,,காரைக்கால் Karaikal 70 கி.மீ / 70 km
+images/text/syn_text_00054.jpg,text,1.00,yes,,பாகூர் Bahour 130 கி.மீ/ 130km
+images/text/syn_text_00055.jpg,text,1.00,yes,,ஓசர் Hosur
+images/text/syn_text_00056.jpg,text,1.00,yes,,காமராஜர் நகர் Kamarajar Nagar
+images/text/syn_text_00057.jpg,text,1.00,yes,,பள்ளி மண்டலம்
+images/text/syn_text_00058.jpg,text,0.94,yes,,பேநுந்து நிறுத்தம் MUB STOP
+images/text/syn_text_00059.jpg,text,1.00,yes,,பள்ளி
+images/text/syn_text_00060.jpg,text,1.00,yes,,உணவகம்
+images/text/syn_text_00061.jpg,text,1.00,yes,,புகை பிடிக்கக் கூடாது
+images/text/syn_text_00062.jpg,text,1.00,yes,,காலாப்பட்டு Kalapet 101 கி.மீ / 101 km
+images/text/syn_text_00063.jpg,text,0.00,no,,4
+images/text/syn_text_00064.jpg,text,1.00,yes,,வேலூர் Vellore
+images/text/syn_text_00065.jpg,text,1.00,yes,,ஏரிக்கரை தெரு Lake Street
+images/text/syn_text_00066.jpg,text,1.00,yes,,ராமநாதபுரம் Ramanathapuram 14 கி.மீ் / 14 km
+images/text/syn_text_00067.jpg,text,1.00,yes,,கடற்கரை சாலை Beach Road BLNTT
+images/text/syn_text_00068.jpg,text,1.00,yes,,கோவில் நகர் Kovil Nagar
+images/text/syn_text_00069.jpg,text,1.00,yes,, நிறுத்தம் வாகன் PARKING
+images/text/syn_text_00070.jpg,text,1.00,yes,,கடற்கரை தெரு Beach Street
+images/text/syn_text_00071.jpg,text,1.00,yes,,மதுரை Madurai Tn BLl471
+images/text/syn_text_00072.jpg,text,1.00,yes,,நூலகம் LIBRARY
+images/text/syn_text_00073.jpg,text,1.00,yes,,புதுச்சேரி Puducherry 155 கி.மீ/ 155km
+images/text/syn_text_00074.jpg,text,1.00,yes,,காஞ்சிபுரம் Kanchipuram 150 கி.மீ / 150 km
+images/text/syn_text_00075.jpg,text,1.00,yes,,வள்ளுவர் சாைல் Valluvar Road
+images/text/syn_text_00076.jpg,text,1.00,yes,,கலிதீர்த்தாள்குப்பம் Kalitheerthalkuppam 130 கி.மீ / 130 km
+images/text/syn_text_00077.jpg,text,1.00,yes,,ஆரோவில் Auroville
+images/text/syn_text_00078.jpg,text,1.00,yes,,ஓசர் Hosur 52 கி.மீ / 52 km
+images/text/syn_text_00079.jpg,text,1.00,yes,,மூடப்பட் உடுள்ளது CLOSED
+images/text/syn_text_00080.jpg,text,1.00,yes,,நேரு சாலை Nehru  Road
+images/text/syn_text_00081.jpg,text,1.00,yes,,அவசர வழி EMERGENCY EXIT
+images/text/syn_text_00082.jpg,text,1.00,yes,,ஆவடி Avadi 61 கி.மீ / 61 km
+images/text/syn_text_00083.jpg,text,1.00,yes,,குடிநீர் DRINKING WATER
+images/text/syn_text_00084.jpg,text,1.00,yes,,மயிலாடுதுறை Mayiladuthurai 71 கி.மீ / 71 km
+images/text/syn_text_00085.jpg,text,1.00,yes,,மிஷன் நகர் Mission Nagar
+images/text/syn_text_00086.jpg,text,1.00,yes,,பஜார் தெரு Bazaar Street
+images/text/syn_text_00087.jpg,text,1.00,yes,,காயம்பேடு – - Koyambedu 173 கி.மீ / 173 km
+images/text/syn_text_00088.jpg,text,1.00,yes,,மாதவரம் Madhavaram
+images/text/syn_text_00089.jpg,text,1.00,yes,,பாரதி நகர் Bharathi Nagar
+images/text/syn_text_00090.jpg,text,1.00,yes,,BANK
+images/text/syn_text_00091.jpg,text,1.00,yes,,வேளாங்கண்ணி Velankanni 128 கி.மீ / 128 km
+images/text/syn_text_00092.jpg,text,1.00,yes,,DANGER
+images/text/syn_text_00093.jpg,text,1.00,yes,,வேளாங்கண்ணி Velankanni
+images/text/syn_text_00094.jpg,text,1.00,yes,,பெரியார் சாலை Periyar Road
+images/text/syn_text_00095.jpg,text,1.00,yes,,கோவில் நகர் Kovil Nagar
+images/text/syn_text_00096.jpg,text,1.00,yes,,பேருந்து நிறுத்தம் BUS STOP
+images/text/syn_text_00097.jpg,text,1.00,yes,,திறந்த 5துள்ளது OPEN
+images/text/syn_text_00098.jpg,text,1.00,yes,,காந்தி தெரு Gandhi Street
+images/text/syn_text_00099.jpg,text,1.00,yes,,திண்டுக்கல் Dindigul
+images/text/syn_text_00100.jpg,text,1.00,yes,,தர்ம்புரி Dharmapuri 82 கி.மீ / 82 km
+images/text/syn_text_00101.jpg,text,1.00,yes,,TOILET
+images/text/syn_text_00102.jpg,text,1.00,yes,,பள்ளி SCHOOL
+images/text/syn_text_00103.jpg,text,1.00,yes,,மரக்காணம் Marakkanam
+images/text/syn_text_00104.jpg,text,1.00,yes,,மருந்தகம் PHARMACY
+images/text/syn_text_00105.jpg,text,1.00,yes,,அம்பேத்கர் தெரு Ambedkar Street
+images/text/syn_text_00106.jpg,text,1.00,yes,,கிளாம்பாக்கம் Kilambakkam 86 கி.மீ / 86 km
+images/text/syn_text_00107.jpg,text,1.00,yes,,வீதி மிஷன் Mission Veedhi
+images/text/syn_text_00108.jpg,text,1.00,yes,,காந்தி வீதி Gandhi Veedhi
+images/text/syn_text_00109.jpg,text,1.00,yes,,பெங்களுரு Bengaluru 35 கி.மீ / 35 km
+images/text/syn_text_00110.jpg,text,1.00,yes,,கிருஷ்ணகிரி Krishnagiri
+images/text/syn_text_00111.jpg,text,1.00,yes,,அம்பேத்கர்  நகர் Ambedkar Nagar
+images/text/syn_text_00112.jpg,text,1.00,yes,,கன்னியாகுமரி Kanyakumari
+images/text/syn_text_00113.jpg,text,1.00,yes,,பாரதி நகர் Bharathi Nagar
+images/text/syn_text_00114.jpg,text,1.00,yes,,பஜார் நகர் r Nagar Bazaar
+images/text/syn_text_00115.jpg,text,1.00,yes,,கோயம்புத்தூர் Coimbatore
+images/text/syn_text_00116.jpg,text,1.00,yes,,வீதி ஏரிக்கரை Lake Veedhi
+images/text/syn_text_00117.jpg,text,1.00,yes,,பெரியார் வீதி Periyar r Veedhi
+images/text/syn_text_00118.jpg,text,1.00,yes,,மரக்காணம் Marakkanam 97 கி.மீ / 97 km
+images/text/syn_text_00119.jpg,text,1.00,yes,,வள்ளுவர் வீதி Valluvar Veedhi
+images/text/syn_text_00120.jpg,text,1.00,yes,,வெளியேறும் வழி EXIT ITA
+images/text/syn_text_00121.jpg,text,1.00,yes,,மருத்துவமனை
+images/text/syn_text_00122.jpg,text,1.00,yes,,பஜார் வீதி Bazaar Veedhi
+images/text/syn_text_00123.jpg,text,1.00,yes,, நிலையம் தபால் POST OFFICE
+images/text/syn_text_00124.jpg,text,1.00,yes,,மருந்தகம்
+images/text/syn_text_00125.jpg,text,1.00,yes,,DANGER HIGH VOLTAGE
+images/text/syn_text_00126.jpg,text,1.00,yes,,பெரியார் சாலை Periyar Road
+images/text/syn_text_00127.jpg,text,1.00,yes,,கேளம்பாக்கம் Kelambakkam
+images/text/syn_text_00128.jpg,text,1.00,yes,,பாரதி தெரு Bharathi Street
+images/text/syn_text_00129.jpg,text,1.00,yes,,காவல் நிலையம்
+images/text/syn_text_00130.jpg,text,1.00,yes,,கோவில் நகர் Kovil Nagar
+images/text/syn_text_00131.jpg,text,1.00,yes,,பல்லாவரம் Pallavaram
+images/text/syn_text_00132.jpg,text,1.00,yes,,உணவகம்
+images/text/syn_text_00133.jpg,text,1.00,yes,,காமராஜர் வீதி Kamarajar Veedhi
+images/text/syn_text_00134.jpg,text,1.00,yes,,மருத்துவமனை HOSPITAL
+images/text/syn_text_00135.jpg,text,1.00,yes,,பாரதி சாலை் Bharathi Road
+images/text/syn_text_00136.jpg,text,1.00,yes,,காமராஜர் தெரு Kamarajar Street
+images/text/syn_text_00137.jpg,text,1.00,yes,,கிளாம்பாக்கம் Kilambakkam 84 கி.மீ / 84 km
+images/text/syn_text_00138.jpg,text,1.00,yes,,கிண்டி Guindy 126 கி.மீ / 126 k
+images/text/syn_text_00139.jpg,text,1.00,yes,,தபால் நிலையம் POST OFFICE
+images/text/syn_text_00140.jpg,text,1.00,yes,,மிஷன் 9 தெரு Mission Street
+images/text/syn_text_00141.jpg,text,1.00,yes,,நிலையம் தபால் POST OFFICE
+images/text/syn_text_00142.jpg,text,1.00,yes,,பல்லாவரம் Pallavaram 65 கி.மீ / 65 km
+images/text/syn_text_00143.jpg,text,1.00,yes,,கழிப்பறை TOILET
+images/text/syn_text_00144.jpg,text,1.00,yes,,விருத்தாசலம் Virudhachalam 135 கி.மீ / 135km BLI47T
+images/text/syn_text_00145.jpg,text,1.00,yes,,வேளைேச்சேரி Velachery 27 கி.மீ / 27 km
+images/text/syn_text_00146.jpg,text,1.00,yes,,குடிநீர்
+images/text/syn_text_00147.jpg,text,1.00,yes,,கோவில் சாலை Kovil Road
+images/text/syn_text_00148.jpg,text,1.00,yes,,வெளியேறும் வழி EXIT ITALB
+images/text/syn_text_00149.jpg,text,1.00,yes,,வேளைேச்சேரி Velachery
+images/text/syn_text_00150.jpg,text,1.00,yes,,பள்ளி நகர் School Nagar
+images/text/syn_text_00151.jpg,text,1.00,yes,,நாமக்கல் Namakkal 54 கிம் / 54 km
+images/text/syn_text_00152.jpg,text,1.00,yes,,பஜார் சாலை Bazaar Road
+images/text/syn_text_00153.jpg,text,1.00,yes,,மூடப்பட்டுள்ளது CLOSED
+images/text/syn_text_00154.jpg,text,1.00,yes,,நேரு தெரு Street Nehru
+images/text/syn_text_00155.jpg,text,1.00,yes,,நேரு நகர் Nehru Nagar
+images/text/syn_text_00156.jpg,text,1.00,yes,,பள்ளி ! 1 நகர் School Nagar
+images/text/syn_text_00157.jpg,text,1.00,yes,,ர தெரு கடற்கரை Beach Street
+images/text/syn_text_00158.jpg,text,1.00,yes,,தெரு பஜார் Bazaar Street
+images/text/syn_text_00159.jpg,text,1.00,yes,,கழிப்பறை TOILET
+images/text/syn_text_00160.jpg,text,1.00,yes,,ஆவடி Avadi
+images/text/syn_text_00161.jpg,text,1.00,yes,,அம்பேத்கர் தெரு Ambedkar Street
+images/text/syn_text_00162.jpg,text,1.00,yes,,மின்சார அபாயம்
+images/text/syn_text_00163.jpg,text,1.00,yes,,SCHOOL ZONE
+images/text/syn_text_00164.jpg,text,1.00,yes,,கடற்கரை சால் Beach Road
+images/text/syn_text_00165.jpg,text,1.00,yes,,தெரு காமராஜர் Kamarajar Street
+images/text/syn_text_00166.jpg,text,1.00,yes,,தர்மபுரி Dharmapuri 166 கி.மீ / 166 km
+images/text/syn_text_00167.jpg,text,1.00,yes,,தபால் நிலையம்
+images/text/syn_text_00168.jpg,text,1.00,yes,,ரபில் நிலையம் RAILWAY STATION
+images/text/syn_text_00169.jpg,text,1.00,yes,,திருச்சி Trichy
+images/text/syn_text_00170.jpg,text,1.00,yes,,திருவண்ணாமலை Tiruvannamalai
+images/text/syn_text_00171.jpg,text,1.00,yes,,அபாயம் DANGER
+images/text/syn_text_00172.jpg,text,1.00,yes,,தபால் நிலையம் POST OFFICE
+images/text/syn_text_00173.jpg,text,1.00,yes,,அபாயம்
+images/text/syn_text_00174.jpg,text,1.00,yes,,ஏரிக்கரை வீதி Lake Veedhi
+images/text/syn_text_00175.jpg,text,1.00,yes,,அம்பேத்கர் தெரு Ambedkar Street
+images/text/syn_text_00176.jpg,text,1.00,yes,,பேருந்து நிறுத்தம்
+images/text/syn_text_00177.jpg,text,1.00,yes,,வெளியேறும் வழி EXIT
+images/text/syn_text_00178.jpg,text,1.00,yes,,அண்ணா சாலை Anna Road
+images/text/syn_text_00179.jpg,text,1.00,yes,,நூலகம் LIBRARY
+images/text/syn_text_00180.jpg,text,1.00,yes,,தஞ்சாஆர் Thanjavur
+images/text/syn_text_00181.jpg,text,1.00,yes,,தஞ்சாஆர் Thanjavur
+images/text/syn_text_00182.jpg,text,1.00,yes,,குடிநீர் DRINKING WATER
+images/text/syn_text_00183.jpg,text,1.00,yes,,ராமேஸ்வரம் Rameswaram 67 கி.மீ / 67 km
+images/text/syn_text_00184.jpg,text,1.00,yes,,சென்னை Chennai 167 கி.மீ/ 167 km
+images/text/syn_text_00185.jpg,text,1.00,yes,,வங்கி ITALE
+images/text/syn_text_00186.jpg,text,1.00,yes,,அரியாங்குப்பம் Ariyankuppam
+images/text/syn_text_00187.jpg,text,1.00,yes,,நேரு நகர் Nehru Nagar
+images/text/syn_text_00188.jpg,text,1.00,yes,,பள்ளி
+images/text/syn_text_00189.jpg,text,1.00,yes,,திருவாரூர் Thiruvarur
+images/text/syn_text_00190.jpg,text,1.00,yes,,வாகன நிறுத்தம்
+images/text/syn_text_00191.jpg,text,1.00,yes,,பெரியார் நகர் Periyar Nagar
+images/text/syn_text_00192.jpg,text,1.00,yes,,காவல் நிலையம்
+images/text/syn_text_00193.jpg,text,1.00,yes,,ராமநாதபுரம் Ramanathapuram
+images/text/syn_text_00194.jpg,text,1.00,yes,,நத்துவமனை HOSPITAL
+images/text/syn_text_00195.jpg,text,1.00,yes,,கோவில் தெரு Kovil Street
+images/text/syn_text_00196.jpg,text,1.00,yes,,பள்ளி சாலை School Road
+images/text/syn_text_00197.jpg,text,1.00,yes,,பேருந்து நிறுத்தம் BUS STOP
+images/text/syn_text_00198.jpg,text,1.00,yes,,மிஷன் வீதி Mission Veedhi
+images/text/syn_text_00199.jpg,text,1.00,yes,,அவசர் வழி EMERGENCY EXIT
+images/text/syn_text_00200.jpg,text,1.00,yes,,கரூர் Karur
+images/text/syn_text_00201.jpg,text,1.00,yes,,காந்தி வீதி Gandhi Veedhi
+images/text/syn_text_00202.jpg,text,1.00,yes,,கரூர் Karur 11 கி.மீ /11 km
+images/text/syn_text_00203.jpg,text,1.00,yes,,நேரு சாைலை் Nehru Road
+images/text/syn_text_00204.jpg,text,1.00,yes,,மிஷன் சாைல் Mission Road
+images/text/syn_text_00205.jpg,text,1.00,yes,,காமராஜர் சாலை் Kamarajar Road
+images/text/syn_text_00206.jpg,text,1.00,yes,,ஏரிக்கரை நகர் Lake Nagar
+images/text/syn_text_00207.jpg,text,1.00,yes,,கோவில் நகர் Kovil Nagar
+images/text/syn_text_00208.jpg,text,1.00,yes,,பள்ளி  நகர் 2 School Nagar
+images/text/syn_text_00209.jpg,text,1.00,yes,,அண் ணா நகர் Anna Nagar
+images/text/syn_text_00210.jpg,text,1.00,yes,,ரயில் நிலையம்
+images/text/syn_text_00211.jpg,text,1.00,yes,,அபாயம் DANGER
+images/text/syn_text_00212.jpg,text,1.00,yes,,கோவில் தெரு Kovil Street
+images/text/syn_text_00213.jpg,text,1.00,yes,,பெரியார் தெரு Periyar Street
+images/text/syn_text_00214.jpg,text,1.00,yes,,பாரதி நகர் Bharathi Nagar
+images/text/syn_text_00215.jpg,text,1.00,yes,,மருத்துவமனை HOSPITAL
+images/text/syn_text_00216.jpg,text,1.00,yes,,அபாயம்
+images/text/syn_text_00217.jpg,text,1.00,yes,,பேருந்து நிறுத்தம்
+images/text/syn_text_00218.jpg,text,1.00,yes,,EMERGENCY EXIT
+images/text/syn_text_00219.jpg,text,1.00,yes,,சாலை பஜார் Bazaar Road
+images/text/syn_text_00220.jpg,text,1.00,yes,,எச்சரிக்கை CAUTION
+images/text/syn_text_00221.jpg,text,1.00,yes,,பல்லாவரம் Pallavaram 62 கி.மீ / 62 km
+images/text/syn_text_00222.jpg,text,1.00,yes,,பள்ளி மண்டலம் SCHOOL ZONE
+images/text/syn_text_00223.jpg,text,1.00,yes,,பள்ளி நகர் School Nagar
+images/text/syn_text_00224.jpg,text,1.00,yes,,ரயில் நிலையம் RAILWAY STATION
+images/text/syn_text_00225.jpg,text,1.00,yes,,- வீதி மிஷன் Mission Veedhi
+images/text/syn_text_00226.jpg,text,1.00,yes,,காலாப்பட்டு Kalapet 28 கி.மீ / 28 km
+images/text/syn_text_00227.jpg,text,1.00,yes,,கழிப்பறை
+images/text/syn_text_00228.jpg,text,1.00,yes,,உணவகம் RESTAURANT
+images/text/syn_text_00229.jpg,text,1.00,yes,,திருச்சி − Trichy
+images/text/syn_text_00230.jpg,text,1.00,yes,,உழவர்கைரை Uzhavarkarai
+images/text/syn_text_00231.jpg,text,1.00,yes,,திறந்துள்ளது OPEN
+images/text/syn_text_00232.jpg,text,1.00,yes,, வீதி கடற்கரை Beach Veedhi
+images/text/syn_text_00233.jpg,text,1.00,yes,,அம்பேத்கர்  வீதி Ambedkar Veedni
+images/text/syn_text_00234.jpg,text,1.00,yes,,நாகப்பட்டினம் Nagapattinam
+images/text/syn_text_00235.jpg,text,1.00,yes,,வேலூர் Vellore
+images/text/syn_text_00236.jpg,text,1.00,yes,,அவசர வழி EMERGENCY EXIT -
+images/text/syn_text_00237.jpg,text,1.00,yes,,கழிப்பறை
+images/text/syn_text_00238.jpg,text,1.00,yes,,காந்தி நகர் Gandhi Nagar
+images/text/syn_text_00239.jpg,text,1.00,yes,,தெரு கடற்கரை Beach Street
+images/text/syn_text_00240.jpg,text,1.00,yes,,கிருஷ்ணகிரி Krishnagiri 75 கி.மீ / 75 km
+images/text/syn_text_00241.jpg,text,1.00,yes,,அபாயம் DANGER
+images/text/syn_text_00242.jpg,text,1.00,yes,,பஜார் தெரு Bazaar Street
+images/text/syn_text_00243.jpg,text,1.00,yes,,வேகத்தடை SPEED BREAKER
+images/text/syn_text_00244.jpg,text,1.00,yes,,நேரு சாலை Nehru Road
+images/text/syn_text_00245.jpg,text,1.00,yes,,செங்குன்றம் Red Hills
+images/text/syn_text_00246.jpg,text,1.00,yes,,மயிலாப்பூர் Mylapore
+images/text/syn_text_00247.jpg,text,1.00,yes,,பாரதி வீதி Bharathi Veedhi
+images/text/syn_text_00248.jpg,text,0.70,no,, நிலையம் தபால்
+images/text/syn_text_00249.jpg,text,1.00,yes,,வள்ளுவர் நகர் Valluvar Nagar
+images/text/syn_text_00250.jpg,text,1.00,yes,,நூலகம் LIBRARY
+images/text/syn_text_00251.jpg,text,1.00,yes,,பஜார் சாலை Bazaar Road
+images/text/syn_text_00252.jpg,text,1.00,yes,,நாமக்கல் Namakkal 32 கி.மீ / 32 km
+images/text/syn_text_00253.jpg,text,1.00,yes,,நேரு தெரு Nehru Street
+images/text/syn_text_00254.jpg,text,1.00,yes,,வேளச்சரி Velachery
+images/text/syn_text_00255.jpg,text,1.00,yes,,வாகன நிறுத்தம் PARKING
+images/text/syn_text_00256.jpg,text,1.00,yes,,காந்தி தெரு Gandhi Street
+images/text/syn_text_00257.jpg,text,1.00,yes,,கடற்கரை நகர் Beach Nagar
+images/text/syn_text_00258.jpg,text,1.00,yes,,மருந்தகம் PHARMACY
+images/text/syn_text_00259.jpg,text,1.00,yes,,பேருந்து நிறுத்தம் BUS STOP
+images/text/syn_text_00260.jpg,text,1.00,yes,,ஏரிக்கரை நகர் Lake Nagar
+images/text/syn_text_00261.jpg,text,1.00,yes,,நேரு வீதி Nehru Veedhi
+images/text/syn_text_00262.jpg,text,1.00,yes,,மிஷன் நகர் Mission Nagar
+images/text/syn_text_00263.jpg,text,1.00,yes,,குடிநீர் DRINKING WATER
+images/text/syn_text_00264.jpg,text,1.00,yes,,விருத்தாசலம் Virudhachalam
+images/text/syn_text_00265.jpg,text,1.00,yes,,கோவில் தெரு Kovil Street
+images/text/syn_text_00266.jpg,text,1.00,yes,,மின்சார அபாயம் DANGER HIGH VOLTAGE
+images/text/syn_text_00267.jpg,text,1.00,yes,,அண்ணா நகர் Anna Nagar
+images/text/syn_text_00268.jpg,text,1.00,yes,,பள்ளி நகர் School Nagar
+images/text/syn_text_00269.jpg,text,1.00,yes,,தபால் நிலையம் POST OFFICE
+images/text/syn_text_00270.jpg,text,1.00,yes,,பண்ருட்டி Panruti 47 கி.மீ / 47 km
+images/text/syn_text_00271.jpg,text,1.00,yes,,CLOSED
+images/text/syn_text_00272.jpg,text,1.00,yes,,விருத்தாசலம் Virudhachalam 156 கி.மீ / 156 km
+images/text/syn_text_00273.jpg,text,1.00,yes,,வள்ளுவர் சாலை Valluvar Road
+images/text/syn_text_00274.jpg,text,1.00,yes,,தபால் நிலையம் POST OFFICE
+images/text/syn_text_00275.jpg,text,1.00,yes,,காவல் நிலையம் POLICE STATION
+images/text/syn_text_00276.jpg,text,1.00,yes,,திருவண்ணாமலை Tiruvannamalai
+images/text/syn_text_00277.jpg,text,1.00,yes,,தபால் நிலையம்
+images/text/syn_text_00278.jpg,text,1.00,yes,,கொடைக்கொனல் Kodaikanal
+images/text/syn_text_00279.jpg,text,1.00,yes,,வேகத்தடை
+images/text/syn_text_00280.jpg,text,1.00,yes,,மின்சார் அபாயம் DANGER HIGH VOLTAGE
+images/text/syn_text_00281.jpg,text,1.00,yes,,மதகடிப்பட்டு Madagadipet
+images/text/syn_text_00282.jpg,text,1.00,yes,,நெய்வேலி Neyveli
+images/text/syn_text_00283.jpg,text,1.00,yes,,பூந்தமல்லி Poonamallee 101 கி.மீ / 101 km
+images/text/syn_text_00284.jpg,text,1.00,yes,,காமராஜர் சாலை Kamarajar Road
+images/text/syn_text_00285.jpg,text,1.00,yes,,வங்கி BANK
+images/text/syn_text_00286.jpg,text,1.00,yes,,நாமக்கல் Namakkal 175 கி.மீ / 175km
+images/text/syn_text_00287.jpg,text,1.00,yes,,அண்ணா வீதி Anna Veedhi
+images/text/syn_text_00288.jpg,text,1.00,yes,,காமராஜர்  சாலை Kamarajar Road
+images/text/syn_text_00289.jpg,text,1.00,yes,,தபால் நிலையம் POST OFFICE
+images/text/syn_text_00290.jpg,text,1.00,yes,,மருந்தகம்
+images/text/syn_text_00291.jpg,text,1.00,yes,,காமராஜர் தெரு Kamarajar Street
+images/text/syn_text_00292.jpg,text,1.00,yes,,கடற்கரை நகர் Beach Nagar
+images/text/syn_text_00293.jpg,text,1.00,yes,,கடற்கரை நகர் Beach Nagar
+images/text/syn_text_00294.jpg,text,1.00,yes,, தெரு மிஷன் Mission Street
+images/text/syn_text_00295.jpg,text,1.00,yes,,கடலூர் Cuddalore 53 கி.மீ / 53 km
+images/text/syn_text_00296.jpg,text,1.00,yes,,வங்கி BANK
+images/text/syn_text_00297.jpg,text,1.00,yes,,பெரம்பூர் Perambur 166 5கி.மீ / 166 km
+images/text/syn_text_00298.jpg,text,1.00,yes,,ரயில் நிலையம் RAILWAY STATION
+images/text/syn_text_00299.jpg,text,1.00,yes,,புகை பிடிக்கக் கூடாது NO SMOKING

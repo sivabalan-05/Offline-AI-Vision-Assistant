@@ -1,0 +1,21 @@
+image_path,mode,question,expected_answer,keywords,notes
+images/bus/gen_bus_00.jpg,bus,,Route: 511; Destination: Sivaganga (சிவகங்கை),511; sivaganga|சிவகங்கை,generated; style=printed; layout=from_to; size=0.71; aug=finger
+images/bus/gen_bus_01.jpg,bus,,Route: 287G; Destination: Karaikudi (காரைக்குடி),287g; karaikudi|காரைக்குடி,generated; style=painted; layout=dest; size=0.82; aug=none
+images/bus/gen_bus_02.jpg,bus,,Route: 116B; Destination: Perambalur (பெரம்பலூர்),116b; perambalur|பெரம்பலூர்,generated; style=led; layout=from_to; size=0.82; aug=none
+images/bus/gen_bus_03.jpg,bus,,Route: 383M; Destination: Tenkasi (தென்காசி),383m; tenkasi|தென்காசி,generated; style=printed; layout=dest; size=0.71; aug=blur7+dark
+images/bus/gen_bus_04.jpg,bus,,Route: 500S; Destination: Perambalur (பெரம்பலூர்),500s; perambalur|பெரம்பலூர்,generated; style=printed; layout=from_to; size=0.65; aug=blur7+dark+finger
+images/bus/gen_bus_05.jpg,bus,,Route: S10; Destination: Arakkonam (அரக்கோணம்),s10; arakkonam|அரக்கோணம்,generated; style=led; layout=dest; size=0.72; aug=blur5
+images/bus/gen_bus_06.jpg,bus,,Route: 344; Destination: Palani (பழனி),344; palani|பழனி,generated; style=led; layout=dest; size=0.59; aug=none
+images/text/gen_text_00.jpg,text,,நீதிமன்றம் / COURT,நீதிமன்றம்|court,generated; style=sign; size=0.61; aug=motion+finger
+images/text/gen_text_01.jpg,text,,சந்தை / MARKET,சந்தை|market,generated; style=sign; size=0.66; aug=glare
+images/text/gen_text_02.jpg,text,,ஆய்வகம் / LABORATORY,ஆய்வகம்|laboratory,generated; style=sign; size=0.56; aug=none
+images/text/gen_text_03.jpg,text,,மின்தூக்கி / LIFT,மின்தூக்கி|lift,generated; style=sign; size=0.73; aug=none
+images/text/gen_text_04.jpg,text,,வரவேற்பு / RECEPTION,வரவேற்பு|reception,generated; style=sign; size=0.85; aug=glare
+images/text/gen_text_05.jpg,text,,படிக்கட்டு / STAIRS,படிக்கட்டு|stairs,generated; style=sign; size=0.86; aug=motion
+images/text/gen_text_06.jpg,text,,திரையரங்கம் / CINEMA,திரையரங்கம்|cinema,generated; style=sign; size=0.73; aug=blur7
+images/medicine/gen_medicine_00.jpg,medicine,,Name: Bexdimet (Gliclazide); Strength: 40 mg; Expiry: 08/2027,bexdimet|gliclazide; 40; 08/2027,generated; style=strip; case=full; medicine=Gliclazide; size=0.84; aug=none
+images/medicine/gen_medicine_01.jpg,medicine,,Name: Ramipril; Strength: 5 mg; Expiry: AUG 2027,ramipril; 5; aug 2027,generated; style=strip; case=full; medicine=Ramipril; size=0.76; aug=blur3+motion+dark
+images/medicine/gen_medicine_02.jpg,medicine,,Name: Fluconazole; Strength: 150 mg; Expiry: FEB.28,fluconazole; 150; feb.28,generated; style=strip; case=full; medicine=Fluconazole; size=0.86; aug=motion+dark
+images/medicine/gen_medicine_03.jpg,medicine,,Name: Peldifen (Rosuvastatin); Strength: 20 mg; Expiry: not visible,peldifen|rosuvastatin; 20; expiry: not visible,generated; style=strip; case=no_stamp; medicine=Rosuvastatin; size=0.78; aug=dark
+images/medicine/gen_medicine_04.jpg,medicine,,Name: Trulofen (Levofloxacin); Strength: 500 mg; Expiry: not visible,trulofen|levofloxacin; 500; expiry: not visible,generated; style=strip; case=smudged; medicine=Levofloxacin; size=0.63; aug=dark
+images/medicine/gen_medicine_05.jpg,medicine,,Name: not visible; Strength: not visible; Expiry: FEB.26,name: not visible; strength: not visible; feb.26,generated; style=strip; case=stamp_only; medicine=Famotidine; size=0.70; aug=motion

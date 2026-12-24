@@ -1,0 +1,316 @@
+image_path,mode,question,expected_answer,keywords,notes
+images/currency/note_10_000.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1875.jpg
+images/currency/note_10_001.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1901.jpg
+images/currency/note_10_002.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1900.jpg
+images/currency/note_10_003.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025194651.jpg
+images/currency/note_10_004.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20220901133343.jpg
+images/currency/note_10_005.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025195611.jpg
+images/currency/note_10_006.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025195604.jpg
+images/currency/note_10_007.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20220901133340.jpg
+images/currency/note_10_008.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025195748.jpg
+images/currency/note_10_009.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1899.jpg
+images/currency/note_10_010.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1872.jpg
+images/currency/note_10_011.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1864.jpg
+images/currency/note_10_012.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1865.jpg
+images/currency/note_10_013.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025194631.jpg
+images/currency/note_10_014.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025194751.jpg
+images/currency/note_10_015.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025194618.jpg
+images/currency/note_10_016.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025194747.jpg
+images/currency/note_10_017.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025194633.jpg
+images/currency/note_10_018.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025194540.jpg
+images/currency/note_10_019.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025194757.jpg
+images/currency/note_10_020.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025195700.jpg
+images/currency/note_10_021.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025195701.jpg
+images/currency/note_10_022.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1823.jpg
+images/currency/note_10_023.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025195724.jpg
+images/currency/note_10_024.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025195733.jpg
+images/currency/note_10_025.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025195646.jpg
+images/currency/note_10_026.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1825.jpg
+images/currency/note_10_027.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025194819.jpg
+images/currency/note_10_028.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025195657.jpg
+images/currency/note_10_029.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025195737.jpg
+images/currency/note_10_030.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025195641.jpg
+images/currency/note_10_031.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025195640.jpg
+images/currency/note_10_032.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1897.jpg
+images/currency/note_10_033.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1896.jpg
+images/currency/note_10_034.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025194713.jpg
+images/currency/note_10_035.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20220901133410.jpg
+images/currency/note_10_036.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1894.jpg
+images/currency/note_10_037.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1881.jpg
+images/currency/note_10_038.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1846.jpg
+images/currency/note_10_039.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1891.jpg
+images/currency/note_10_040.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1853.jpg
+images/currency/note_10_041.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG20221025195742.jpg
+images/currency/note_10_042.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1886.jpg
+images/currency/note_10_043.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1887.jpg
+images/currency/note_10_044.jpg,currency,,10 rupees,10|ten,mendeley 8ckhkssyn3; Indian Currency Dataset/10/IMG_1878.jpg
+images/currency/note_20_000.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005305.jpg
+images/currency/note_20_001.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005715.jpg
+images/currency/note_20_002.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005400(1).jpg
+images/currency/note_20_003.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929102327.jpg
+images/currency/note_20_004.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929102657.jpg
+images/currency/note_20_005.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005139.jpg
+images/currency/note_20_006.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005307.jpg
+images/currency/note_20_007.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005713(1).jpg
+images/currency/note_20_008.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929102337.jpg
+images/currency/note_20_009.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005328.jpg
+images/currency/note_20_010.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005704.jpg
+images/currency/note_20_011.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929102240.jpg
+images/currency/note_20_012.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929102025.jpg
+images/currency/note_20_013.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005603.jpg
+images/currency/note_20_014.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929102408.jpg
+images/currency/note_20_015.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929102344.jpg
+images/currency/note_20_016.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929102620.jpg
+images/currency/note_20_017.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005628.jpg
+images/currency/note_20_018.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929101710.jpg
+images/currency/note_20_019.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929102618.jpg
+images/currency/note_20_020.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929102426.jpg
+images/currency/note_20_021.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005607.jpg
+images/currency/note_20_022.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005156(1).jpg
+images/currency/note_20_023.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929102627.jpg
+images/currency/note_20_024.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929101845.jpg
+images/currency/note_20_025.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005409.jpg
+images/currency/note_20_026.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005622.jpg
+images/currency/note_20_027.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929102401.jpg
+images/currency/note_20_028.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929102012.jpg
+images/currency/note_20_029.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005625.jpg
+images/currency/note_20_030.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220901124256.jpg
+images/currency/note_20_031.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005356.jpg
+images/currency/note_20_032.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005043(1).jpg
+images/currency/note_20_033.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005237.jpg
+images/currency/note_20_034.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929101723.jpg
+images/currency/note_20_035.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929101618.jpg
+images/currency/note_20_036.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005203(1).jpg
+images/currency/note_20_037.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005311(1).jpg
+images/currency/note_20_038.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005051.jpg
+images/currency/note_20_039.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220901124230.jpg
+images/currency/note_20_040.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929101746.jpg
+images/currency/note_20_041.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929102128.jpg
+images/currency/note_20_042.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929101805.jpg
+images/currency/note_20_043.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005137.jpg
+images/currency/note_20_044.jpg,currency,,20 rupees,20|twenty,mendeley 8ckhkssyn3; Indian Currency Dataset/20/IMG20220929005650.jpg
+images/currency/note_50_000.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220929125758.jpg
+images/currency/note_50_001.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220929125605.jpg
+images/currency/note_50_002.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220929125349.jpg
+images/currency/note_50_003.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220929125607.jpg
+images/currency/note_50_004.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220927125426.jpg
+images/currency/note_50_005.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20230110195528.jpg
+images/currency/note_50_006.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220929125616.jpg
+images/currency/note_50_007.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220927125540.jpg
+images/currency/note_50_008.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220927125434.jpg
+images/currency/note_50_009.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220927125352.jpg
+images/currency/note_50_010.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG_1802.jpg
+images/currency/note_50_011.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG_1793.jpg
+images/currency/note_50_012.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20230110195549.jpg
+images/currency/note_50_013.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220929125712.jpg
+images/currency/note_50_014.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG_1785.jpg
+images/currency/note_50_015.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG_1814.jpg
+images/currency/note_50_016.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220929125507.jpg
+images/currency/note_50_017.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG_1780.jpg
+images/currency/note_50_018.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220929125847.jpg
+images/currency/note_50_019.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG_1811.jpg
+images/currency/note_50_020.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG_1797.jpg
+images/currency/note_50_021.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG_1782.jpg
+images/currency/note_50_022.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220927125324.jpg
+images/currency/note_50_023.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220929125726.jpg
+images/currency/note_50_024.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20230110195623.jpg
+images/currency/note_50_025.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220929125916.jpg
+images/currency/note_50_026.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220929125123.jpg
+images/currency/note_50_027.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220927125317.jpg
+images/currency/note_50_028.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG_1819.jpg
+images/currency/note_50_029.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20230110195630.jpg
+images/currency/note_50_030.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG_1788.jpg
+images/currency/note_50_031.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220929125912.jpg
+images/currency/note_50_032.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20230110195631.jpg
+images/currency/note_50_033.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20230110195551.jpg
+images/currency/note_50_034.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20230110195430.jpg
+images/currency/note_50_035.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220929125631.jpg
+images/currency/note_50_036.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20230110195522.jpg
+images/currency/note_50_037.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220927125607.jpg
+images/currency/note_50_038.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220929125551.jpg
+images/currency/note_50_039.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20230110195109.jpg
+images/currency/note_50_040.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20230110195451.jpg
+images/currency/note_50_041.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220929125346.jpg
+images/currency/note_50_042.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20230110195524.jpg
+images/currency/note_50_043.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220929125344.jpg
+images/currency/note_50_044.jpg,currency,,50 rupees,50|fifty,mendeley 8ckhkssyn3; Indian Currency Dataset/50/IMG20220929125807.jpg
+images/currency/note_100_000.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220929002913.jpg
+images/currency/note_100_001.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220929002132.jpg
+images/currency/note_100_002.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220927121332.jpg
+images/currency/note_100_003.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20221010134143.jpg
+images/currency/note_100_004.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20221010133943.jpg
+images/currency/note_100_005.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220929002534.jpg
+images/currency/note_100_006.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20230110194811.jpg
+images/currency/note_100_007.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220929002108.jpg
+images/currency/note_100_008.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220929002732.jpg
+images/currency/note_100_009.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220929002914.jpg
+images/currency/note_100_010.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220929002531.jpg
+images/currency/note_100_011.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20230110194751.jpg
+images/currency/note_100_012.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220927121120.jpg
+images/currency/note_100_013.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20230110194624.jpg
+images/currency/note_100_014.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20221010133909.jpg
+images/currency/note_100_015.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220929002227.jpg
+images/currency/note_100_016.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20221010134120.jpg
+images/currency/note_100_017.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20230110194722.jpg
+images/currency/note_100_018.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220929002813.jpg
+images/currency/note_100_019.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220929002741.jpg
+images/currency/note_100_020.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220929002147.jpg
+images/currency/note_100_021.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220929002816.jpg
+images/currency/note_100_022.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220901133326.jpg
+images/currency/note_100_023.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20221010133926.jpg
+images/currency/note_100_024.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20221010133924.jpg
+images/currency/note_100_025.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20230110194848.jpg
+images/currency/note_100_026.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20221010134124.jpg
+images/currency/note_100_027.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220927120735.jpg
+images/currency/note_100_028.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20230110194844.jpg
+images/currency/note_100_029.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220929002429.jpg
+images/currency/note_100_030.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220929002748.jpg
+images/currency/note_100_031.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20230110194502.jpg
+images/currency/note_100_032.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220901124108.jpg
+images/currency/note_100_033.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220929002411.jpg
+images/currency/note_100_034.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20230110194713.jpg
+images/currency/note_100_035.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220929002014.jpg
+images/currency/note_100_036.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220929002305.jpg
+images/currency/note_100_037.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220929002516.jpg
+images/currency/note_100_038.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220929002306.jpg
+images/currency/note_100_039.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20230110194819.jpg
+images/currency/note_100_040.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220901133201.jpg
+images/currency/note_100_041.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20221010134039.jpg
+images/currency/note_100_042.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20230110194613.jpg
+images/currency/note_100_043.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220929002128.jpg
+images/currency/note_100_044.jpg,currency,,100 rupees,100|hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/100/IMG20220927121100.jpg
+images/currency/note_200_000.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG_2367.jpg
+images/currency/note_200_001.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929001017.jpg
+images/currency/note_200_002.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG_2358.jpg
+images/currency/note_200_003.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929001015.jpg
+images/currency/note_200_004.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929000445.jpg
+images/currency/note_200_005.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG_2349.jpg
+images/currency/note_200_006.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG_2348.jpg
+images/currency/note_200_007.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929000455.jpg
+images/currency/note_200_008.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929000520.jpg
+images/currency/note_200_009.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929000537.jpg
+images/currency/note_200_010.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG_2339.jpg
+images/currency/note_200_011.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929001303.jpg
+images/currency/note_200_012.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220927124822.jpg
+images/currency/note_200_013.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929001116.jpg
+images/currency/note_200_014.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929001304.jpg
+images/currency/note_200_015.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929001311.jpg
+images/currency/note_200_016.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929001113.jpg
+images/currency/note_200_017.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG_2329.jpg
+images/currency/note_200_018.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG_2328.jpg
+images/currency/note_200_019.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929000959.jpg
+images/currency/note_200_020.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929001138.jpg
+images/currency/note_200_021.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220927124355.jpg
+images/currency/note_200_022.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929000835.jpg
+images/currency/note_200_023.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929000439.jpg
+images/currency/note_200_024.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG_2326.jpg
+images/currency/note_200_025.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929001108.jpg
+images/currency/note_200_026.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG_2327.jpg
+images/currency/note_200_027.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929001309.jpg
+images/currency/note_200_028.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG_2336.jpg
+images/currency/note_200_029.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG_2334.jpg
+images/currency/note_200_030.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220927124805.jpg
+images/currency/note_200_031.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929001044.jpg
+images/currency/note_200_032.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929000830.jpg
+images/currency/note_200_033.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG_2352.jpg
+images/currency/note_200_034.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG_2347.jpg
+images/currency/note_200_035.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929001341.jpg
+images/currency/note_200_036.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG_2351.jpg
+images/currency/note_200_037.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220927124309.jpg
+images/currency/note_200_038.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929000921.jpg
+images/currency/note_200_039.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG_2354.jpg
+images/currency/note_200_040.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG_2355.jpg
+images/currency/note_200_041.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929000925.jpg
+images/currency/note_200_042.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929000501.jpg
+images/currency/note_200_043.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220927124131.jpg
+images/currency/note_200_044.jpg,currency,,200 rupees,200|two hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/200/IMG20220929000926.jpg
+images/currency/note_500_000.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0108.jpg
+images/currency/note_500_001.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0083.jpg
+images/currency/note_500_002.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0055.jpg
+images/currency/note_500_003.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0109.jpg
+images/currency/note_500_004.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0043.jpg
+images/currency/note_500_005.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0081.jpg
+images/currency/note_500_006.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0085.jpg
+images/currency/note_500_007.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0047.jpg
+images/currency/note_500_008.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133404.jpg
+images/currency/note_500_009.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133207.jpg
+images/currency/note_500_010.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0086.jpg
+images/currency/note_500_011.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0078.jpg
+images/currency/note_500_012.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133748.jpg
+images/currency/note_500_013.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0037.jpg
+images/currency/note_500_014.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133749.jpg
+images/currency/note_500_015.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133458.jpg
+images/currency/note_500_016.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133739.jpg
+images/currency/note_500_017.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133714.jpg
+images/currency/note_500_018.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133728.jpg
+images/currency/note_500_019.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133306.jpg
+images/currency/note_500_020.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133323.jpg
+images/currency/note_500_021.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133724.jpg
+images/currency/note_500_022.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133730.jpg
+images/currency/note_500_023.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133651.jpg
+images/currency/note_500_024.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133255.jpg
+images/currency/note_500_025.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133721.jpg
+images/currency/note_500_026.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133457.jpg
+images/currency/note_500_027.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133133.jpg
+images/currency/note_500_028.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133508.jpg
+images/currency/note_500_029.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0129.jpg
+images/currency/note_500_030.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0049.jpg
+images/currency/note_500_031.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133509.jpg
+images/currency/note_500_032.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133737.jpg
+images/currency/note_500_033.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0116.jpg
+images/currency/note_500_034.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0076.jpg
+images/currency/note_500_035.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0063.jpg
+images/currency/note_500_036.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0117.jpg
+images/currency/note_500_037.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0098.jpg
+images/currency/note_500_038.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133356.jpg
+images/currency/note_500_039.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0066.jpg
+images/currency/note_500_040.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0106.jpg
+images/currency/note_500_041.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0110.jpg
+images/currency/note_500_042.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0059.jpg
+images/currency/note_500_043.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG-20220928-WA0071.jpg
+images/currency/note_500_044.jpg,currency,,500 rupees,500|five hundred,mendeley 8ckhkssyn3; Indian Currency Dataset/500/IMG20221010133755.jpg
+images/currency/note_2000_000.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124200.jpg
+images/currency/note_2000_001.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124758.jpg
+images/currency/note_2000_002.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124759.jpg
+images/currency/note_2000_003.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124405.jpg
+images/currency/note_2000_004.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124940.jpg
+images/currency/note_2000_005.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124821.jpg
+images/currency/note_2000_006.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124548.jpg
+images/currency/note_2000_007.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124421_01.jpg
+images/currency/note_2000_008.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124603.jpg
+images/currency/note_2000_009.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124748.jpg
+images/currency/note_2000_010.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124953.jpg
+images/currency/note_2000_011.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124854.jpg
+images/currency/note_2000_012.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124539.jpg
+images/currency/note_2000_013.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124934.jpg
+images/currency/note_2000_014.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124843.jpg
+images/currency/note_2000_015.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111125211_01.jpg
+images/currency/note_2000_016.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124936.jpg
+images/currency/note_2000_017.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124053_01.jpg
+images/currency/note_2000_018.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111125147.jpg
+images/currency/note_2000_019.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124112.jpg
+images/currency/note_2000_020.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124106.jpg
+images/currency/note_2000_021.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111125150.jpg
+images/currency/note_2000_022.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124844.jpg
+images/currency/note_2000_023.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111125216.jpg
+images/currency/note_2000_024.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124900.jpg
+images/currency/note_2000_025.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111125217.jpg
+images/currency/note_2000_026.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124113_01.jpg
+images/currency/note_2000_027.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124056.jpg
+images/currency/note_2000_028.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124917.jpg
+images/currency/note_2000_029.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124828_01.jpg
+images/currency/note_2000_030.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124056_01.jpg
+images/currency/note_2000_031.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124251.jpg
+images/currency/note_2000_032.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111125205.jpg
+images/currency/note_2000_033.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124051.jpg
+images/currency/note_2000_034.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124326.jpg
+images/currency/note_2000_035.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124143.jpg
+images/currency/note_2000_036.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124354.jpg
+images/currency/note_2000_037.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124803.jpg
+images/currency/note_2000_038.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111125128.jpg
+images/currency/note_2000_039.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111125129.jpg
+images/currency/note_2000_040.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124237.jpg
+images/currency/note_2000_041.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124421.jpg
+images/currency/note_2000_042.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124540.jpg
+images/currency/note_2000_043.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111125112.jpg
+images/currency/note_2000_044.jpg,currency,,2000 rupees,2000|two thousand,mendeley 8ckhkssyn3; Indian Currency Dataset/2000/2000_IMG20221111124746_01.jpg

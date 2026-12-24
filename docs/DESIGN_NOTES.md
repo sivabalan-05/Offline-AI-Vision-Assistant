@@ -3,7 +3,7 @@
 Decisions and reasoning agreed during planning. Read this before changing the architecture.
 
 ## 1. Two-stage pipeline (main speed upgrade over the base paper)
-- Stage 1, always on: a tiny detector (YOLO small) + image-quality check runs on the live camera feed.
+- Stage 1, always on: a tiny detector (YOLO26n) + image-quality check runs on the live camera feed.
 - Stage 2, on demand: the fine-tuned VLM runs only on the one best captured frame.
 - Simple tasks get fast paths: currency uses a small classifier (target < 1 s even on Samsung M31);
   medicine/text try fast OCR first and use the VLM only when needed.
@@ -53,7 +53,9 @@ Report experiment: accuracy vs distance, with and without crop, day vs night.
 
 ## 5. Extra modules (required in this project)
 **G. Obstacle & hazard alert**
-- YOLO detects obstacles (poles, vehicles, people, steps, open drains, parked bikes);
+- YOLO26n detects obstacles (poles, vehicles, people, steps, open drains, parked bikes). The ready-made model knows
+  80 COCO classes (person, bus, car, motorcycle, chair ...); poles, steps, open drains and route boards need fine-tuning.
+  It can miss obstacles, so the app supports a white cane and never replaces it;
   Depth Anything V2 Small estimates distance from the single camera.
 - Voice + vibration warnings, e.g. "Pole ahead, one metre, slightly left"; prioritise by distance and danger;
   suppress repeated warnings for the same object.

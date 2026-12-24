@@ -103,6 +103,15 @@ python ml/ocr/tamil_ocr_test.py --md results/ocr_tamil_summary.md
 ```
 PaddleOCR downloads its models (~12.5 MB) to `~/.paddlex/` on the first run.
 
+## 8. Training data from videos and synthetic images (Phase 2)
+
+```bash
+conda install -n vision-assist -c conda-forge libraqm   # once: draws Tamil letters correctly
+python ml/data/extract_frames.py        # videos in data/raw/videos/<mode>/ -> data/train_pool/
+python ml/data/make_synthetic.py        # 300 bus boards + 300 signs -> data/synthetic/
+python ml/data/check_synthetic_ocr.py   # PaddleOCR check of the synthetic images (~15 min)
+```
+
 ## Later phases (install when we reach them, not now)
 
 | Tool | When | How |

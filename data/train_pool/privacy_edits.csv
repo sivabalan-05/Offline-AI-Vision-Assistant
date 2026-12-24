@@ -1,0 +1,28 @@
+image,action,x0,y0,x1,y1,reason
+IMG_9754_0009800ms.jpg,drop,,,,,email screen
+IMG_9754_0010500ms.jpg,drop,,,,,email screen and college papers
+IMG_9754_0012466ms.jpg,drop,,,,,email screen
+IMG_9754_0013000ms.jpg,drop,,,,,email screen
+IMG_9754_0001933ms.jpg,blur,24,0,160,184,faces
+IMG_9754_0002933ms.jpg,blur,0,16,64,72,faces
+IMG_9754_0002933ms.jpg,blur,120,8,248,172,faces
+IMG_9754_0004466ms.jpg,blur,0,0,640,164,faces
+IMG_9754_0005766ms.jpg,blur,160,0,1072,126,faces
+IMG_9754_0006600ms.jpg,blur,0,0,1280,86,faces
+IMG_9754_0006600ms.jpg,blur,464,0,1280,162,faces
+IMG_9754_0007966ms.jpg,blur,352,0,736,124,faces
+IMG_9754_0007966ms.jpg,blur,736,0,1280,36,faces
+IMG_9754_0007966ms.jpg,blur,1232,0,1280,104,faces
+IMG_9754_0008533ms.jpg,blur,592,0,1034,128,faces
+IMG_9754_0008533ms.jpg,blur,1034,0,1280,36,faces
+IMG_9754_0014166ms.jpg,blur,0,0,120,88,faces
+IMG_9754_0014166ms.jpg,blur,540,0,612,50,faces
+IMG_9754_0015233ms.jpg,blur,176,0,240,64,faces
+IMG_9754_0015233ms.jpg,blur,280,0,392,96,faces
+IMG_9754_0015233ms.jpg,blur,384,0,536,144,faces
+IMG_9754_0015233ms.jpg,blur,512,0,608,56,faces
+IMG_9754_0015233ms.jpg,blur,560,136,608,180,ID card
+IMG_9754_0016000ms.jpg,blur,0,0,264,136,faces
+IMG_9754_0016000ms.jpg,blur,300,156,356,184,ID card
+IMG_9754_0020933ms.jpg,blur,0,112,68,336,faces
+IMG_9754_0023000ms.jpg,blur,96,384,192,592,faces
