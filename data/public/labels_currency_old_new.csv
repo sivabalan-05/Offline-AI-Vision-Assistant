@@ -1,0 +1,316 @@
+image_path,mode,question,expected_answer,keywords,notes
+images/currency_old_new/moto_10_000.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_1.jpg_cf85e882-527c-4ac8-be8c-3e8d1cc791fc.jpg
+images/currency_old_new/moto_10_001.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_110.jpg_b4c04af8-b927-4009-8efd-453f13cb436f.jpg
+images/currency_old_new/moto_10_002.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_122.jpg_c6b1a2bf-8830-46b8-acfa-c60ee2e65ad0.jpg
+images/currency_old_new/moto_10_003.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_134.jpg_7f21cd08-9b7d-4b1c-a9ea-6c2a83eee5b6.jpg
+images/currency_old_new/moto_10_004.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_147.jpg_9fe09ff5-d6ec-4f2c-82c4-0aac3a9c1c48.jpg
+images/currency_old_new/moto_10_005.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_159.jpg_c04a0e1f-00b6-4137-8a15-ca6992471a09.jpg
+images/currency_old_new/moto_10_006.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_170.jpg_c783e425-2814-42af-8795-fd3e027a5559.jpg
+images/currency_old_new/moto_10_007.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_182.jpg_a1b6e924-4484-495e-a992-6b91e2904e05.jpg
+images/currency_old_new/moto_10_008.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_195.jpg_78817450-506d-45de-9d1e-3968be53a21d.jpg
+images/currency_old_new/moto_10_009.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_206.jpg_18b2140a-5464-4287-9e17-f11413a25e31.jpg
+images/currency_old_new/moto_10_010.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_218.jpg_70b50a3b-f8cb-43ec-b1d2-5907d971c765.jpg
+images/currency_old_new/moto_10_011.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_23.jpg_f8eec9e7-caab-4cce-9674-44ea553037a8.jpg
+images/currency_old_new/moto_10_012.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_242.jpg_98a533f2-fe35-4993-9aee-94470e2d80d7.jpg
+images/currency_old_new/moto_10_013.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_254.jpg_d4847426-7eb1-4a7e-abbf-192004c8c7a8.jpg
+images/currency_old_new/moto_10_014.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_266.jpg_89b97085-7bdf-4b2c-9f35-0c629d9f47c5.jpg
+images/currency_old_new/moto_10_015.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_279.jpg_f805c276-150d-4a72-ac83-b99dad2a7ef0.jpg
+images/currency_old_new/moto_10_016.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_290.jpg_8720e71f-fc5e-46f2-a847-ed03ad6c568c.jpg
+images/currency_old_new/moto_10_017.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_301.jpg_f518db58-163b-40dc-adac-b210ebe1f8de.jpg
+images/currency_old_new/moto_10_018.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_313.jpg_a971be9e-10c9-4687-9849-b2a02b7bc303.jpg
+images/currency_old_new/moto_10_019.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_326.jpg_3c4dbf36-46aa-4ca9-b24a-32468345a8ec.jpg
+images/currency_old_new/moto_10_020.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_338.jpg_bbacb59d-0263-4e16-835f-07cc70992459.jpg
+images/currency_old_new/moto_10_021.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_35.jpg_593ee79c-d559-4dc4-a858-589018a26b37.jpg
+images/currency_old_new/moto_10_022.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_361.jpg_3d9f934a-655b-4779-a947-e5ad0b3aa59c.jpg
+images/currency_old_new/moto_10_023.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_374.jpg_771c6389-566f-448b-b6c6-46fef0b66791.jpg
+images/currency_old_new/moto_10_024.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_386.jpg_dc825c13-b142-4504-acb7-a72ff0a5fd74.jpg
+images/currency_old_new/moto_10_025.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_398.jpg_16b11df1-0e4f-4676-9df6-b6f2c792e4b2.jpg
+images/currency_old_new/moto_10_026.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_409.jpg_18bd1ced-e4b2-4738-b8af-fcd9831cf5e3.jpg
+images/currency_old_new/moto_10_027.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_421.jpg_fb70e13c-3f35-46de-920b-6e2df8d94c58.jpg
+images/currency_old_new/moto_10_028.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_433.jpg_48c7ccf4-3219-4781-95c7-fa144f6c51f2.jpg
+images/currency_old_new/moto_10_029.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_53.jpg_2f3cf992-dd15-4af8-bed0-ad502d47079e.jpg
+images/currency_old_new/moto_10_030.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_66.jpg_880ec9e9-4ffe-463a-8a34-44b3eda26391.jpg
+images/currency_old_new/moto_10_031.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_78.jpg_fa33cc5b-b425-454e-ba10-7a47dda39b2f.jpg
+images/currency_old_new/moto_10_032.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_9.jpg_eb1ceae6-a1d4-498f-8e51-d682d72fe032.jpg
+images/currency_old_new/moto_10_033.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_IMG_20190422_121107735.jpg_a86223e7-673b-478d-9b7b-6b24c3106edd.jpg
+images/currency_old_new/moto_10_034.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_IMG_20190422_123620288_HDR.jpg_dfaa0d9b-44e4-43d0-8a6a-d5031e373950.jpg
+images/currency_old_new/moto_10_035.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_IMG_20190422_123710707.jpg_93f3f64e-1bcd-4a61-918e-2b8c17820a1a.jpg
+images/currency_old_new/moto_10_036.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_IMG_20190422_123824587_HDR.jpg_27911bc8-e2f0-4850-a50b-94157116333f.jpg
+images/currency_old_new/moto_10_037.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_IMG_20190422_123906039.jpg_a7685543-4a18-47c9-a0cb-370a97308244.jpg
+images/currency_old_new/moto_10_038.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_IMG_20190422_124025316.jpg_3662a50d-6228-41d9-8b9d-bbd9145270b5.jpg
+images/currency_old_new/moto_10_039.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_IMG_20190422_124158130.jpg_f764b29e-0f5c-4b1a-8f37-576ce7936dae.jpg
+images/currency_old_new/moto_10_040.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_IMG_20190422_124246392.jpg_166152ca-a394-459a-b398-0ec46efd4961.jpg
+images/currency_old_new/moto_10_041.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_IMG_20190422_124400474.jpg_ccd30503-c4a5-449f-8bda-b9eb90f0fb1d.jpg
+images/currency_old_new/moto_10_042.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_IMG_20190422_124508541.jpg_fe61d4b5-8026-40ee-947b-90d5d89725aa.jpg
+images/currency_old_new/moto_10_043.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_IMG_20190422_124614158.jpg_38043f55-a96b-4033-a6d7-c32ab830b969.jpg
+images/currency_old_new/moto_10_044.jpg,currency,,10 rupees,10|ten,doi 10.17632/48ympv8jjf.1; Rs.10/10_original_IMG_20190422_124735238.jpg_bdfc706f-800b-4660-89bc-05d0feb9aa19.jpg
+images/currency_old_new/moto_20_000.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_1.jpg_d8535f98-e1b0-43dc-b5ce-ce3c68e4f338.jpg
+images/currency_old_new/moto_20_001.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_107.jpg_7aaf5559-2bcf-4aab-94ba-e05428f4dbbe.jpg
+images/currency_old_new/moto_20_002.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_116.jpg_3e068875-d2c2-4008-ac56-76f64e95c644.jpg
+images/currency_old_new/moto_20_003.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_125.jpg_7e348a07-b881-41c3-87d2-cc756dfc0ef6.jpg
+images/currency_old_new/moto_20_004.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_133.jpg_aacef400-57fa-46e6-ac03-a760555064ad.jpg
+images/currency_old_new/moto_20_005.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_142.jpg_6aee0961-7f3f-4c5f-bd1a-ac3b1c1a86ac.jpg
+images/currency_old_new/moto_20_006.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_151.jpg_5a84a1e7-6f89-4086-bdc3-0d1a0d947102.jpg
+images/currency_old_new/moto_20_007.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_16.jpg_1410c844-2cf8-4422-a149-d1cbcc0c9619.jpg
+images/currency_old_new/moto_20_008.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_169.jpg_1937cbaa-5d78-4cc7-b4b1-55bfd45a3454.jpg
+images/currency_old_new/moto_20_009.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_178.jpg_03cd8fe8-e1bd-44b6-bcd1-ade50fcb6718.jpg
+images/currency_old_new/moto_20_010.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_187.jpg_3cd63bab-b269-4b46-bb4a-569019758a3c.jpg
+images/currency_old_new/moto_20_011.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_195.jpg_203e3a0c-5d11-4514-b56b-d3eab3ee3eb2.jpg
+images/currency_old_new/moto_20_012.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_203.jpg_43938215-9067-49ea-b45b-6cc9680f6bdb.jpg
+images/currency_old_new/moto_20_013.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_212.jpg_cfc32a82-36cf-4dc6-9673-044613e06e29.jpg
+images/currency_old_new/moto_20_014.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_220.jpg_3fb350e9-4019-4e92-92c7-75873298e7ab.jpg
+images/currency_old_new/moto_20_015.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_23.jpg_7428468a-b0a1-4e4c-8fa6-80e790343507.jpg
+images/currency_old_new/moto_20_016.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_239.jpg_18264943-6058-48b2-9282-92e540178ff5.jpg
+images/currency_old_new/moto_20_017.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_248.jpg_5487c224-a400-4a8c-a659-68b654fa7601.jpg
+images/currency_old_new/moto_20_018.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_256.jpg_28230551-2343-4c81-a9df-4b39e0b76361.jpg
+images/currency_old_new/moto_20_019.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_265.jpg_f9e23115-d471-4bc6-884a-f54dccd39b22.jpg
+images/currency_old_new/moto_20_020.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_274.jpg_a7a1f061-f60c-4c0d-8a3c-c75c86c7d1a6.jpg
+images/currency_old_new/moto_20_021.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_282.jpg_e1bd483b-fd05-4d6a-b32b-9ce539bcb395.jpg
+images/currency_old_new/moto_20_022.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_291.jpg_ed7bfbe1-5692-4629-ba73-2ed03e5a5e93.jpg
+images/currency_old_new/moto_20_023.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_30.jpg_f54b18a3-a91a-42b1-b220-1eb5c7378111.jpg
+images/currency_old_new/moto_20_024.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_309.jpg_7dcaf731-9e69-47f4-9687-6e03253c6cac.jpg
+images/currency_old_new/moto_20_025.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_317.jpg_7ca0716c-c68c-4e6f-83a6-1aedb183c3b7.jpg
+images/currency_old_new/moto_20_026.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_326.jpg_42f2e4bf-208c-46e4-9b67-96ae8d3c254e.jpg
+images/currency_old_new/moto_20_027.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_335.jpg_72aca440-0e15-452a-8ad8-1c55a7c0f0eb.jpg
+images/currency_old_new/moto_20_028.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_343.jpg_48844f34-e537-4cfb-b57a-4371c192ad6c.jpg
+images/currency_old_new/moto_20_029.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_352.jpg_327354ee-c6cb-46c0-bdcc-115c8f4bc89d.jpg
+images/currency_old_new/moto_20_030.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_361.jpg_737969b2-d01e-4599-81b9-1af6a8aa6a0c.jpg
+images/currency_old_new/moto_20_031.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_370.jpg_bace7a3c-7f8f-4eec-ace8-067830726821.jpg
+images/currency_old_new/moto_20_032.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_379.jpg_c9de90f7-c827-4332-bf1f-d19f398faf89.jpg
+images/currency_old_new/moto_20_033.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_388.jpg_3962dbd2-858c-4a87-905f-75ba93c887c3.jpg
+images/currency_old_new/moto_20_034.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_397.jpg_90bc3bad-99e1-445a-b6ee-10a0f705b324.jpg
+images/currency_old_new/moto_20_035.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_404.jpg_ed899c3a-0e96-42f8-b598-906261fb45d6.jpg
+images/currency_old_new/moto_20_036.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_413.jpg_d9271873-df2f-42b1-8419-01813c7ff773.jpg
+images/currency_old_new/moto_20_037.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_422.jpg_04a19680-dabf-478e-8e35-5ec5e4075834.jpg
+images/currency_old_new/moto_20_038.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_431.jpg_ad02ae1f-f128-4625-81a3-f4ef9c50b37b.jpg
+images/currency_old_new/moto_20_039.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_46.jpg_1837eaee-2f91-4330-8d78-e5f9d4b8a1e8.jpg
+images/currency_old_new/moto_20_040.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_55.jpg_f83ae9d1-d92b-4bb3-9a5b-cf4016350251.jpg
+images/currency_old_new/moto_20_041.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_64.jpg_517860a8-8544-4ee7-8f72-9ec87a22f4f3.jpg
+images/currency_old_new/moto_20_042.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_72.jpg_d462b2a7-4efa-43cd-85df-fd82768ecd77.jpg
+images/currency_old_new/moto_20_043.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_81.jpg_201fb7b4-4602-48c6-b261-d2270f52eeac.jpg
+images/currency_old_new/moto_20_044.jpg,currency,,20 rupees,20|twenty,doi 10.17632/48ympv8jjf.1; Rs.20/20_original_90.jpg_0ba7a9db-c387-4d42-8c71-3a1c91cb96e5.jpg
+images/currency_old_new/moto_50_000.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_1.jpg_71b3c737-f4f5-42d5-a688-d9cc645073e9.jpg
+images/currency_old_new/moto_50_001.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_112.jpg_8b20c882-a3b3-4d18-8cd0-ab7dc8915f72.jpg
+images/currency_old_new/moto_50_002.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_127.jpg_c29b7a5d-39de-4aa7-a5f3-b1501ad5b898.jpg
+images/currency_old_new/moto_50_003.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_141.jpg_b5e5f344-329f-4cb7-8fc2-11c3df75a0ca.jpg
+images/currency_old_new/moto_50_004.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_156.jpg_8b1c5524-ed15-4858-83ea-b2ddf921e13f.jpg
+images/currency_old_new/moto_50_005.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_170.jpg_35fb4b1c-2a49-4f29-ba4f-d9005cca83fb.jpg
+images/currency_old_new/moto_50_006.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_185.jpg_333a7de0-73d0-4680-b080-188a878c5dea.jpg
+images/currency_old_new/moto_50_007.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_2.jpg_d8f0c74b-ce4b-43c4-ac9c-e4b4b2d59ef9.jpg
+images/currency_old_new/moto_50_008.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_213.jpg_4b3a6495-c377-4de1-ae95-a5ec94b213da.jpg
+images/currency_old_new/moto_50_009.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_228.jpg_8da04c47-6d07-4309-87b5-7d41b91b0158.jpg
+images/currency_old_new/moto_50_010.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_241.jpg_dbd8935f-41b0-4ffd-a61f-78b5251c1b82.jpg
+images/currency_old_new/moto_50_011.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_256.jpg_c74d925a-65fb-4bc6-b658-32f9275b1943.jpg
+images/currency_old_new/moto_50_012.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_270.jpg_0d5960d3-fc18-413b-b95d-9bb5241ab36d.jpg
+images/currency_old_new/moto_50_013.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_285.jpg_cfa53b3f-3aba-4bf9-874d-0ab682e35ef0.jpg
+images/currency_old_new/moto_50_014.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_3.jpg_70b0d74c-f8a1-4092-85fa-b66b8ed2957c.jpg
+images/currency_old_new/moto_50_015.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_313.jpg_6e437223-3ab9-4a6c-8188-9a6a86718298.jpg
+images/currency_old_new/moto_50_016.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_328.jpg_67793bf0-4b4e-43db-998a-07aa0e5db0c9.jpg
+images/currency_old_new/moto_50_017.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_342.jpg_c036694d-efd8-41e9-a384-a828f8e5a62c.jpg
+images/currency_old_new/moto_50_018.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_357.jpg_71d68385-3dea-4b68-838d-6b9625c8acb6.jpg
+images/currency_old_new/moto_50_019.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_370.jpg_182f479c-3089-4ced-8bed-24b1655cf8ba.jpg
+images/currency_old_new/moto_50_020.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_385.jpg_a52f0240-045d-4b94-baf5-b31b5818017c.jpg
+images/currency_old_new/moto_50_021.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_4.jpg_447ef860-1ee1-4385-aa76-55bdf29e7e54.jpg
+images/currency_old_new/moto_50_022.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_413.jpg_105916b9-5f34-41e2-89cc-ed87baa27fe2.jpg
+images/currency_old_new/moto_50_023.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_428.jpg_34db797a-a88e-4273-b840-0006658e8955.jpg
+images/currency_old_new/moto_50_024.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_442.jpg_c573f818-f2bc-409f-9f0b-4922888c3605.jpg
+images/currency_old_new/moto_50_025.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_54.jpg_8c8a4f67-c2af-4660-8cff-c71756c4fb68.jpg
+images/currency_old_new/moto_50_026.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_69.jpg_db0225cb-04a7-4038-aa15-cc8619c3db6c.jpg
+images/currency_old_new/moto_50_027.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_83.jpg_6a87560f-5cb0-4371-aec0-3b37d38841ad.jpg
+images/currency_old_new/moto_50_028.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_97.jpg_27bbc968-d04e-4089-94f3-ec183768dd31.jpg
+images/currency_old_new/moto_50_029.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_IMG_20190416_091604940.jpg_257cc0d0-fe16-4efb-8799-e4729302ae51.jpg
+images/currency_old_new/moto_50_030.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_IMG_20190416_091850912.jpg_874163f4-563b-4f6d-91a7-89804a1ac681.jpg
+images/currency_old_new/moto_50_031.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_IMG_20190420_162449579.jpg_18a38f98-1f3b-4fcc-9a94-d5b9e50c5b70.jpg
+images/currency_old_new/moto_50_032.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_IMG_20190420_163018069.jpg_970aa945-578c-460c-9fcf-0a1bfe53c9cb.jpg
+images/currency_old_new/moto_50_033.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_IMG_20190420_163129528.jpg_a18a3570-40ae-4ebe-b065-757eacc865a2.jpg
+images/currency_old_new/moto_50_034.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_IMG_20190420_163316298_HDR.jpg_c1acbd40-5c8d-4e1f-8530-bbc8e4793b2b.jpg
+images/currency_old_new/moto_50_035.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_IMG_20190420_180257371.jpg_962f852c-471d-4b58-bdcb-fe0cb8ce6897.jpg
+images/currency_old_new/moto_50_036.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_IMG_20190420_180334750.jpg_1939a9ba-148f-4d57-8ffa-e3b159e114bd.jpg
+images/currency_old_new/moto_50_037.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_IMG_20190420_180427323.jpg_d9e3a4ea-194f-498d-86d5-a3e4bb50f5f2.jpg
+images/currency_old_new/moto_50_038.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_IMG_20190420_180532754.jpg_77f9a04d-0ab2-4248-a912-c048b1c4eaec.jpg
+images/currency_old_new/moto_50_039.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_IMG_20190420_180620328.jpg_47b7556e-5f60-4fd5-9969-53c739e445c4.jpg
+images/currency_old_new/moto_50_040.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_IMG_20190421_070338020.jpg_53692d75-57bd-4623-a276-3381062015b5.jpg
+images/currency_old_new/moto_50_041.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_IMG_20190421_070525071.jpg_103f8585-18d2-419a-98f1-e3e5a1f7c22f.jpg
+images/currency_old_new/moto_50_042.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_IMG_20190421_070644221.jpg_53784d5c-d411-46dd-91da-245219e7c63a.jpg
+images/currency_old_new/moto_50_043.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_IMG_20190421_070814502_HDR.jpg_3d850ffc-72e3-44e6-8bd7-d3dcd4038fe3.jpg
+images/currency_old_new/moto_50_044.jpg,currency,,50 rupees,50|fifty,doi 10.17632/48ympv8jjf.1; Rs.50/50_original_IMG_20190421_070900233_HDR.jpg_7d8e51fc-4f6b-494c-9eea-d45cc54cc233.jpg
+images/currency_old_new/moto_100_000.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_1.jpg_5417bc7a-7199-47ce-bda1-d829479951d3.jpg
+images/currency_old_new/moto_100_001.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_115.jpg_65f90cf2-79dd-464e-b0ac-33d8834e6a6c.jpg
+images/currency_old_new/moto_100_002.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_132.jpg_c221b13d-54e6-40cc-9e35-c0ec03b7a730.jpg
+images/currency_old_new/moto_100_003.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_149.jpg_d9947772-4855-407a-b88b-800a096e1585.jpg
+images/currency_old_new/moto_100_004.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_166.jpg_848f2829-6c03-49a3-9c00-6e5bbe127eb3.jpg
+images/currency_old_new/moto_100_005.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_182.jpg_96b6c6ab-80ff-4962-96ef-5d6dd18c56e9.jpg
+images/currency_old_new/moto_100_006.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_2.jpg_b864661e-6a43-4106-9cb8-e8e6464f9451.jpg
+images/currency_old_new/moto_100_007.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_215.jpg_e4701dbe-0b4e-4e9d-b0e2-86cf4ea57e96.jpg
+images/currency_old_new/moto_100_008.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_232.jpg_3a4d358d-47a0-4bc8-b1fa-0dca8b597dcd.jpg
+images/currency_old_new/moto_100_009.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_25.jpg_c1c6a40b-994c-4c2f-a299-df395c6f92c5.jpg
+images/currency_old_new/moto_100_010.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_266.jpg_bef7f75c-e09c-4ff3-aba8-0dda4e859bd2.jpg
+images/currency_old_new/moto_100_011.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_283.jpg_e9cd017a-42c3-400e-b88a-6ffca0ba6f74.jpg
+images/currency_old_new/moto_100_012.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_3.jpg_2e14ad9d-30c5-4d4e-8b0a-6fa473d360a3.jpg
+images/currency_old_new/moto_100_013.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_316.jpg_6738c554-b5e5-4525-86d1-bec955e30ba0.jpg
+images/currency_old_new/moto_100_014.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_332.jpg_2427e7a6-9b53-4223-b4cd-3bc33a34759c.jpg
+images/currency_old_new/moto_100_015.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_35.jpg_e3076059-d061-4dbf-a5cc-afec9995c60b.jpg
+images/currency_old_new/moto_100_016.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_366.jpg_7254c1cd-e2aa-42a3-b939-294fcf687bd2.jpg
+images/currency_old_new/moto_100_017.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_383.jpg_847fd78f-7021-4830-83ef-deb1f1362649.jpg
+images/currency_old_new/moto_100_018.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_40.jpg_9b87d095-d8b1-4135-a6c4-348b55ad97b5.jpg
+images/currency_old_new/moto_100_019.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_44.jpg_d863d3fb-90fa-4393-89c0-e864296667c3.jpg
+images/currency_old_new/moto_100_020.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_61.jpg_23820bbc-6918-4378-a905-24ba54c35ab3.jpg
+images/currency_old_new/moto_100_021.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_78.jpg_81c33f55-ae18-4a8c-976e-7b3dff595b25.jpg
+images/currency_old_new/moto_100_022.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_95.jpg_b4b60d2e-dd07-4688-bda5-14cf8d473e54.jpg
+images/currency_old_new/moto_100_023.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_IMG_20190421_101210404.jpg_4d073f49-65f2-4be1-80ac-44790ddbf2ae.jpg
+images/currency_old_new/moto_100_024.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_IMG_20190421_101347718.jpg_d363c6f8-375c-4bb9-8625-000ef2dc6829.jpg
+images/currency_old_new/moto_100_025.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_IMG_20190421_101538600.jpg_10de656b-1af0-485e-b9e6-979ad663e876.jpg
+images/currency_old_new/moto_100_026.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_IMG_20190421_101826454_HDR.jpg_efd130a2-3161-41fe-971d-2a6814cdea69.jpg
+images/currency_old_new/moto_100_027.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_IMG_20190421_102004906.jpg_4f4db5f0-ad12-402f-a96b-8c801038f285.jpg
+images/currency_old_new/moto_100_028.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_IMG_20190421_103522063_HDR.jpg_81c6ed2b-1c35-416b-b9ec-f534ac09d7c1.jpg
+images/currency_old_new/moto_100_029.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_IMG_20190421_104335342.jpg_ad78f3f2-173c-43a1-9bbf-b45a96e96e43.jpg
+images/currency_old_new/moto_100_030.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_IMG_20190421_105301652.jpg_37db5db2-089e-43db-805f-437db0746536.jpg
+images/currency_old_new/moto_100_031.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_IMG_20190421_105359816.jpg_2071a2fd-e922-4d4a-a4e1-3a2b6d86fdd8.jpg
+images/currency_old_new/moto_100_032.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_IMG_20190421_105502315.jpg_b1abdd7e-d737-47ce-a5c6-6e798de0194e.jpg
+images/currency_old_new/moto_100_033.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_IMG_20190421_105747888.jpg_1395be9d-0146-4ce2-aceb-a2b368b4cdd3.jpg
+images/currency_old_new/moto_100_034.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_IMG_20190421_105902070.jpg_1b46f8c4-9814-4f4a-bdc0-ab94436832f5.jpg
+images/currency_old_new/moto_100_035.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_IMG_20190421_110124325.jpg_02468c8c-3dfa-47ca-82ac-37f8aafec2a9.jpg
+images/currency_old_new/moto_100_036.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_IMG_20190421_121128171.jpg_368810ab-2845-44dd-adf9-3a535e0e4d95.jpg
+images/currency_old_new/moto_100_037.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_IMG_20190421_124052580_HDR.jpg_2b44c6dc-145b-4a73-875b-be8da5297499.jpg
+images/currency_old_new/moto_100_038.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_IMG_20190421_124225222_HDR.jpg_8ad766e5-ed67-4f79-8b5d-856b3a1f7d69.jpg
+images/currency_old_new/moto_100_039.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_IMG_20190421_124350468.jpg_8156aa7e-1d41-457c-8fe2-2e9fa6614f76.jpg
+images/currency_old_new/moto_100_040.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_IMG_20190421_124806410.jpg_f3bf7a8f-2ac8-414b-a4eb-7bd591a3d444.jpg
+images/currency_old_new/moto_100_041.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_IMG_20190421_125630677.jpg_412a122a-7709-40f5-8e3d-6f653cf8e6b9.jpg
+images/currency_old_new/moto_100_042.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_IMG_20190421_125706856.jpg_6bd8bdd4-f391-457f-a8ce-0ff8486098de.jpg
+images/currency_old_new/moto_100_043.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_IMG_20190421_125746486.jpg_5a7dba3c-ba29-446f-894e-d2b985a2dde8.jpg
+images/currency_old_new/moto_100_044.jpg,currency,,100 rupees,100|hundred,doi 10.17632/48ympv8jjf.1; Rs.100/100_original_IMG_20190421_125838961.jpg_f7098508-ca26-409b-84c4-dc8b20190e9d.jpg
+images/currency_old_new/moto_200_000.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_063722432.jpg_bb17274b-0961-4d61-b689-92ab934d5a56.jpg
+images/currency_old_new/moto_200_001.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_063753922.jpg_2e24e5e8-441a-45c2-bbc2-e1691b696f46.jpg
+images/currency_old_new/moto_200_002.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_063830359_HDR.jpg_abcf5896-784c-4237-a934-5532689ac75e.jpg
+images/currency_old_new/moto_200_003.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_063922978.jpg_8443232d-24cc-4115-9149-e28d762f3028.jpg
+images/currency_old_new/moto_200_004.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_063948220.jpg_1dce5c60-24f3-463f-be4f-fa65bf29d66f.jpg
+images/currency_old_new/moto_200_005.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_064032629.jpg_8a099d73-2979-4a6d-8e9b-3d2dac071270.jpg
+images/currency_old_new/moto_200_006.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_064206197.jpg_f1746308-5073-4274-b94e-6e92641111f5.jpg
+images/currency_old_new/moto_200_007.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_064327248.jpg_1865d4eb-d157-4eb6-a7fe-80ef82469047.jpg
+images/currency_old_new/moto_200_008.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_064417014.jpg_e4fdd4e4-d774-4fd5-8d54-fac9c4b8f591.jpg
+images/currency_old_new/moto_200_009.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_064541704.jpg_331a39f2-2ceb-4965-926d-125e03122523.jpg
+images/currency_old_new/moto_200_010.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_064621048.jpg_dcee68f0-65e1-44ac-8c28-de61db5fce0f.jpg
+images/currency_old_new/moto_200_011.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_064724550.jpg_35bedb3f-6845-4c36-859d-0cbfce4bcb27.jpg
+images/currency_old_new/moto_200_012.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_064824007.jpg_b889feb0-9e2e-4656-a602-394affffaf0d.jpg
+images/currency_old_new/moto_200_013.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_064938851.jpg_2c776183-881a-4e2a-b6a3-44a55a9e18f2.jpg
+images/currency_old_new/moto_200_014.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_065129129_HDR.jpg_6eda226f-b081-4f26-b213-c2a63f93d770.jpg
+images/currency_old_new/moto_200_015.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_065345453.jpg_df9790d7-b87e-4461-b5dc-bdfac566191c.jpg
+images/currency_old_new/moto_200_016.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_065518681_HDR.jpg_44ec1a05-f35c-435e-a10d-a95fdb3f4f4f.jpg
+images/currency_old_new/moto_200_017.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_065645034_HDR.jpg_e4188b53-fcca-4d09-a511-a0661f27a668.jpg
+images/currency_old_new/moto_200_018.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_065727125.jpg_b6f506ee-70e8-4387-b7e2-b23f961ac5c7.jpg
+images/currency_old_new/moto_200_019.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_065757179.jpg_538f14f7-31e4-4cc4-b55c-8629223b23d3.jpg
+images/currency_old_new/moto_200_020.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_065857409.jpg_e850ea84-7294-4d6c-b89a-f14664e5347b.jpg
+images/currency_old_new/moto_200_021.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_065943971.jpg_8529e50b-34ad-4ed1-b115-a225ccc9a349.jpg
+images/currency_old_new/moto_200_022.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_070029843.jpg_1fe19f86-8890-4fa1-b2d4-debd11490734.jpg
+images/currency_old_new/moto_200_023.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_070123249_HDR.jpg_87e6cb2f-8e59-4ff0-a8bb-c0d09926ab5f.jpg
+images/currency_old_new/moto_200_024.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_070256116.jpg_fbfd6203-c337-483c-acc8-8cac93f9d271.jpg
+images/currency_old_new/moto_200_025.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_070451295.jpg_b7270291-10e7-46f4-9b9b-bc9acc910609.jpg
+images/currency_old_new/moto_200_026.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_070548363.jpg_7d46f467-9c60-4c27-bb91-89bd063c58af.jpg
+images/currency_old_new/moto_200_027.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_070703546_HDR.jpg_87130ac1-6d17-4dcd-af0c-fcb4273194d1.jpg
+images/currency_old_new/moto_200_028.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_070745708.jpg_534c9f51-3d8e-48ba-8d9a-b1c413bbb71e.jpg
+images/currency_old_new/moto_200_029.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_070853482.jpg_2a24a72e-cdd7-4043-b156-b392c890fa0d.jpg
+images/currency_old_new/moto_200_030.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_071030307_HDR.jpg_675f6703-c801-4657-a678-9d0aaffbcaa4.jpg
+images/currency_old_new/moto_200_031.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_071135254_HDR.jpg_10ca5828-b5c3-4cc7-9ea5-8f8a8147a7de.jpg
+images/currency_old_new/moto_200_032.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_071217767_HDR.jpg_54588643-36a0-4e1f-a1a0-d98b5d2af8d2.jpg
+images/currency_old_new/moto_200_033.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_071257892.jpg_cd55f425-78b6-4c66-8440-a681f8f5aa5f.jpg
+images/currency_old_new/moto_200_034.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_071353346_HDR.jpg_2b34c53d-71f2-4ffb-98e5-44025767565a.jpg
+images/currency_old_new/moto_200_035.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_071517545.jpg_58504b53-cef0-4f51-806b-b050e999fb4f.jpg
+images/currency_old_new/moto_200_036.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_071627949.jpg_8f86035a-4162-478c-9a74-9a13a7ab6748.jpg
+images/currency_old_new/moto_200_037.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_071755300_HDR.jpg_561e246b-2064-4411-878f-7c9b08edff66.jpg
+images/currency_old_new/moto_200_038.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_071906887.jpg_781a6cf2-f6c7-444e-a3a3-04d8bdcd72ea.jpg
+images/currency_old_new/moto_200_039.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_071947804.jpg_4e4f31a5-aec3-4c3a-94cb-b982e2ac7b73.jpg
+images/currency_old_new/moto_200_040.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_072105462_HDR.jpg_1e23be45-0943-433a-beaf-0570ecb62884.jpg
+images/currency_old_new/moto_200_041.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_072204853.jpg_04643d92-d60d-4bfd-8495-1898442fa421.jpg
+images/currency_old_new/moto_200_042.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_072319335.jpg_03fbebc8-9743-4029-9964-bf196361c49e.jpg
+images/currency_old_new/moto_200_043.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_072425685.jpg_afec04a0-7e18-4682-b2c9-97cb37f2e0ef.jpg
+images/currency_old_new/moto_200_044.jpg,currency,,200 rupees,200|two hundred,doi 10.17632/48ympv8jjf.1; Rs.200/200_original_IMG_20190422_072514177_HDR.jpg_f1f42751-e428-4022-b007-3525708a6dc0.jpg
+images/currency_old_new/moto_500_000.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190419_211814969.jpg_e306a4a2-0f79-4e5c-82e5-68f591f5158b.jpg
+images/currency_old_new/moto_500_001.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190419_211942867.jpg_3094505a-7373-4c03-a70b-ff2c71d8fe27.jpg
+images/currency_old_new/moto_500_002.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190419_212145473.jpg_511b45f3-00bc-4276-b8b1-73008cfa00a3.jpg
+images/currency_old_new/moto_500_003.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_062002956.jpg_1a2e9ba4-0746-4385-a784-8981832914dc.jpg
+images/currency_old_new/moto_500_004.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_062203242.jpg_3a2bc7db-3fd4-4718-9d2c-77a8800b2346.jpg
+images/currency_old_new/moto_500_005.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_062456541.jpg_bbac9371-42ca-467b-8dc5-83d5beb8d859.jpg
+images/currency_old_new/moto_500_006.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_062557309.jpg_452d4d9b-7cc7-4dda-82a0-f82fce9b14ed.jpg
+images/currency_old_new/moto_500_007.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_062628001.jpg_a92397db-76ca-49e2-9bb8-b29df03248b4.jpg
+images/currency_old_new/moto_500_008.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_062717112.jpg_7c024844-c98c-49a8-bc24-b8a3e5e39462.jpg
+images/currency_old_new/moto_500_009.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_062817796_HDR.jpg_bc376ef3-e53e-4a5e-ba51-37d1212546f0.jpg
+images/currency_old_new/moto_500_010.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_062953592.jpg_8a6da227-cf5d-448b-aedb-4cccb21d01e5.jpg
+images/currency_old_new/moto_500_011.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_063110039.jpg_43f38005-3d77-4253-94ad-0aac914862b1.jpg
+images/currency_old_new/moto_500_012.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_063607694.jpg_3d6dc56a-d850-47b6-aa05-1d25cbb99170.jpg
+images/currency_old_new/moto_500_013.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_063651442.jpg_393c7e41-754c-4ed3-9b03-d7e9ef1418f4.jpg
+images/currency_old_new/moto_500_014.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_064003220.jpg_b7c529f3-fb6f-4a56-ab0b-31ea29dc1dc7.jpg
+images/currency_old_new/moto_500_015.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_064031753.jpg_89a41ccb-7d57-479e-baf4-a34b2563343e.jpg
+images/currency_old_new/moto_500_016.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_064141904.jpg_6ace616c-4d11-4a33-a9eb-e78a48f71bc7.jpg
+images/currency_old_new/moto_500_017.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_064237108.jpg_e0087e97-223b-425f-8591-db69e25d8508.jpg
+images/currency_old_new/moto_500_018.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_064331006.jpg_de383278-949a-49f5-a253-3095d0beedca.jpg
+images/currency_old_new/moto_500_019.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_064736736.jpg_bc5ca614-7137-4f43-b3d8-252de3d0c359.jpg
+images/currency_old_new/moto_500_020.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_082156948_HDR.jpg_078a6ac5-e5b7-44f5-9429-d441ec72ff05.jpg
+images/currency_old_new/moto_500_021.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_082237648.jpg_b74f89ba-575e-4210-9326-554ce7cf3e74.jpg
+images/currency_old_new/moto_500_022.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_082341149.jpg_d79dfdb4-4be9-451b-9af0-947b120ec7bf.jpg
+images/currency_old_new/moto_500_023.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_082416119.jpg_7f60a1cb-ad41-4223-ae68-7af49bb346dc.jpg
+images/currency_old_new/moto_500_024.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_082452192.jpg_ad04d1ce-0b87-4ead-8cb0-f8f3b93646a3.jpg
+images/currency_old_new/moto_500_025.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_082520942.jpg_eece9285-dc57-4b8a-82f3-863853626195.jpg
+images/currency_old_new/moto_500_026.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_082751337.jpg_08e08d5e-c207-4cd9-a29d-7dd73c7712bd.jpg
+images/currency_old_new/moto_500_027.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_082816739.jpg_a43dcecc-c02b-445a-b5d5-e923977f127a.jpg
+images/currency_old_new/moto_500_028.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_083548672_HDR.jpg_6dd5f039-5e1b-4753-8b9d-ffeec4397761.jpg
+images/currency_old_new/moto_500_029.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_083624517.jpg_708b02dc-4176-4e4a-a9d4-efd5380b857c.jpg
+images/currency_old_new/moto_500_030.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_083711417.jpg_c5737fb2-ccf2-40b2-ae5d-e4527ec7bca1.jpg
+images/currency_old_new/moto_500_031.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_083806700.jpg_05e0a1ba-73f2-4900-88e7-1f14ef8b471a.jpg
+images/currency_old_new/moto_500_032.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_150404333.jpg_7b4f5258-5ea6-4b2a-8915-c07ea76df5a8.jpg
+images/currency_old_new/moto_500_033.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_150445920.jpg_0ebeb08e-2639-404f-8df8-b44a10518730.jpg
+images/currency_old_new/moto_500_034.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_150514121.jpg_729600b1-a18c-4302-9897-efc6155e6c81.jpg
+images/currency_old_new/moto_500_035.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_153623634_HDR.jpg_57e7324e-b028-437a-848b-315f7fd91568.jpg
+images/currency_old_new/moto_500_036.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_153702920_HDR.jpg_739868f0-0556-4f68-9bc5-7ad994d9e1ab.jpg
+images/currency_old_new/moto_500_037.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_153844728.jpg_97383f98-7649-47ff-85f4-806c38edc8d2.jpg
+images/currency_old_new/moto_500_038.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_153944883.jpg_166224fd-9044-44fa-8af2-90833d40e448.jpg
+images/currency_old_new/moto_500_039.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_154111983_HDR.jpg_ddca4cbc-38a5-4100-83b7-d20075fba44d.jpg
+images/currency_old_new/moto_500_040.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_154153253_HDR.jpg_6b917f9a-4b27-4ebe-9f4a-84290e0cf277.jpg
+images/currency_old_new/moto_500_041.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_155403469_HDR.jpg_05904b98-d381-4eb2-bfc9-2b7485a20a2b.jpg
+images/currency_old_new/moto_500_042.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_155458801.jpg_b071fe07-368c-419e-982c-5cb7995f72ef.jpg
+images/currency_old_new/moto_500_043.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_160707557.jpg_0ff42bff-41af-444a-b07b-8eb461e730b7.jpg
+images/currency_old_new/moto_500_044.jpg,currency,,500 rupees,500|five hundred,doi 10.17632/48ympv8jjf.1; Rs.500/500_original_IMG_20190420_160740440_HDR.jpg_92d86a11-e33f-487b-bdd5-a5efd1792f76.jpg
+images/currency_old_new/moto_2000_000.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_140542119.jpg_4b42b398-215d-416d-a1ce-9ad9fb75c8d1.jpg
+images/currency_old_new/moto_2000_001.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_140630979.jpg_842748e5-d06c-4c89-bb40-d2c7aab5df12.jpg
+images/currency_old_new/moto_2000_002.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_140730163.jpg_46aaab16-2cf3-431d-9f3e-4cd3ecd0622a.jpg
+images/currency_old_new/moto_2000_003.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_140806683.jpg_f97d413f-237c-4295-a61e-2e3fec9fe40c.jpg
+images/currency_old_new/moto_2000_004.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_140842187.jpg_04c6290f-4a4e-404b-8d07-5f87468c85da.jpg
+images/currency_old_new/moto_2000_005.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_140914550.jpg_4fb66ecc-7814-4919-8627-d0e1c9528a0e.jpg
+images/currency_old_new/moto_2000_006.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_141002702_HDR.jpg_def973ea-16a5-4602-8de4-311251d9c828.jpg
+images/currency_old_new/moto_2000_007.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_141030400_HDR.jpg_47e63b79-6f35-40da-9d36-ffb319d5d465.jpg
+images/currency_old_new/moto_2000_008.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_141121493.jpg_4ec9539b-838e-4ecb-898b-703d378f7ca3.jpg
+images/currency_old_new/moto_2000_009.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_141147213.jpg_7f8afea7-17ac-49b9-959a-e21a136a991d.jpg
+images/currency_old_new/moto_2000_010.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_141410014.jpg_e18bb846-bea6-40a7-8ac0-ef35da3bc999.jpg
+images/currency_old_new/moto_2000_011.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_141606790.jpg_43eb3c9f-11b0-42e3-8387-883a812549dd.jpg
+images/currency_old_new/moto_2000_012.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_141635241.jpg_ab353506-bd51-4be9-bfbe-f7563d07619e.jpg
+images/currency_old_new/moto_2000_013.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_141740086.jpg_5ce0a7ca-3064-47f1-97dd-b287edcdc65d.jpg
+images/currency_old_new/moto_2000_014.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_164930795.jpg_251434e4-bc42-42ae-adcc-5700e5c7da3c.jpg
+images/currency_old_new/moto_2000_015.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_164952879.jpg_6f73ee06-320e-4617-84fd-732cd480f4d9.jpg
+images/currency_old_new/moto_2000_016.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_165020025_HDR.jpg_b3dc8b8a-af67-4714-9597-a6fca257b9c2.jpg
+images/currency_old_new/moto_2000_017.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_165051996_HDR.jpg_9a5cec35-04e1-4ba3-b893-09a5e93ec4aa.jpg
+images/currency_old_new/moto_2000_018.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_165239493.jpg_95113e3f-58b4-4d1c-93c7-5a707826c48e.jpg
+images/currency_old_new/moto_2000_019.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_174618189.jpg_50c6a068-9cc1-4178-9539-a7b901227479.jpg
+images/currency_old_new/moto_2000_020.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_174700529.jpg_b4afb684-35ff-428d-af59-af4ffbd5bd11.jpg
+images/currency_old_new/moto_2000_021.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_174906006.jpg_ccf957cf-f783-4377-998b-a68e3aaba169.jpg
+images/currency_old_new/moto_2000_022.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_174955436.jpg_c1b8969a-1d92-4dbd-a88a-259d463246b3.jpg
+images/currency_old_new/moto_2000_023.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_175237978.jpg_1d5bc6e1-e7b4-44f4-bef8-ef8c3c0a5e1a.jpg
+images/currency_old_new/moto_2000_024.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_175321806.jpg_2105ea3d-496e-46ed-bb01-752234138c82.jpg
+images/currency_old_new/moto_2000_025.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_175553207.jpg_56faea3a-673d-4d6e-9f25-0ca053d1361b.jpg
+images/currency_old_new/moto_2000_026.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_175809874.jpg_8c5984fd-cc44-47f9-802c-580d5125ade9.jpg
+images/currency_old_new/moto_2000_027.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_180027996.jpg_f680800c-7def-4c89-a031-782a17f46ad6.jpg
+images/currency_old_new/moto_2000_028.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_180152075_HDR.jpg_66c01e7b-d450-4a4b-9b93-b5ab5d39ab9a.jpg
+images/currency_old_new/moto_2000_029.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_180302590.jpg_75cec0c4-a69f-4e85-b2c7-6698be8f9783.jpg
+images/currency_old_new/moto_2000_030.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_180354562.jpg_6b792c10-698a-42ed-a5cd-c0b43e9edb49.jpg
+images/currency_old_new/moto_2000_031.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_180439924.jpg_798db223-0749-425c-9d84-661673b62572.jpg
+images/currency_old_new/moto_2000_032.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_180656636_HDR.jpg_9bb0ad5d-69f2-45b5-9c04-4cba2fa9e9b0.jpg
+images/currency_old_new/moto_2000_033.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_180806586.jpg_5e7723ea-c133-40df-873a-e8014d93df3b.jpg
+images/currency_old_new/moto_2000_034.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_180928443.jpg_13304cb9-14ca-448f-bcb0-79d9b2a231f0.jpg
+images/currency_old_new/moto_2000_035.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_181200706.jpg_b03fb014-9444-4892-96c0-5be26243a2f7.jpg
+images/currency_old_new/moto_2000_036.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_181253128.jpg_7269660d-2cdd-42a9-bfac-3e6b1320db4b.jpg
+images/currency_old_new/moto_2000_037.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_181405144.jpg_81bb560e-4479-4dc3-a08e-afb9cdc4374b.jpg
+images/currency_old_new/moto_2000_038.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_181435452.jpg_efefafe3-955f-4818-ab0b-6b0baea132d3.jpg
+images/currency_old_new/moto_2000_039.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_182128548.jpg_0fad7bfb-a26a-4257-ad8e-3de1e0b667d9.jpg
+images/currency_old_new/moto_2000_040.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_182214563.jpg_d38ba506-9d95-4459-bebe-3251d0c9d83e.jpg
+images/currency_old_new/moto_2000_041.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_182310307.jpg_5499230d-7896-4710-bf06-5319380346c6.jpg
+images/currency_old_new/moto_2000_042.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_182351445.jpg_751b449f-3a0f-47b8-98c0-09996ceba449.jpg
+images/currency_old_new/moto_2000_043.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_182525684.jpg_afb73859-4560-4dec-937e-0e1a24a957e3.jpg
+images/currency_old_new/moto_2000_044.jpg,currency,,2000 rupees,2000|two thousand,doi 10.17632/48ympv8jjf.1; Rs.2000/2000_original_IMG_20190421_182617677.jpg_7a06a9d0-f85a-4417-95fe-4aa2f7dd0ceb.jpg

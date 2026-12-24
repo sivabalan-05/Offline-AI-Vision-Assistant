@@ -46,10 +46,15 @@ Result: all base models 18–24 % on 50 photos (23–33 % on the first 30); none
 - 🔄 QLoRA on Kaggle, 256M first, then 500M on the same data. Written: `ml/train/finetune.py` (training), `ml/train/pack_kaggle.py`
   (makes `data/kaggle/vision-assist-train.zip`, no test photos inside), `ml/train/kaggle_finetune.ipynb`, `ml/tests/test_finetune.py`.
   Checked on the Mac with 8 photos as plain LoRA; the 4-bit part needs an NVIDIA GPU, so it is first tested on Kaggle.
-- ⬜ Run the notebook on Kaggle (Sivabalan), then the 50-photo test on the Mac.
+- ⬜ Run the notebook on Kaggle, then the 50-photo test on the Mac. Private dataset `sivabala05/vision-assist-train` is uploaded (2026-12-25).
+  The run was refused: "Your account is too new to run notebooks". Retry with `kaggle kernels push -p data/kaggle/check --accelerator NvidiaTeslaT4`.
 - Evaluate: base vs fine-tuned vs base-paper model, per mode.
 - Export: merge LoRA → 4-bit GGUF (llama.cpp) for phones.
-- Small fast classifier for currency (instant answers even on the M31).
+- ✅ Small fast classifier for currency: `ml/train/currency_classifier.py` (MobileNetV3-Small, 7 values + "none"). Trained on our two public
+  note sets; the second (`labels_currency_old_new.csv`, 315 photos, old + new designs) was added on 2026-12-25 for this classifier only.
+  Test photos: 11 of 12 right, 1 "not sure", 0 wrong (first version 7 / 5 / 0; VLMs 25–50 %). Validation: 73 of 91 right, 18 "not sure",
+  0 wrong; 0 false alarms on 53 photos without a note. About 0.01 s on the Mac CPU → `results/currency_classifier.csv`.
+- ✅ Phone version: `ml/train/export_currency.py` → `models/currency_mobilenet.onnx`, same answers as the original. ⬜ Time it on the phones.
 
 ## Phase 4 — Flutter app, core (Weeks 10–13) ⬜
 - One Flutter codebase for Android (Samsung M31) and iPhone (17 Pro, 12).

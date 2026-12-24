@@ -34,12 +34,12 @@ Suggested commit: "Phase 2: place-name list, video frame extractor, synthetic bu
 5. ✅ Synthetic medicine strips (300) with `ml/data/make_medicine.py`; labels in `data/synthetic/labels_medicine.csv`. The 10 real strip photos are test only; their medicines are not used in the synthetic strips.
    ✅ 20 generated test images in `data/test_generated/` (`ml/data/make_test_generated.py`). Report them separately from the real test photos.
 6. ✅ First split done: `ml/data/make_split.py` → `data/splits/train.csv` (2956 rows: 1263 VLM, 1693 OCR) and `val.csv` (454: 246 VLM, 208 OCR). VLM answers are English only. 
-7. 🔄 Phase 3 code written: `ml/train/` (see PLAN). **Next:** Sivabalan uploads `data/kaggle/vision-assist-train.zip` as a private Kaggle
-   dataset and runs `ml/train/kaggle_finetune.ipynb` (GPU T4 x2, Internet on; try `LIMIT = 16` first). Then unzip the result into `models/`
+7. 🔄 Phase 3 code written: `ml/train/` (see PLAN). The private Kaggle dataset is uploaded and the
+   Mac is logged in to Kaggle, but the account is too new to run notebooks. **Next:** retry the 16-photo check (command in PLAN), then the full run. Then unzip the result into `models/`
    and run `run_baseline.py` + `score.py` on `data/test_set/labels.csv`.
 
 ## Waiting on Sivabalan
-- Run the Kaggle notebook (needs their Kaggle login).
+- Kaggle account must be old enough (and phone-verified) to run notebooks.
 - Check the 10 strip labels in `data/test_set/labels.csv` against the real strips (Chymury expiry year is unclear in the photo).
 - Do not ask for more photos (they cannot take any). Use open-licence web photos or generated images.
 

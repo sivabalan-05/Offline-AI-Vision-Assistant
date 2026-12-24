@@ -1,0 +1,13 @@
+image_path,mode,prompt,answer,expected_answer,keywords,latency_s,model,backend,machine
+images/currency/cur_100_back.jpg,currency,,100 rupees,100 rupees (back),100|one hundred,0.016,currency_mobilenet,torch,Mac CPU
+images/currency/cur_100_front.jpg,currency,,100 rupees,100 rupees (front),100|one hundred,0.028,currency_mobilenet,torch,Mac CPU
+images/currency/cur_10_front.jpg,currency,,not sure,10 rupees (front),10|ten,0.008,currency_mobilenet,torch,Mac CPU
+images/currency/cur_2000_photo.jpg,currency,,2000 rupees,2000 rupees (front),2000|two thousand,0.010,currency_mobilenet,torch,Mac CPU
+images/currency/cur_200_back.jpg,currency,,200 rupees,200 rupees (back),200|two hundred,0.013,currency_mobilenet,torch,Mac CPU
+images/currency/cur_200_front.jpg,currency,,200 rupees,200 rupees (front),200|two hundred,0.015,currency_mobilenet,torch,Mac CPU
+images/currency/cur_200_photo.jpg,currency,,200 rupees,200 rupees (back side),200|two hundred,0.014,currency_mobilenet,torch,Mac CPU
+images/currency/cur_20_front.jpg,currency,,20 rupees,20 rupees (front),20|twenty,0.005,currency_mobilenet,torch,Mac CPU
+images/currency/cur_500_front.jpg,currency,,500 rupees,500 rupees (front),500|five hundred,0.007,currency_mobilenet,torch,Mac CPU
+images/currency/cur_50_front.jpg,currency,,50 rupees,50 rupees (front),50|fifty,0.007,currency_mobilenet,torch,Mac CPU
+images/currency/cur_50_back.jpg,currency,,50 rupees,50 rupees (back),50|fifty,0.007,currency_mobilenet,torch,Mac CPU
+images/currency/cur_500_back.jpg,currency,,500 rupees,500 rupees (back),500|five hundred,0.008,currency_mobilenet,torch,Mac CPU
