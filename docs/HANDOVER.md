@@ -45,8 +45,8 @@ The first look of the app ("Paving") is kept in commit `6d20ae2`.
    ✅ The 256M model is converted for phones (8-bit GGUF, see PLAN). **Next:** put llama.cpp into the app.
 
 8. 🔄 Phase 4 started: first version of the app in `app/` (read `app/README.md`). The screen is English only, the voice speaks four
-   languages, and there is code for Android, iPhone and Windows. 43 tests pass, but it was never built or run on a real device.
-   The glass look is built in (2026-12-27, `app/lib/design/`, `app/shaders/`). **Next:** build it on GitHub (the branch is pushed since 2026-12-27; every push that changes `app/` starts the builds).
+   languages, and there is code for Android, iPhone and Windows. 43 tests pass and the Android and Windows apps build on GitHub (2026-12-27), but it was never run on a real device.
+   The glass look is built in (2026-12-27, `app/lib/design/`, `app/shaders/`). **Next:** try it on the Samsung M31 (the branch is pushed since 2026-12-27; every push that changes `app/` starts the builds).
 
 ## Waiting on Sivabalan
 - Yes or no: take medicine names and dates from OCR.

@@ -90,11 +90,11 @@ Result: all base models 18–24 % on 50 photos (23–33 % on the first 30); none
   rupee-note answer, tablet times with daily reminders. The other four modes say "Not ready yet". Photo preparation
   gives the same answer as Python on 12 of 12 test notes.
 - ✅ English only on the screen; the voice speaks Tamil, English, Malayalam or Hindi. ✅ Code for Windows next to Android and iPhone.
-- ✅ Code check clean, 43 app tests pass on the Mac (pretend phone and pretend Windows computer). ⬜ Not yet built or tried on a real device.
+- ✅ Code check clean, 43 app tests pass on the Mac (pretend phone and pretend Windows computer). ✅ Android and Windows apps built on GitHub (2026-12-27), with the rupee-note model inside. ⬜ Not yet tried on a real device.
 - ✅ Look: the Apple-like glass look is approved and built into all screens (2026-12-27). Contrast of words on glass at least 7.4:1, measured on the drawn
   screens. The pieces do not flow from one screen to the next as on the preview page; the screens fade. ⬜ Time the glass on the Samsung M31.
 - ⬜ Tamil, Malayalam and Hindi sentences (`app/assets/speech/sentences.json`) need a check by people who speak them.
-- ⬜ Next: build it on GitHub (`.github/workflows/app.yml`), then tune the limits in `app/lib/look/aimer.dart` on the three phones.
+- ⬜ Next: install it on the Samsung M31 (files: GitHub → Actions → newest App run → Artifacts), then tune the limits in `app/lib/look/aimer.dart` on the three phones.
 - ⬜ Still missing: YOLO detector (aiming now follows the most detailed part of the picture), volume button, voice commands.
 - One Flutter codebase for Android (Samsung M31), iPhone (17 Pro, 12) and Windows.
 - Live camera, tiny detector + quality check, beep/vibration guidance, auto-capture.
