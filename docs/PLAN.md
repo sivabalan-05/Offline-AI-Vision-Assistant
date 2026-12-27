@@ -30,6 +30,7 @@ Result: all base models 18–24 % on 50 photos (23–33 % on the first 30); none
 - ✅ Synthetic images (no more real videos available): `ml/data/make_synthetic.py` → 300 bus boards (LED / painted / printed) + 300 Tamil/English signs on real lab backgrounds, with blur, low light, tilt, glare, finger. Labels exact. All 24 test-set keywords (routes, place names) held out — checked, 0 leaks.
 - ✅ PaddleOCR check of the 600 synthetic images: Tamil name near-correct on 90 % of bus boards and 99 % of signs, route number 93 %; LED boards hardest (80 %) → `results/place_match_analysis.md`.
 - ✅ Place-name correction: `ml/ocr/place_match.py` (test: `ml/tests/test_place_match.py`). Score >= 0.85 = sure, 0.80–0.85 = "maybe, please verify". Real test photos: 4/7 → 6/7 Tamil keywords, counting "maybe" (still 4/7 with sure only).
+- ✅ Look-alike towns (26 Dec): a missing town was announced as another one (Nellore as Vellore). Second list `data/town_names.csv` (1,246 towns, `ml/data/make_town_names.py`), near misses there are only a "maybe" → `results/place_match_analysis.md`, part 4.
 - ✅ Frame extractor for phone videos: `ml/data/extract_frames.py` (videos in `data/raw/videos/<mode>/` → sharp, non-duplicate frames in `data/train_pool/` + `frames.csv`; split train/val by video; max 20 frames/video, spread evenly; `data/train_pool/video_trims.csv` cuts unwanted parts, e.g. faces).
 - First video in: `scene/IMG_9754.MOV` (computer lab) → 20 frames (face close-ups after 23 s cut).
 - ✅ Frames cleaned (`ml/data/clean_frames.py`: 12 with faces blurred, 4 with an email screen dropped) and the 16 left are labelled (written and checked by AI, not by a person). Synthetic images re-made with the clean backgrounds.
@@ -45,9 +46,34 @@ Result: all base models 18–24 % on 50 photos (23–33 % on the first 30); none
 ## Phase 3 — Fine-tuning (Weeks 7–9) 🔄
 - 🔄 QLoRA on Kaggle, 256M first, then 500M on the same data. Written: `ml/train/finetune.py` (training), `ml/train/pack_kaggle.py`
   (makes `data/kaggle/vision-assist-train.zip`, no test photos inside), `ml/train/kaggle_finetune.ipynb`, `ml/tests/test_finetune.py`.
-  Checked on the Mac with 8 photos as plain LoRA; the 4-bit part needs an NVIDIA GPU, so it is first tested on Kaggle.
-- ⬜ Run the notebook on Kaggle, then the 50-photo test on the Mac. Private dataset `sivabala05/vision-assist-train` is uploaded (2026-12-25).
-  The run was refused: "Your account is too new to run notebooks". Retry with `kaggle kernels push -p data/kaggle/check --accelerator NvidiaTeslaT4`.
+  Checked on the Mac with 8 photos as plain LoRA; the 4-bit part needs an NVIDIA GPU, so it was tested on Kaggle.
+- ✅ Small check on Kaggle (2026-12-25, `data/kaggle/check/`, 16 photos): the whole notebook ran in 5 minutes. 4-bit works on the T4 and the
+  loss fell in all 3 rounds (2.50 → 2.47 → 2.46). The score stayed the same (7 of 16 notes), as expected after only 6 updates.
+- ✅ Full run of the 256M model on Kaggle (2026-12-25, 2 hours): private notebook `sivabala05/vision-assist-256m` (sent from `data/kaggle/full/`),
+  all 1263 photos. Validation: 64 → 142 right of 203 counted photos (31.5 % → 70.0 %), see `results/val_summary.md`. Weak points: it never says
+  "not sure", and it made up an expiry date on 8 of 13 strips without one. The loss values are missing from Kaggle's log: the next run must keep
+  `trainer_state.json` (the last notebook cell deletes it with the checkpoints).
+- ✅ 50-photo test of this model on the Mac (2026-12-25): 12 → 26 of 50 right (24 % → 52 %), notes 12 of 12, see `results/finetuned_summary.md`.
+  Medicine (3 of 15) and bus (1 of 7) did not improve. On real buses it reads the number plate, because our drawn pictures show only a big board.
+- 🔄 Fix bus: a detector that cuts out the board (YOLO26n, training on Kaggle). The tests below show that it is worth it for the bus; medicine does not need it.
+  First run (2026-12-26, `sivabala05/vision-assist-boards-yolo`, 258 training photos): both models trained, only the last cell (packing) stopped with an error.
+  Too weak for the app: on 62 new test photos it finds 8 of 48 boards with 11 wrong boxes (640 px), or 9 with 32 wrong boxes (960 px).
+  Reading 26 test photos with OCR, whole photo → board cut out by hand: places 7 right, 5 wrong → 14 right, 0 wrong; numbers 5 right, 14 wrong → 7 right, 4 wrong
+  (`results/bus_reading_whole.csv`, `results/bus_reading_marked.csv`).
+  ⬜ Next: train again with the longer photo list (384 training photos, 199 with a board). The notebook's ONNX check must use a photo where the model finds a board.
+  Other way: put the drawn boards on real bus photos with other numbers around.
+- ✅ 500M model on the same data (`sivabala05/vision-assist-train`, private), 2026-12-25, a bit over 2 hours: notebook
+  `sivabala05/vision-assist-500m`, sent from `data/kaggle/run500/`. Validation: 82 → 163 right of 203 (40.4 % → 80.3 %). That is better than the
+  256M model (142), mostly on medicine. Loss values and graph: `results/loss_ft_smolvlm2_500m.csv` and `.png`.
+- ✅ 50-photo test of the 500M model on the Mac (2026-12-25): 9 → 20 of 50 right (18 % → 40 %). That is worse than the 256M model (26, 52 %):
+  its gain on the drawn validation photos does not hold on real ones. ✅ Decided (Sivabalan, 2026-12-27): the 256M model on all phones.
+- ✅ Test "cut out the board or label first, then read it" (2026-12-25; 256M model, 7 bus and 15 medicine test photos, parts marked and turned by
+  hand): 4 → 9 of 22 right. Route number 2 → 5 of 6, medicine name 4 → 8 of 13. But wrong expiry dates 4 → 6. Table: `results/finetuned_summary.md`.
+- ✅ Read the same photos with OCR (2026-12-25): expiry dates 4 right and 0 wrong (model 4 and 6), medicine name in the text on 12 of 13 strips
+  (model 8), bus places 3 of 5 (model 1). Suggested: medicine from OCR on the whole photo, bus from the model and OCR on the cut-out board.
+- ✅ List of medicine names (2026-12-26): `ml/ocr/medicine_match.py` picks the name out of the OCR text, with 1,651 ingredients and 179,907 brands from
+  an open list. 115 new photos: 62 right, 1 wrong, 38 without a name, 14 correctly nothing. The date rule on 7 new photos: 4 right, 0 wrong.
+  Not in the app yet (needs OCR on the phone first). Table and limits: `results/finetuned_summary.md`.
 - Evaluate: base vs fine-tuned vs base-paper model, per mode.
 - Export: merge LoRA → 4-bit GGUF (llama.cpp) for phones.
 - ✅ Small fast classifier for currency: `ml/train/currency_classifier.py` (MobileNetV3-Small, 7 values + "none"). Trained on our two public
@@ -56,16 +82,25 @@ Result: all base models 18–24 % on 50 photos (23–33 % on the first 30); none
   0 wrong; 0 false alarms on 53 photos without a note. About 0.01 s on the Mac CPU → `results/currency_classifier.csv`.
 - ✅ Phone version: `ml/train/export_currency.py` → `models/currency_mobilenet.onnx`, same answers as the original. ⬜ Time it on the phones.
 
-## Phase 4 — Flutter app, core (Weeks 10–13) ⬜
-- One Flutter codebase for Android (Samsung M31) and iPhone (17 Pro, 12).
+## Phase 4 — Flutter app, core (Weeks 10–13) 🔄
+- 🔄 First version written (2026-12-25), see `app/README.md`: home, voice choice, settings, camera guidance by voice and vibration,
+  rupee-note answer, tablet times with daily reminders. The other four modes say "Not ready yet". Photo preparation
+  gives the same answer as Python on 12 of 12 test notes.
+- ✅ English only on the screen; the voice speaks Tamil, English, Malayalam or Hindi. ✅ Code for Windows next to Android and iPhone.
+- ✅ Code check clean, 43 app tests pass on the Mac (pretend phone and pretend Windows computer). ⬜ Not yet built or tried on a real device.
+- 🔄 Look: the Apple-like glass look of the preview page is approved (Sivabalan, 2026-12-27). It still has to be built in the app, which has the first look ("Paving").
+- ⬜ Tamil, Malayalam and Hindi sentences (`app/assets/speech/sentences.json`) need a check by people who speak them.
+- ⬜ Next: build it on GitHub (`.github/workflows/app.yml`), then tune the limits in `app/lib/look/aimer.dart` on the three phones.
+- ⬜ Still missing: YOLO detector (aiming now follows the most detailed part of the picture), volume button, voice commands.
+- One Flutter codebase for Android (Samsung M31), iPhone (17 Pro, 12) and Windows.
 - Live camera, tiny detector + quality check, beep/vibration guidance, auto-capture.
-- Mode router, on-device VLM (llama.cpp), confidence/safety check, Tamil/English TTS.
+- Mode router, on-device VLM (llama.cpp), confidence/safety check, TTS in four languages.
 - Triggers: voice, double-tap, volume button; TalkBack/VoiceOver support.
-- Device-tier check: smaller VLM on weaker phones.
+- Device-tier check: the same 256M VLM everywhere, less work on weaker phones (e.g. frosted glass instead of the shader).
 
 ## Phase 5 — New modules (Weeks 14–16) ⬜
 - **Obstacle & hazard alert:** detector + Depth Anything V2 (Small) → distance warnings, priority, no repeats.
-- **Medicine reminder & verification:** voice scheduling, notifications, scan-and-match, expiry check, dose log.
+- **Medicine reminder & verification** (daily reminders and dose marks are written, scanning is not): voice scheduling, notifications, scan-and-match, expiry check, dose log.
 
 ## Phase 6 — Evaluation, report, demo (Weeks 17–20) ⬜
 - Accuracy per mode, latency per device, accuracy vs distance, hazard warning range.
@@ -77,12 +112,15 @@ Result: all base models 18–24 % on 50 photos (23–33 % on the first 30); none
 |---|---|---|
 | Base model | SmolVLM2 family (256M / 500M) | Small enough for phones; same family as base paper |
 | Fine-tuning | QLoRA | Trains on free GPUs; standard, citable method |
-| App framework | Flutter | One codebase for Android + iPhone |
-| On-device VLM runtime | llama.cpp (GGUF) | Runs on both Android and iOS |
+| App framework | Flutter | One codebase for Android, iPhone and Windows |
+| On-device VLM runtime | llama.cpp (GGUF) | Runs on Android, iOS and Windows |
 | Detector / depth | YOLO26n + Depth Anything V2 Small via LiteRT/ONNX/Core ML | Fast, runs on phone GPU/NPU. YOLO26n is about 2.4M parameters and needs no NMS step; it finds objects, it does not read text or describe scenes. Licence AGPL-3.0: keep our code open |
-| Voice | Phone's built-in TTS (Tamil + English) | Offline, no extra model |
+| Screen text | English only (2026-12-25) | Blind users listen; only the voice needs their language |
+| Voice | Device's own TTS in Tamil, English, Malayalam, Hindi; else our own clips (Tamil, Malayalam) | Offline. Many Windows computers and some phones have no Tamil voice, and Windows has none for Malayalam |
 | Tamil reading | Offline Tamil OCR (PaddleOCR PP-OCRv5 mobile), not the VLM | SmolVLM2 tokenizer has no Tamil (~2 tokens/char); 0 Tamil words read in baseline |
 | Fine-tuning order | 256M first, then 500M | 256M as accurate as 500M at base and ~30 % faster; device choice made after fine-tuning |
+| VLM on the phones (2026-12-27) | Fine-tuned 256M on all phones | 26 of 50 real photos right, the fine-tuned 500M only 20 |
+| Look of the app (2026-12-27) | Glass over a quiet sea, Apple-like | Chosen by Sivabalan from the preview page |
 | Medicine expiry/strength | Speak only if OCR confirms | Every base model invented expiry dates |
 | Tamil OCR correction | Fuzzy-match OCR words to a place-name / bus-stop list | PaddleOCR misses were 1–2 letters off (e.g. தாமிபர்ம் → தாம்பரம்) |
 | Test-set source (Phase 1) | 40 Wikimedia Commons photos + 10 own iPhone medicine strips | Start without waiting for photos; open licences recorded |

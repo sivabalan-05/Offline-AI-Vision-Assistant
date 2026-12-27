@@ -5,7 +5,8 @@ Context for Codex when working in this repository.
 ## Project
 **Offline AI Vision Assistant for Visually Impaired People Using a Fine-Tuned Vision-Language Model.**
 B.Tech IT final-year project (Sivabalan D, Manakula Vinayagar Institute of Technology, 2026–27).
-A Flutter app (Android + iPhone) that helps blind users in India, fully offline, answering in Tamil/English.
+A Flutter app (Android, iPhone, Windows) that helps blind users in India, fully offline. The screen is English only;
+the voice speaks Tamil and English (must have), Malayalam and Hindi.
 
 Modes: currency · bus route · medicine label · text (Tamil/English) · scene description
 Extra modules: obstacle & hazard alert (depth estimation) · medicine reminder & verification.
@@ -19,12 +20,12 @@ confidence check, hazard alerts, medicine reminders.
 ## Architecture decisions
 | Area | Choice |
 |---|---|
-| VLM | SmolVLM2 family (256M for weak phones, 500M main) |
-| Fine-tuning | QLoRA (PEFT) on Kaggle free GPU; MLX LoRA on the Mac as an option |
+| VLM | SmolVLM2-256M, fine-tuned, on all phones (decided 2026-12-27: 26 of 50 real photos right, the 500M only 20) |
+| Fine-tuning | QLoRA (PEFT) on Kaggle free GPU only; never train on the Mac |
 | Phone runtime for VLM | llama.cpp (GGUF, 4-bit) — works on Android and iOS |
 | Detector / depth | YOLO26n (nano) + Depth Anything V2 Small via LiteRT / ONNX Runtime / Core ML |
-| App | Flutter (one codebase, Android + iOS) |
-| Voice | Phone's built-in TTS (Tamil + English), offline |
+| App | Flutter (one codebase: Android, iOS, Windows). No Tamil letters on the screen |
+| Voice | Device's own TTS, else our recorded clips (Tamil, Malayalam); offline. Texts: `app/lib/words.dart`, speech: `app/assets/speech/` |
 | Reminders | Local notifications + SQLite |
 
 ## Hardware
@@ -50,7 +51,8 @@ Commons + 10 own iPhone medicine strips (`data/test_set/sources.csv`; photos not
 medicine expiry only if OCR confirms). Waiting on Sivabalan: check the 10 strip labels. Do not ask for more photos: use open-licence web photos or generate them.
 Phase 2 started: Tamil OCR test done (`results/ocr_tamil_analysis.md`): PaddleOCR PP-OCRv5 mobile chosen
 (4/7 Tamil keywords exact vs 1/7 Tesseract); near misses to be fixed with a place-name list.
-Phase 2 data is ready. Phase 3 started: QLoRA code in `ml/train/`; next is running the Kaggle notebook.
+Phase 2 data is ready. Phase 3: both models are fine-tuned on Kaggle, the 256M is chosen; the bus board detector needs a second training.
+Phase 4: first app version in `app/`; the glass look is approved (2026-12-27).
 
 ## Working rules
 - Run `python ml/tests/test_pipeline.py` after changing anything in `ml/baseline/`.

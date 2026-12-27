@@ -61,7 +61,7 @@ Report experiment: accuracy vs distance, with and without crop, day vs night.
   suppress repeated warnings for the same object.
 
 **H. Medicine reminder & verification**
-- Schedule set by voice (user or family). Reminder announced in Tamil/English at the time.
+- Schedule set by voice (user or family). Reminder announced at the time (now an English notification; speaking it aloud is still open).
 - User scans the strip → read name, strength, expiry → compare with schedule →
   "correct tablet" / "different medicine" / "expired". Log each dose. All local (SQLite), offline.
 
@@ -71,7 +71,7 @@ Report experiment: accuracy vs distance, with and without crop, day vs night.
 | iPhone 17 Pro | High | Main demo phone; full VLM fast |
 | iPhone 12 | Older (4 GB) | VLM works, slower |
 | Samsung Galaxy M31 | Budget Android (Exynos 9611) | Weaker than the base paper's A55; rely on fast paths, use 256M VLM |
-- App checks device capability and picks the 256M or 500M VLM.
+- The fine-tuned 256M VLM runs on all phones (2026-12-27). The 500M was worse on the 50 real photos (20 right, the 256M 26).
 - Results table per device vs base paper's ~27 s is a key result for the report.
 
 ## 7. Safety rules
@@ -82,7 +82,10 @@ Report experiment: accuracy vs distance, with and without crop, day vs night.
 - Everything on-device; images never leave the phone (except the optional, consented cloud fallback).
 
 ## 8. Platform
-- Flutter app, one codebase for Android + iOS.
-- VLM on phone: llama.cpp (GGUF 4-bit). Detector/depth: LiteRT / ONNX Runtime (Android GPU), Core ML (iPhone).
-- TTS: phone's built-in engine (Google TTS Tamil voice on Android, Apple voices on iOS); verify Tamil voice on each device.
+- Flutter app, one codebase for Android, iOS and Windows.
+- VLM on phone: llama.cpp (GGUF 4-bit). Detector/depth: LiteRT / ONNX Runtime (Android GPU, Windows), Core ML (iPhone).
+- The screen is English only. The voice speaks Tamil, English, Malayalam or Hindi: first the device's own voice, else our
+  recorded clips (Tamil, Malayalam), else English. Verify the Tamil voice on each device.
+- On a computer the camera stands still, so the user moves the note: "up" and "down" change places. It cannot vibrate, so it
+  plays one low tone for each raised line of a note. Windows cannot repeat a reminder, so 14 days are set each time the app opens.
 - iPhone install via Xcode + free Apple ID; Android via APK sideload.

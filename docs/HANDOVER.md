@@ -1,4 +1,4 @@
-# Handover — Vision Assist (2026-12-24)
+# Handover — Vision Assist (2026-12-27)
 
 For the next session or model taking over. First read `CLAUDE.md` (project context and rules), then `docs/PLAN.md`
 (task status) and `docs/DESIGN_NOTES.md` (why the design is the way it is).
@@ -18,12 +18,9 @@ For the next session or model taking over. First read `CLAUDE.md` (project conte
     - All test-set keywords are held out, with 0 leaks checked.
     - Tamil drawing needs `libraqm`.
 
-## Not committed yet
-Modified: `.gitignore` (ignores `data/train_pool/images/` and `data/synthetic/images/`), `docs/PLAN.md`, `docs/SETUP_MAC.md` (section 8).
-New: `AGENTS.md` (the same context for Codex), `data/place_names.csv`, `data/synthetic/labels.csv`, `data/train_pool/frames.csv`,
-`data/train_pool/*.csv`, `data/public/labels_*.csv`, `data/splits/*.csv`, `ml/data/*.py`, `ml/ocr/real_words_test.py`, `results/ocr_real_words.csv`, `ml/ocr/place_match.py`, `ml/ocr/eval_place_match.py`,
-`ml/tests/test_place_match.py`, `results/place_match_analysis.md`, `docs/HANDOVER.md`. Also modified: `CLAUDE.md`. The images themselves are ignored by git on purpose.
-Suggested commit: "Phase 2: place-name list, video frame extractor, synthetic bus/sign images".
+## In git
+Everything up to 2026-12-27 is committed. Models, photos and the Kaggle packs are ignored by git on purpose.
+The first look of the app ("Paving") is kept in that commit.
 
 ## Next steps (in order)
 1. ✅ Done: synthetic OCR check (`results/place_match_analysis.md`).
@@ -34,17 +31,30 @@ Suggested commit: "Phase 2: place-name list, video frame extractor, synthetic bu
 5. ✅ Synthetic medicine strips (300) with `ml/data/make_medicine.py`; labels in `data/synthetic/labels_medicine.csv`. The 10 real strip photos are test only; their medicines are not used in the synthetic strips.
    ✅ 20 generated test images in `data/test_generated/` (`ml/data/make_test_generated.py`). Report them separately from the real test photos.
 6. ✅ First split done: `ml/data/make_split.py` → `data/splits/train.csv` (2956 rows: 1263 VLM, 1693 OCR) and `val.csv` (454: 246 VLM, 208 OCR). VLM answers are English only. 
-7. 🔄 Phase 3 code written: `ml/train/` (see PLAN). The private Kaggle dataset is uploaded and the
-   Mac is logged in to Kaggle, but the account is too new to run notebooks. **Next:** retry the 16-photo check (command in PLAN), then the full run. Then unzip the result into `models/`
-   and run `run_baseline.py` + `score.py` on `data/test_set/labels.csv`.
+7. 🔄 Phase 3 code written: `ml/train/` (see PLAN). The private Kaggle dataset is uploaded, the
+   Mac is logged in to Kaggle, and the 16-photo check passed there (2026-12-25). The full 256M run is done too: validation 31.5 % → 70.0 %
+   (`results/val_summary.md`), 50-photo test 24 % → 52 % (`results/finetuned_summary.md`), model in `models/ft_smolvlm2_256m/merged`.
+   The 500M run is done as well: validation 40.4 % → 80.3 %, but only 40 % on the 50 real photos. So the 256M model is used on all phones (decided 2026-12-27).
+   Cutting out the board or label first (marked by hand) helps on real photos: 4 → 9 of 22 right, but it also gives more wrong expiry dates.
+   OCR read the same photos: expiry dates 4 right and 0 wrong, and the medicine name on 12 of 13 strips, both better than the model.
+   ✅ Medicine names (2026-12-26): `ml/ocr/medicine_match.py` picks the name out of the OCR text, with lists from `ml/data/make_medicine_names.py`.
+   On 115 new photos: 62 right, 1 wrong, 38 without a name (`python ml/ocr/eval_medicine_match.py`). A date should need an OCR score of 0.9.
+   🔄 Bus board detector: the first Kaggle run (2026-12-26) finds only 8 of 48 boards on the test photos. **Next:** upload the longer photo list and train again
+   (see PLAN; the upload still needs Sivabalan's yes).
+
+8. 🔄 Phase 4 started: first version of the app in `app/` (read `app/README.md`). The screen is English only, the voice speaks four
+   languages, and there is code for Android, iPhone and Windows. 43 tests pass, but it was never built or run on a real device.
+   **Next:** the glass look is approved (2026-12-27); build it in `app/lib/design/` and the screens. Then build on GitHub (pushing needs their yes; the model file is not in git, see `app/README.md`).
 
 ## Waiting on Sivabalan
-- Kaggle account must be old enough (and phone-verified) to run notebooks.
+- Yes or no: take medicine names and dates from OCR, and upload the new bus photos to the private Kaggle dataset for the second training.
 - Check the 10 strip labels in `data/test_set/labels.csv` against the real strips (Chymury expiry year is unclear in the photo).
 - Do not ask for more photos (they cannot take any). Use open-licence web photos or generated images.
 
 ## Rules to keep
+- **Never train a model on the Mac**, not even a small one: it overloaded it (2026-12-25). Kaggle only. Ask before other heavy jobs there.
 - After changing `ml/baseline/`, run `python ml/tests/test_pipeline.py`. It must print ALL CHECKS PASSED.
+  After changing the medicine matcher or its lists: `python ml/tests/test_medicine_match.py`.
 - Never train on `data/test_set/`.
 - Models, raw photos and GGUF files stay out of git.
 - Keep code simple and explainable for the viva.

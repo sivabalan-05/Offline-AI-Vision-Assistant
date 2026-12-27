@@ -3,7 +3,7 @@
 **Offline AI Vision Assistant for Visually Impaired People Using a Fine-Tuned Vision-Language Model**
 B.Tech IT final-year project, Manakula Vinayagar Institute of Technology (2026–27)
 
-A phone app (Android + iPhone) that helps blind and low-vision users in India:
+An app (Android, iPhone, Windows) that helps blind and low-vision users in India:
 
 | Mode | What it does |
 |---|---|
@@ -15,13 +15,13 @@ A phone app (Android + iPhone) that helps blind and low-vision users in India:
 | Obstacle & hazard alert | Warns about obstacles with distance while walking |
 | Medicine reminder | Reminds on schedule and verifies the scanned strip |
 
-Everything runs **offline on the phone**. Answers are spoken in **Tamil or English**.
+Everything runs **offline on the device**. The screen is in English; answers are spoken in **Tamil, English, Malayalam or Hindi**.
 
 ## How it works (two-stage pipeline)
 
 ```
 Live camera ─► tiny detector + quality check ─► beep/vibration guidance ─► auto-capture
-            ─► mode router ─► fast classifier / fine-tuned VLM ─► confidence check ─► Tamil/English voice
+            ─► mode router ─► fast classifier / fine-tuned VLM ─► confidence check ─► spoken answer
 ```
 
 The VLM is a compact model (SmolVLM2 family) fine-tuned with **QLoRA** on an Indian-context dataset,
