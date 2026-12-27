@@ -1,2 +1,1 @@
-The model files go here. They are not in git; see "Build" in app/README.md.
-This text keeps the folder in git, because the app does not build without the folder.
+The app reads its models from this folder. Only the small rupee-note model is in git; see "Build" in app/README.md.

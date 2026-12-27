@@ -61,4 +61,7 @@ computer-made for this app. The first look ("Paving") is in git, commit `6d20ae2
 With Flutter installed: `python3 tool/setup_platforms.py` makes the Android, iPhone and Windows folders, then `flutter run`.
 A Windows computer also needs Visual Studio with "Desktop development with C++", and NuGet (`winget install Microsoft.NuGet`).
 
-The model file is not in git. Copy it from `models/currency_mobilenet.onnx` to `assets/models/`. Without it the app says "Money reader is missing".
+The rupee-note model `assets/models/currency_mobilenet.onnx` (6 MB) is in git, so that the builds have it. It is the only model there; all others stay
+out of git. After a new training, copy it again from `models/` and add it with `git add -f`. Without it the app says "Money reader is missing".
+It was trained on photos from two open sets, both CC BY 4.0, which must be named in the report: "Indian Currency Dataset", Mendeley Data 8ckhkssyn3,
+and "Indian Currency Dataset", doi 10.17632/48ympv8jjf.1.

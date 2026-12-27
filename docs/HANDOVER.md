@@ -20,6 +20,7 @@ For the next session or model taking over. First read `CLAUDE.md` (project conte
 
 ## In git
 Everything up to 2026-12-27 is committed. Models, photos and the Kaggle packs are ignored by git on purpose.
+One exception (Sivabalan, 2026-12-27): the small rupee-note model in `app/assets/models/`, so that the GitHub builds can read money.
 The first look of the app ("Paving") is kept in commit `6d20ae2`.
 
 ## Next steps (in order)
@@ -45,7 +46,7 @@ The first look of the app ("Paving") is kept in commit `6d20ae2`.
 
 8. 🔄 Phase 4 started: first version of the app in `app/` (read `app/README.md`). The screen is English only, the voice speaks four
    languages, and there is code for Android, iPhone and Windows. 43 tests pass, but it was never built or run on a real device.
-   The glass look is built in (2026-12-27, `app/lib/design/`, `app/shaders/`). **Next:** build it on GitHub (Sivabalan said yes on 2026-12-27, but the GitHub login needs the `workflow` right first: `gh auth refresh -h github.com -s workflow`; the model file is not in git, see `app/README.md`).
+   The glass look is built in (2026-12-27, `app/lib/design/`, `app/shaders/`). **Next:** build it on GitHub (the branch is pushed since 2026-12-27; every push that changes `app/` starts the builds).
 
 ## Waiting on Sivabalan
 - Yes or no: take medicine names and dates from OCR.
@@ -57,7 +58,7 @@ The first look of the app ("Paving") is kept in commit `6d20ae2`.
 - After changing `ml/baseline/`, run `python ml/tests/test_pipeline.py`. It must print ALL CHECKS PASSED.
   After changing the medicine matcher or its lists: `python ml/tests/test_medicine_match.py`.
 - Never train on `data/test_set/`.
-- Models, raw photos and GGUF files stay out of git.
+- Models, raw photos and GGUF files stay out of git (one exception: the rupee-note model of the app).
 - Keep code simple and explainable for the viva.
 - Update `docs/PLAN.md` when a task is finished.
 - Python env: `conda activate vision-assist` (Python 3.11).
