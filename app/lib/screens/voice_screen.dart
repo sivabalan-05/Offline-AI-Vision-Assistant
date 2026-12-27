@@ -2,10 +2,11 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../app_model.dart';
+import '../design/buttons.dart';
 import '../design/palette.dart';
 import '../design/pressable.dart';
-import '../design/slab.dart';
-import '../design/type.dart';
+import '../design/sea.dart';
+import '../design/signs.dart';
 import '../device/device.dart';
 import '../device/voice.dart';
 import '../speech.dart';
@@ -47,25 +48,32 @@ class _VoiceScreenState extends State<VoiceScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final grounds = Grounds.of(context);
-    Widget corner(Lang lang) {
-      final name = onComputer ? '${lang.index + 1}  ${lang.label}' : lang.label;
-      return Expanded(
-        child: Slab(
-          // Two and two alike, like the fields of a chess board.
-          ground: lang == Lang.tamil || lang == Lang.hindi ? grounds.other : grounds.main,
-          lines: [Line(lang.label)],
-          onTap: () => _app.chooseLang(lang),
-          builder: (context, g) => Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 20),
-            child: Center(child: SizedBox(height: 96, child: FillWord(name, color: g.ink, maxSize: 64))),
+    Widget corner(Lang lang) => Expanded(
+          child: GlassButton(
+            radius: 44,
+            lines: [Line(lang.label)],
+            onTap: () => _app.chooseLang(lang),
+            child: Center(
+              child: Padding(
+                padding: const EdgeInsets.all(14),
+                child: Shrink(
+                  alignment: Alignment.center,
+                  child: Column(mainAxisSize: MainAxisSize.min, children: [
+                    const SignIcon(Sign.voice, size: 46),
+                    const SizedBox(height: 14),
+                    Text(onComputer ? '${lang.index + 1}  ${lang.label}' : lang.label,
+                        style: letters(28, weight: FontWeight.w700)),
+                  ]),
+                ),
+              ),
+            ),
           ),
-        ),
-      );
-    }
+        );
 
-    Widget row(List<Lang> two) =>
-        Expanded(child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: two.map(corner).toList()));
+    Widget row(Lang left, Lang right) => Expanded(
+          child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch, children: [corner(left), const SizedBox(width: 12), corner(right)]),
+        );
 
     return CallbackShortcuts(
       bindings: {
@@ -74,20 +82,21 @@ class _VoiceScreenState extends State<VoiceScreen> {
       },
       child: Focus(
         autofocus: true,
-        child: Scaffold(
-          body: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-            SafeArea(
-              bottom: false,
-              child: Padding(
-                padding: const EdgeInsets.fromLTRB(24, 16, 24, 16),
+        child: SeaScreen(
+          child: SafeArea(
+            minimum: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+              Padding(
+                padding: const EdgeInsets.fromLTRB(8, 18, 8, 18),
                 child: Spoken(const [Line(Words.chooseVoice)],
                     title: true,
-                    child: Text(Words.chooseVoice, style: anek(34, weight: 700, color: grounds.main.ink, height: 1.1))),
+                    child: Text(Words.chooseVoice, style: letters(38, weight: FontWeight.w700, color: Skin.of(context).ink))),
               ),
-            ),
-            row(const [Lang.tamil, Lang.english]),
-            row(const [Lang.malayalam, Lang.hindi]),
-          ]),
+              row(Lang.tamil, Lang.english),
+              const SizedBox(height: 12),
+              row(Lang.malayalam, Lang.hindi),
+            ]),
+          ),
         ),
       ),
     );

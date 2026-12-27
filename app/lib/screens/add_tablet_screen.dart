@@ -3,16 +3,18 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 
 import '../app_model.dart';
+import '../design/buttons.dart';
+import '../design/glass.dart';
 import '../design/palette.dart';
-import '../design/slab.dart';
-import '../design/type.dart';
+import '../design/signs.dart';
 import '../device/device.dart';
 import '../speech.dart';
 import '../words.dart';
 import 'page_frame.dart';
+import 'rows.dart';
 
 /// Doctors here write tablets as "1-0-1": morning yes, noon no, night yes.
-/// This screen is that same line, with one large part for each.
+/// This screen has one switch for each of the three.
 class AddTabletScreen extends StatefulWidget {
   const AddTabletScreen({super.key});
 
@@ -73,90 +75,100 @@ class _AddTabletScreenState extends State<AddTabletScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final ink = Grounds.of(context).main.ink;
+    final ink = Skin.of(context).ink;
     final savedAlready = _problem == Words.savedNoReminder;
-    final line = BorderSide(color: ink, width: 3);
     return PageFrame(
       title: const Line(Words.addTablet),
-      action: savedAlready ? null : Words.save,
-      onAction: savedAlready ? null : _save,
+      action: savedAlready ? null : LongButton(Words.save, sign: Sign.check, kind: GlassKind.lit, onTap: _save),
       last: Words.tabletTimes,
+      lastSign: Sign.left,
       children: [
-        Padding(
-          padding: const EdgeInsets.fromLTRB(24, 0, 24, 24),
-          child: TextField(
-            controller: _name,
-            style: anek(32, weight: 600, color: ink),
-            cursorWidth: 4,
-            textCapitalization: TextCapitalization.words,
-            decoration: InputDecoration(
-              labelText: Words.tabletName,
-              labelStyle: anek(26, color: ink),
-              floatingLabelStyle: anek(24, color: ink),
-              enabledBorder: UnderlineInputBorder(borderSide: line),
-              focusedBorder: UnderlineInputBorder(borderSide: BorderSide(color: ink, width: 6)),
+        Glass(
+          radius: 36,
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(24, 10, 24, 12),
+            child: TextField(
+              controller: _name,
+              style: letters(26, color: ink),
+              cursorWidth: 4,
+              textCapitalization: TextCapitalization.words,
+              decoration: InputDecoration(
+                labelText: Words.tabletName,
+                labelStyle: letters(24, weight: FontWeight.w500, color: ink),
+                floatingLabelStyle: letters(22, weight: FontWeight.w500, color: ink),
+                enabledBorder: InputBorder.none,
+                focusedBorder: UnderlineInputBorder(borderSide: BorderSide(color: ink, width: 4)),
+              ),
             ),
           ),
         ),
-        for (var i = 0; i < 3; i++) _part(i),
-        if (_problem != null)
-          Padding(
-            padding: const EdgeInsets.fromLTRB(24, 20, 24, 0),
-            child: HelpText(Line(_problem!), size: 26, weight: 650),
-          ),
+        if (_problem != null) PlainText(_problem!, size: 24),
+        const SizedBox(height: 14),
+        GlassRows(rows: [for (var i = 0; i < 3; i++) _part(i)]),
       ],
     );
   }
 
   Widget _part(int i) {
     final part = Words.dayParts[i], time = Words.clock(_times[i]);
-    final grounds = Grounds.of(context);
-    final ground = _on[i] ? grounds.other : grounds.main;
-    final ink = grounds.main.ink;
-    return DecoratedBox(
-      decoration: BoxDecoration(border: Border(top: BorderSide(color: ink, width: 3))),
-      child: Padding(
-        padding: const EdgeInsets.only(top: 3),
-        child: IntrinsicHeight(
-          child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-            Expanded(
-              flex: 3,
-              child: Slab(
-                ground: ground,
-                lines: [Line(part)],
-                selected: _on[i],
-                onTap: () => _turn(i),
-                builder: (context, g) => Padding(
-                  padding: const EdgeInsets.fromLTRB(24, 10, 8, 10),
-                  child: Row(children: [
-                    SizedBox(width: 48, child: Text(_on[i] ? '1' : '0', style: anek(60, weight: 800, color: g.ink, height: 1.1))),
-                    Expanded(child: _shrink(Text(part, style: anek(30, weight: 600, color: g.ink, height: 1.15)))),
-                  ]),
-                ),
-              ),
-            ),
-            Expanded(
-              flex: 2,
-              child: Slab(
-                ground: ground,
-                lines: [const Line(Words.changeTime), Line(time)],
-                onTap: () => _changeTime(i),
-                builder: (context, g) => Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 16),
-                  child: _shrink(Text(
-                    time,
-                    style: anek(26, weight: 600, color: g.ink)
-                        .copyWith(decoration: TextDecoration.underline, decorationColor: g.ink, decorationThickness: 2),
-                  )),
-                ),
-              ),
-            ),
+    return Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      Expanded(
+        flex: 3,
+        child: RowPart(
+          lines: [Line(part)],
+          selected: _on[i],
+          onTap: () => _turn(i),
+          child: Row(children: [
+            _Switch(on: _on[i]),
+            const SizedBox(width: 16),
+            Expanded(child: Shrink(child: Text(part, style: letters(27, weight: FontWeight.w700)))),
           ]),
         ),
       ),
+      Expanded(
+        flex: 2,
+        child: RowPart(
+          lines: [const Line(Words.changeTime), Line(time)],
+          onTap: () => _changeTime(i),
+          child: Container(
+            alignment: Alignment.centerRight,
+            padding: const EdgeInsets.fromLTRB(12, 0, 20, 0),
+            child: Shrink(
+              child: Text(time, style: letters(22).copyWith(decoration: TextDecoration.underline, decorationThickness: 2)),
+            ),
+          ),
+        ),
+      ),
+    ]);
+  }
+}
+
+class _Switch extends StatelessWidget {
+  const _Switch({required this.on});
+
+  final bool on;
+
+  @override
+  Widget build(BuildContext context) {
+    final skin = Skin.of(context);
+    final time = MediaQuery.disableAnimationsOf(context) ? Duration.zero : const Duration(milliseconds: 200);
+    return AnimatedContainer(
+      duration: time,
+      width: 66,
+      height: 40,
+      padding: const EdgeInsets.all(4),
+      decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(20),
+          color: on ? skin.ink : skin.ink.withValues(alpha: 0),
+          border: Border.all(color: skin.ink, width: 3)),
+      child: AnimatedAlign(
+        duration: time,
+        curve: Curves.easeOut,
+        alignment: on ? Alignment.centerRight : Alignment.centerLeft,
+        child: SizedBox.square(
+            dimension: 26,
+            child: DecoratedBox(decoration: BoxDecoration(shape: BoxShape.circle, color: on ? skin.paper : skin.ink))),
+      ),
     );
   }
-
-  /// With very large letters a word gets smaller instead of breaking in the middle.
-  static Widget _shrink(Widget text) => FittedBox(fit: BoxFit.scaleDown, alignment: Alignment.centerLeft, child: text);
 }

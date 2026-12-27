@@ -61,11 +61,12 @@ void main() {
     expect(find.byType(HomeScreen), findsOneWidget);
   });
 
-  testWidgets('the answer is spoken, and spoken again on touch, with one push for each raised line', (tester) async {
+  testWidgets('the answer is spoken, and spoken again on touch, with one push and one dot for each raised line', (tester) async {
     final app = await fakeApp();
     await show(tester, app, AnswerScreen(value: 500, again: (_) {}));
     expect(app.felt.firm, 5);
-    expect(find.byType(AnswerScreen), paintsExactlyCountTimes(#drawLine, 10)); // five on each edge
+    final dots = find.byWidgetPredicate((w) => w is CustomPaint && w.painter is EdgeDots);
+    expect(dots, paintsExactlyCountTimes(#drawCircle, 5));
     await tester.tap(find.bySemanticsLabel('500 rupees'));
     await tester.pump(const Duration(seconds: 3));
     expect(app.said, ['500 rupees', '500 rupees']);

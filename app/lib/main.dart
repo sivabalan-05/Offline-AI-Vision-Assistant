@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'app_model.dart';
 import 'design/palette.dart';
+import 'design/sea.dart';
 import 'device/device.dart';
 import 'device/pulse.dart';
 import 'device/reminders.dart';
@@ -31,6 +32,7 @@ Future<void> main() async {
     money: OnnxMoneyReader(),
   );
   await model.load();
+  await Sea.load();
   runApp(VisionAssist(model: model));
   if (model.lang != null && !readerOn) unawaited(model.say(Words.home)); // so a blind user knows that the app is open
 }
@@ -50,7 +52,7 @@ class VisionAssist extends StatelessWidget {
         model: model,
         child: Builder(builder: (context) {
           final dark = App.of(context).dark ?? MediaQuery.platformBrightnessOf(context) == Brightness.dark;
-          return Grounds(
+          return Skin(
             dark: dark,
             child: MaterialApp(
               title: 'Vision Assist',

@@ -6,6 +6,7 @@ import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../app_model.dart';
+import '../design/signs.dart';
 import '../device/device.dart';
 import '../screens/answer_screen.dart';
 import '../screens/message_screen.dart';
@@ -94,7 +95,7 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
       await camera.startImageStream(_onFrame);
     } catch (e) {
       debugPrint('Camera not opened: $e');
-      _replace(const MessageScreen(title: Words.noCamera, help: Line(Words.noCameraHelp)));
+      _replace(const MessageScreen(title: Words.noCamera, help: Line(Words.noCameraHelp), sign: Sign.camera));
     } finally {
       _starting = false;
     }
@@ -161,21 +162,24 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
     unawaited(_app.pulse.go());
     unawaited(_app.say(Words.reading));
     File? photo;
+    Uint8List? picture; // shown behind the answer, only from memory
     try {
       if (camera.value.isStreamingImages) await camera.stopImageStream();
       photo = File((await camera.takePicture()).path);
       final value = await _app.money.read(photo);
-      _replace(value == null ? _notSure : AnswerScreen(value: value, again: _again));
+      picture = photo.readAsBytesSync();
+      _replace(value == null ? _notSure(picture) : AnswerScreen(value: value, photo: picture, again: _again));
     } catch (e) {
       debugPrint('Photo not read: $e');
-      _replace(_notSure);
+      _replace(_notSure(picture));
     } finally {
-      // The photo is private: it is deleted as soon as it has been read.
+      // The photo is private: the file is deleted as soon as it has been read.
       if (photo != null && photo.existsSync()) photo.deleteSync();
     }
   }
 
-  static const _notSure = MessageScreen(title: Words.notSure, help: Line(Words.notSureHelp), again: _again);
+  static MessageScreen _notSure(Uint8List? photo) =>
+      MessageScreen(title: Words.notSure, help: const Line(Words.notSureHelp), photo: photo, again: _again);
 
   static void _again(BuildContext context) =>
       Navigator.of(context).pushReplacement(MaterialPageRoute<void>(builder: (_) => const LookScreen()));

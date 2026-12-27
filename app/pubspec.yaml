@@ -35,8 +35,7 @@ flutter:
     - assets/speech/
     - assets/speech/ta/
     - assets/speech/ml/
-    - assets/fonts/OFL.txt
-  fonts:
-    - family: Anek
-      fonts:
-        - asset: assets/fonts/AnekTamil.ttf
+    - assets/sea/
+    - assets/icons_LICENSE.txt
+  shaders:
+    - shaders/glass.frag

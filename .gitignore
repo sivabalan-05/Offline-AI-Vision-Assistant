@@ -37,6 +37,7 @@ data/test_generated/images/
 # Flutter (Phase 4)
 app/build/
 app/.dart_tool/
+app/tool/shots/
 
 # Upload for Kaggle (re-made any time by ml/train/pack_kaggle.py)
 data/kaggle/

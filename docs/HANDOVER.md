@@ -20,7 +20,7 @@ For the next session or model taking over. First read `CLAUDE.md` (project conte
 
 ## In git
 Everything up to 2026-12-27 is committed. Models, photos and the Kaggle packs are ignored by git on purpose.
-The first look of the app ("Paving") is kept in that commit.
+The first look of the app ("Paving") is kept in commit `6d20ae2`.
 
 ## Next steps (in order)
 1. ✅ Done: synthetic OCR check (`results/place_match_analysis.md`).
@@ -44,7 +44,7 @@ The first look of the app ("Paving") is kept in that commit.
 
 8. 🔄 Phase 4 started: first version of the app in `app/` (read `app/README.md`). The screen is English only, the voice speaks four
    languages, and there is code for Android, iPhone and Windows. 43 tests pass, but it was never built or run on a real device.
-   **Next:** the glass look is approved (2026-12-27); build it in `app/lib/design/` and the screens. Then build on GitHub (pushing needs their yes; the model file is not in git, see `app/README.md`).
+   The glass look is built in (2026-12-27, `app/lib/design/`, `app/shaders/`). **Next:** build it on GitHub (pushing needs their yes; the model file is not in git, see `app/README.md`).
 
 ## Waiting on Sivabalan
 - Yes or no: take medicine names and dates from OCR, and upload the new bus photos to the private Kaggle dataset for the second training.

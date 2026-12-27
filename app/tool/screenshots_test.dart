@@ -1,7 +1,12 @@
+import 'dart:io';
+
+import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:vision_assist/design/glass.dart';
 import 'package:vision_assist/design/palette.dart';
+import 'package:vision_assist/design/sea.dart';
 import 'package:vision_assist/look/aim_view.dart';
 import 'package:vision_assist/look/aimer.dart';
 import 'package:vision_assist/screens/add_tablet_screen.dart';
@@ -17,17 +22,33 @@ import 'package:vision_assist/words.dart';
 import '../test/fakes.dart';
 import '../test/screens_test.dart' show show;
 
+/// The letters of an Android phone, which come with Flutter. Without them a test draws only boxes.
+Future<void> loadRoboto() async {
+  final folder = '${Platform.environment['FLUTTER_ROOT']}/bin/cache/artifacts/material_fonts';
+  final loader = FontLoader('Roboto');
+  for (final weight in ['Regular', 'Medium', 'Bold']) {
+    loader.addFont(File('$folder/Roboto-$weight.ttf').readAsBytes().then((b) => ByteData.sublistView(b)));
+  }
+  await loader.load();
+}
+
 /// Draws every screen into tool/shots/, for the report and to check the design.
 /// Run: flutter test --update-goldens tool/screenshots_test.dart
 void main() {
   setUpAll(() async {
-    await (FontLoader('Anek')..addFont(rootBundle.load('assets/fonts/AnekTamil.ttf'))).load();
+    await loadRoboto();
+    await Sea.load();
+    expect(Sea.program, isNotNull); // the real glass, not the plain panels
   });
 
-  void shot(String name, Widget screen, {bool dark = false}) {
+  void shot(String name, Widget screen, {bool dark = false, Size? window}) {
     testWidgets(name, (tester) async {
       final app = await fakeApp(lang: Lang.tamil, dark: dark, tablets: true);
       await show(tester, app, screen);
+      if (window != null) {
+        tester.view.physicalSize = window * 3;
+        await tester.pump(const Duration(seconds: 1));
+      }
       await expectLater(find.byType(MaterialApp), matchesGoldenFile('shots/$name.png'));
     });
   }
@@ -53,13 +74,36 @@ void main() {
   shot('tablets', const TabletsScreen());
   shot('add_tablet', const AddTabletScreen());
   shot('settings', const SettingsScreen());
+  shot('home_window', const HomeScreen(), window: const Size(1040, 640));
+  shot('note_window', AnswerScreen(value: 2000, again: again), dark: true, window: const Size(1040, 640));
+  shot('settings_dark', const SettingsScreen(), dark: true);
+  shot('tablets_dark', const TabletsScreen(), dark: true);
 
-  test('text is easy to read on every ground', () {
-    double contrast(Color a, Color b) {
-      final (x, y) = (a.computeLuminance() + .05, b.computeLuminance() + .05);
-      return x > y ? x / y : y / x;
-    }
-
-    expect(contrast(turmeric, brinjal), greaterThan(7));
-  });
+  // Low vision needs a contrast of 7:1 (WCAG "AAA"). It is measured on the drawn picture, because the sea shines through.
+  for (final (dark, veil) in const [(true, false), (true, true), (false, false), (false, true)]) {
+    testWidgets('words on glass are easy to read, dark: $dark, veil: $veil', (tester) async {
+      final key = GlobalKey();
+      final panes = Column(children: [
+        for (var i = 0; i < 6; i++) const Expanded(child: Glass(radius: 36, child: SizedBox.expand())),
+      ]);
+      await show(tester, await fakeApp(dark: dark), RepaintBoundary(key: key, child: SeaScreen(veil: veil, child: panes)));
+      final image = (key.currentContext!.findRenderObject()! as RenderRepaintBoundary).toImageSync();
+      final bytes = (await tester.runAsync(() => image.toByteData()))!;
+      final ink = (dark ? white : deep).computeLuminance() + .05;
+      final found = <double>[];
+      for (var y = 0; y < image.height; y += 3) {
+        final inPane = (y / image.height * 6) % 1;
+        if (inPane < .15 || inPane > .85) continue; // no words on the rim
+        for (var x = 20; x < image.width - 20; x += 3) {
+          final at = (y * image.width + x) * 4;
+          final dot = Color.fromARGB(255, bytes.getUint8(at), bytes.getUint8(at + 1), bytes.getUint8(at + 2));
+          final light = dot.computeLuminance() + .05;
+          found.add(light > ink ? light / ink : ink / light);
+        }
+      }
+      found.sort();
+      debugPrint('contrast: lowest ${found.first.toStringAsFixed(1)}, middle ${found[found.length ~/ 2].toStringAsFixed(1)}');
+      expect(found.first, greaterThan(7));
+    });
+  }
 }

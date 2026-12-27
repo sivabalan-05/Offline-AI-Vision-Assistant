@@ -1,10 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../app_model.dart';
+import '../design/buttons.dart';
+import '../design/glass.dart';
 import '../design/palette.dart';
-import '../design/pressable.dart';
-import '../design/slab.dart';
-import '../design/type.dart';
+import '../design/signs.dart';
 import '../device/voice.dart';
 import '../speech.dart';
 import '../words.dart';
@@ -16,21 +16,18 @@ class SettingsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final app = App.of(context);
-    final dark = Grounds.of(context).dark;
+    final dark = Skin.of(context).dark;
     return PageFrame(title: const Line(Words.settings), children: [
-      _Choice(title: Words.voice, options: [
-        for (final lang in Lang.values) (lang.label, app.lang == lang, () => app.chooseLang(lang)),
-      ]),
-      if (app.kind == VoiceKind.none)
-        Padding(
-          padding: const EdgeInsets.fromLTRB(24, 12, 24, 0),
-          child: HelpText(Line(Words.noVoice(app.lang!.label)), size: 22, weight: 600),
-        ),
-      _Choice(title: Words.speed, options: [
+      const PlainText(Words.voice),
+      _Choices([for (final lang in Lang.values) (lang.label, app.lang == lang, () => app.chooseLang(lang))]),
+      if (app.kind == VoiceKind.none) PlainText(Words.noVoice(app.lang!.label)),
+      const PlainText(Words.speed),
+      _Choices([
         (Words.slower, null, () => app.changeSpeed(-0.1)),
         (Words.faster, null, () => app.changeSpeed(0.1)),
       ]),
-      _Choice(title: Words.screen, options: [
+      const PlainText(Words.screen),
+      _Choices([
         (Words.lightScreen, !dark, () => app.chooseDark(false)),
         (Words.darkScreen, dark, () => app.chooseDark(true)),
       ]),
@@ -38,43 +35,30 @@ class SettingsScreen extends StatelessWidget {
   }
 }
 
-/// Choices in rows of two. The one in use has its colours swapped.
-class _Choice extends StatelessWidget {
-  const _Choice({required this.title, required this.options});
+/// Choices in rows of two. The one in use is bright and has a tick.
+class _Choices extends StatelessWidget {
+  const _Choices(this.options);
 
-  final String title;
   final List<(String, bool?, VoidCallback)> options;
 
   @override
   Widget build(BuildContext context) {
-    final grounds = Grounds.of(context);
-    final ink = grounds.main.ink;
-
-    Widget slab((String, bool?, VoidCallback) option) {
+    Widget button((String, bool?, VoidCallback) option) {
       final (text, chosen, onTap) = option;
       return Expanded(
-        child: TextSlab(text,
-            size: 28, selected: chosen, ground: chosen == true ? grounds.other : grounds.main, onTap: onTap),
+        child: LongButton(text,
+            height: 68,
+            selected: chosen,
+            sign: chosen == true ? Sign.check : null,
+            kind: chosen == true ? GlassKind.lit : GlassKind.dim,
+            onTap: onTap),
       );
     }
 
-    return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-      Padding(
-        padding: const EdgeInsets.fromLTRB(24, 20, 24, 8),
-        child: Spoken([Line(title)], child: Text(title, style: anek(24, weight: 600, color: ink))),
-      ),
-      Container(height: 3, color: ink),
+    return Column(children: [
       for (var i = 0; i < options.length; i += 2) ...[
-        const SizedBox(height: 3),
-        IntrinsicHeight(
-          child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-            slab(options[i]),
-            Container(width: 3, color: ink),
-            slab(options[i + 1]),
-          ]),
-        ),
-        const SizedBox(height: 3),
-        Container(height: 3, color: ink),
+        if (i > 0) const SizedBox(height: 12),
+        Row(children: [button(options[i]), const SizedBox(width: 12), button(options[i + 1])]),
       ],
     ]);
   }

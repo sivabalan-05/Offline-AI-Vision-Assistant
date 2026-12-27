@@ -31,19 +31,25 @@ A new sentence needs a line in `words.dart`, a line in `sentences.json`, and new
 | Light | the phone's light | none |
 | Tablet reminders | repeat every day | set for 14 days ahead, and again each time the app opens |
 
-## The look in five lines (for the viva)
-- It comes from tactile paving in Indian stations: **bars = go, domes = stop**. The vibration has the same two signs.
-- Turmeric yellow and brinjal purple are opposite colours, so the text is easy to see (contrast about 11:1). The dark setting swaps them.
-- One font, Anek (open licence, `assets/fonts/OFL.txt`). Short words get wide letters, long words narrow ones.
-- The home screen has five words that never move. Sliding a finger over them reads them out and opens nothing.
-- A rupee answer has the colour of the note and the raised lines that RBI prints on its edge, with one push in the hand for each line.
+## The look in six lines (for the viva)
+- Glass over a quiet sea, in Apple's style. One rule everywhere: **bright glass = yes** (ready, chosen, sure), **dim glass = not yet**.
+- `shaders/glass.frag` is a small program for the graphics chip. For every point of a piece of glass it works out which point of the sea is
+  seen through it: bent at the rim, blurred behind the words, with light on the edge. We draw it ourselves, so it is the same on all devices.
+- If that program does not run, the same pieces are drawn as plain frosted panels. Over the camera they are always frosted.
+- The home screen has one large lens (Money) and four tiles that never move. Sliding a finger over them reads them out and opens nothing.
+- A rupee answer shows one dot for each raised line that RBI prints on the edge of the note, with one push in the hand for each.
+- Words on glass have a contrast of at least 7:1 (WCAG "AAA"). `tool/screenshots_test.dart` measures it on the drawn picture.
+
+The letters are those of the device (San Francisco, Roboto, Segoe). The signs are Framework7 Icons (MIT, `assets/icons_LICENSE.txt`); the sea is
+computer-made for this app. The first look ("Paving") is in git, commit `6d20ae2`.
 
 ## Folders
 | Folder | What is in it |
 |---|---|
 | `lib/words.dart`, `lib/speech.dart` | the English texts, and what the voice says for them |
-| `lib/design/` | colours, letters, paving, pressable areas |
+| `lib/design/` | colours and letters, sea, glass, signs, buttons |
 | `lib/device/` | voice, vibration, storage, reminders |
+| `shaders/`, `assets/sea/` | the glass program, and the pictures behind it (each also as a small blurred copy) |
 | `lib/look/` | camera, `frame_meter.dart` (light, detail, position), `aimer.dart` (left / right / hold still) |
 | `lib/read/` | prepares the photo and runs the rupee model |
 | `lib/tablets/`, `lib/screens/` | tablet times; the screens |
