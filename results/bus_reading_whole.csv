@@ -1,0 +1,27 @@
+photo,number,number_read,number_result,places,places_read,places_result,ocr
+bus_boards/bstd_D232.jpg,ML-75,2,wrong,,,nothing to read,2 / DNLHIMETRO / TATA / Marcopoto / DL1B.0175
+bus_boards/bstd_L104.jpg,620K,620K,right,Kanchipuram,Kanchipuram,right,620K / காத்சிபும்-ம / KANCHIPURAM / TATA / GHATELIGIBLE / AP28Z
+bus_boards/cc_0217141552.jpg,,35T,wrong,Puducherry,Villupuram,wrong,விழுப்புரம் / தமிழ்நாடுஅரசுப்பேருந்து / ரகப்பேடுந்து-விழுய்புரம் / 35T-3- TN-32 / 5T-3159N-3159
+bus_boards/cc_0314e80d12.jpg,82C,21,wrong,Chengalpattu,,not found,KAK / TN-21 / த51-21 / N-0939 bT-0939
+bus_boards/cc_0542eac68b.jpg,54,294,wrong,Poonamallee,,not found,54 / Albo / இதூழ்தள் சொகுசுப் பேருந்து கு / PMI 294 / PMI 294 / மாநகரப்பநது / ASHDK LEYLAND / 65T-01-51-4347 / TN-01-N-4347
+bus_boards/cc_2a0fb8629f.jpg,,283,wrong,Bengaluru; Coimbatore,Bengaluru,right,K.S.R.T.C / COMUATONE / doreed / BANGALORE / KA57F 283
+bus_boards/cc_4808e561e1.jpg,56N,01,wrong,Broadway; Ennore,Broadway; Ennore,right,்ர் / பிராட்வே / ENNORE / BROADWAY / ENH939 / FT 01 TN-01 / G73996N-2996
+bus_boards/cc_55cf03eab2.jpg,T60,60,wrong,Chengalpattu; Tambaram,Chengalpattu,right,60 / காம்பாம் / செங்கல்பட்டு  / அரகப்ப்குந்து / 1550 / Tahi / TN.21 / த/D-21 / N0866 / 570866
+bus_boards/cc_6154395abf.jpg,,21,wrong,Chennai; Kanchipuram,Villupuram,wrong,தமிழ்நாடு ஆரூசுப்பேருந்து - விமுப்பும் / ALL BY PASS / : மதுருவாயல் / EX / TN.21 / தநா-21 / N.1315 ந-1315
+bus_boards/cc_6719c09b22.jpg,,,nothing to read,,,nothing to read,ELECTRIC BUS / ASHOK LEYLAND / Green Bus / TN 18 / AV 7720
+bus_boards/cc_6f7710e5d2.jpg,157,5T,wrong,Chengalpattu; Kanchipuram,,not found,EXP / அரகப்பகுந்தவழுப்புரம்: / TN-21 த51-21 / N-1082 5T-1082
+bus_boards/cc_7d74c00597.jpg,102,102,right,Chennai; Vellore,Chennai; Vellore; Villupuram,wrong,அரசுப்பேருந்து-விழுப்பும் / தமிழ்நாடு / 102 / வேலூர் / சென்னை / சென்னை / அரசுப்பேருந்து- விழுப்புரம். / Ve / ACT / தநா-23 / TN-23 / நI-2145AN-2145
+bus_boards/cc_87994ca440.jpg,,351,wrong,Chennai; Trichy,Chennai; Trichy; Villupuram,wrong,தமிழ்நாடு ளசுப்பேருந்து - விழமுப்புாம் / விரைவுப்பேருந்து / திருச்சி / EXP / திருச்சி / சென்னை / TN.21 / 351-21 / N.1200 நT-1200
+bus_boards/cc_aa746081c9.jpg,1B,,not found,,,nothing to read,T / TVI158 / TVI158 / மரந்கரப் ேடுந்து / RU4N414
+bus_boards/cc_af8f333522.jpg,,,nothing to read,Villupuram,Villupuram,right,அவிமுப்புரம் / ஆடகுப்டபருந்து விழுப்பும் / dg-3 / 3ந.32 TN-32 / நT-2874 N-2874
+bus_boards/cc_b71f021f17.jpg,52B,13,wrong,,,nothing to read,CRH232 / L / 13 / CRH232
+bus_boards/cc_cf4afb1e3e.jpg,588B,37,wrong,,,nothing to read,58881.3 / ANI2633 / 357-01 TN-01 / 37-8614 N-8614
+bus_boards/cc_d8a9c04cde.jpg,,204,wrong,,,nothing to read,POLLACHI / 61d / PC:4S LUG. 204 K / TP172 / (PLD) / STOP / KL.15 / inchonting / Incrediblelnaa / emil nadu / 4330
+bus_boards/cc_ebc1776d20.jpg,303,303,right,Chennai; Hosur; Vellore,Chennai; Vellore; Villupuram,wrong,தமிழ்நாடு அரெசுப்பேருந்து விழுப்பும் / வேல்ூசர் / சென்னை / ஓகர் / 303 / சென்னை / ©VinothTN / KB0 / 35ா-23 TN-23 / 572018 N2018
+bus_boards/cc_f3113fb094.jpg,303,303,right,Chennai; Hosur,Chennai,right,எி்க் சரசப்படு்து வழப்பாம் / 303 / EXPRESS / சென்னை / தமிட்நாடு ரேவபடபேட்தட்பரு! / 551-23 TN-23 / 51-989 N-1989
+bus_boards/cc_fb556da690.jpg,,,nothing to read,Madurai; Tiruppur,Tiruppur,right,ICE CREA / PP / FRESHJUICE / மடடததாவலி / கோபி / திருப்ுூர் / மதIO / சிவகங்0கை / அரசு ரோ்வர்த்துக் ழைகம் - கோலை / TN 33 N 3228
+bus_boards/flickr_2225259927.jpg,88C,88C,right,,,nothing to read,"88C / MUNDMOATHURRINRLSNTEM / HIGHCOURT / We all change for the ones we love."" / IYH36 / Canara BankA / நில் / STOP / தநா-01 / நT-2566 / TN-01 / N-2566"
+bus_boards/flickr_378564697.jpg,166,01F,wrong,,,nothing to read,thiee at e / Whis Fambi / Soccabon / KA-01F-3099
+bus_boards/oi_aa997aae00735fca.jpg,24,,not found,,,nothing to read,TATA
+bus_boards/yf_405307741.jpg,,,nothing to read,,,nothing to read,derta / EXPRE / KA-09F3362
+bus_boards/yf_451161498.jpg,,,nothing to read,,,nothing to read,MIND BLOWING ACTION!
