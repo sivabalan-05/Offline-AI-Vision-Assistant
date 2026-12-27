@@ -51,7 +51,7 @@ Commons + 10 own iPhone medicine strips (`data/test_set/sources.csv`; photos not
 medicine expiry only if OCR confirms). Waiting on Sivabalan: check the 10 strip labels. Do not ask for more photos: use open-licence web photos or generate them.
 Phase 2 started: Tamil OCR test done (`results/ocr_tamil_analysis.md`): PaddleOCR PP-OCRv5 mobile chosen
 (4/7 Tamil keywords exact vs 1/7 Tesseract); near misses to be fixed with a place-name list.
-Phase 2 data is ready. Phase 3: both models are fine-tuned on Kaggle, the 256M is chosen; the bus board detector needs a second training.
+Phase 2 data is ready. Phase 3: both models are fine-tuned on Kaggle, the 256M is chosen; the bus board detector is trained too (22 of 48 test boards found), not yet in the app.
 Phase 4: first app version in `app/`, with the glass look chosen by Sivabalan (2026-12-27); not yet built on a real device.
 **Latest state and next steps: `docs/HANDOVER.md` (read it first).**
 

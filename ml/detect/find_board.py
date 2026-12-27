@@ -16,7 +16,7 @@ from PIL import Image, ImageOps
 
 MODEL = Path(__file__).resolve().parents[2] / "models" / "bus_board_yolo26n.onnx"
 SIDE = 640      # the model sees a square picture of this size
-SURE = 0.3      # lowest score that counts as a board
+SURE = 0.45     # lowest score that counts as a board (chosen on the validation photos by eval_boards.py)
 SAME = 0.5      # boxes that overlap this much are around the same board
 MARGIN = 0.25   # a little of the bus around the board, in board heights
 READABLE = 640  # small cut-outs are enlarged until their long side has this many pixels (480, 960 and 1280 read worse)

@@ -55,13 +55,22 @@ Result: all base models 18–24 % on 50 photos (23–33 % on the first 30); none
   `trainer_state.json` (the last notebook cell deletes it with the checkpoints).
 - ✅ 50-photo test of this model on the Mac (2026-12-25): 12 → 26 of 50 right (24 % → 52 %), notes 12 of 12, see `results/finetuned_summary.md`.
   Medicine (3 of 15) and bus (1 of 7) did not improve. On real buses it reads the number plate, because our drawn pictures show only a big board.
-- 🔄 Fix bus: a detector that cuts out the board (YOLO26n, training on Kaggle). The tests below show that it is worth it for the bus; medicine does not need it.
-  First run (2026-12-26, `sivabala05/vision-assist-boards-yolo`, 258 training photos): both models trained, only the last cell (packing) stopped with an error.
-  Too weak for the app: on 62 new test photos it finds 8 of 48 boards with 11 wrong boxes (640 px), or 9 with 32 wrong boxes (960 px).
-  Reading 26 test photos with OCR, whole photo → board cut out by hand: places 7 right, 5 wrong → 14 right, 0 wrong; numbers 5 right, 14 wrong → 7 right, 4 wrong
-  (`results/bus_reading_whole.csv`, `results/bus_reading_marked.csv`).
-  🔄 Second training sent to Kaggle on 2026-12-27 (version 2 of the notebook) with the longer photo list (384 training photos, 199 with a board).
-  The notebook's ONNX check now uses 3 photos where the model finds a board.
+- 🔄 Fix bus: a detector that cuts out the board (YOLO26n, trained on Kaggle, `sivabala05/vision-assist-boards-yolo`). Medicine does not need it.
+  First run (2026-12-26, 258 training photos): too weak, 8 of 48 boards found on 62 new test photos, mAP50 0.192.
+  ✅ Second run (2026-12-27, 384 training photos): 22 of 48 boards found, mAP50 0.379 (640 px) and 0.386 (960 px). Chosen: 640 px, because the
+  reading is about as good and it has less than half the pixels to look at. Score limit 0.45, from the validation photos. Still weak: 32 wrong boxes
+  (10 of them touch a real board), and 6 of 29 photos without a board give a false alarm. `results/bus_boards.csv`.
+  ✅ Reading the 33 test photos with a board (`results/bus_reading_*.csv`; right / wrong / not found):
+
+  | OCR gets | route number | places |
+  |---|---|---|
+  | whole photo | 6 / 19 / 3 | 9 / 7 / 5 |
+  | boards found by the detector | 7 / 5 / 10 | 11 / 4 / 5 |
+  | boards marked by hand (best possible) | 11 / 3 / 8 | 15 / 1 / 4 |
+
+  So the detector mainly stops wrong route numbers (19 → 5). ⬜ All 4 wrong places are "Villupuram" from the company name on the bus
+  ("தமிழ்நாடு அரசுப்பேருந்து - விழுப்புரம்"): leave out places in the line with the company name, and check this on photos that are not in the test.
+  ⬜ Not in the app yet.
   Other way: put the drawn boards on real bus photos with other numbers around.
 - ✅ 500M model on the same data (`sivabala05/vision-assist-train`, private), 2026-12-25, a bit over 2 hours: notebook
   `sivabala05/vision-assist-500m`, sent from `data/kaggle/run500/`. Validation: 82 → 163 right of 203 (40.4 % → 80.3 %). That is better than the

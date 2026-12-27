@@ -40,8 +40,9 @@ The first look of the app ("Paving") is kept in commit `6d20ae2`.
    OCR read the same photos: expiry dates 4 right and 0 wrong, and the medicine name on 12 of 13 strips, both better than the model.
    ✅ Medicine names (2026-12-26): `ml/ocr/medicine_match.py` picks the name out of the OCR text, with lists from `ml/data/make_medicine_names.py`.
    On 115 new photos: 62 right, 1 wrong, 38 without a name (`python ml/ocr/eval_medicine_match.py`). A date should need an OCR score of 0.9.
-   🔄 Bus board detector: the first Kaggle run (2026-12-26) finds only 8 of 48 boards on the test photos. The longer photo list is uploaded and the
-   second training was sent on 2026-12-27. **Next:** when it ends, download the models and run `ml/detect/eval_boards.py`.
+   ✅ Bus board detector, second Kaggle run (2026-12-27): 22 of 48 test boards found (first run 8). Model: `models/bus_board_yolo26n.onnx` (640 px,
+   not in git, download it from the Kaggle notebook). With it the OCR gives 5 wrong route numbers on 33 photos, without it 19 (table in PLAN).
+   **Next:** ignore the company name on the bus ("Villupuram" is said by mistake), then put the detector into the app.
    ✅ The 256M model is converted for phones (8-bit GGUF, see PLAN). **Next:** put llama.cpp into the app.
 
 8. 🔄 Phase 4 started: first version of the app in `app/` (read `app/README.md`). The screen is English only, the voice speaks four
