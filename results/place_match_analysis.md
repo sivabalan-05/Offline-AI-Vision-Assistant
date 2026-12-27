@@ -56,10 +56,42 @@ The two fixed photos are bus 21G (தாமிபர்ம் -> தாம்ப
 - The dataset photos come from Google Images; some words may also be in PaddleOCR's own training data (unknown).
 - Next idea: fine-tune the Tamil recogniser on these words, keeping some of them aside as a test.
 
+## 4. Look-alike towns: the long list (26 Dec 2026)
+**The mistake:** the list had only 91 rows, and a town that was missing there was announced as its look-alike, even as "sure":
+NELLORE as Vellore, MANGALORE as Bengaluru, பெரம்பலூர் as Perambur, திருப்பத்தூர் as Tiruppur, கூடலூர் as Cuddalore, கண்ணூர் as Ennore.
+A blind person would take the wrong bus.
+
+**The repair:** a second list, `data/town_names.csv` (1,246 rows, 589 with a Tamil name), made by `ml/data/make_town_names.py`:
+all towns of Tamil Nadu and Puducherry from 5,000 people, the neighbour states from 50,000. Towns and people from
+[GeoNames](https://www.geonames.org) (CC BY 4.0, must be named in the app), names from [Wikidata](https://www.wikidata.org) (CC0).
+Now the right town is in the list and wins.
+Added by hand (45 names, `BY_HAND` in the script): the short names painted on buses (கோவை, நெல்லை, கோபி) and Tamil names that both
+sources lack (தேனி). A Tamil speaker should read this short list once.
+
+**More names also mean more chances for a wrong match**, so a near miss to the long list has stricter limits. Test (part 3 of
+`python ml/ocr/eval_place_match.py`): every fourth town is left out of the list and plays "a town that nobody knows"; in 500 other
+names one letter is wrong, missing or too much, as OCR does it.
+
+| Limit for the long list | Unknown towns announced as another one | 500 names, one letter spoiled: right / silent / wrong |
+|---|---|---|
+| without the long list | 12 of 451 | 0 / 491 / 9 |
+| 0.85 | 38 of 451 | 445 / 52 / 3 |
+| **0.90** | 16 of 451 | 338 / 159 / 3 |
+| 0.95 | 5 of 451 | 115 / 383 / 2 |
+| 1.00 (every letter right) | 3 of 451 | 6 / 492 / 2 |
+
+- **Chosen: 0.90, and a near miss is always only a "maybe ..., please verify".** Only a name with every letter right is "sure".
+- Check with 1,018 smaller towns of the neighbour states, which are in neither list: announced wrongly as "sure" 2 before, **0 now**;
+  as "maybe" 7 before, 20 now (2 %), about half of them the same name in another spelling (Hosakote - Hoskote).
+- The synthetic images give the same result as before (at 0.85: 370 of 401 right, 0 wrong; at 0.80: 375 right, 11 wrong).
+- **Short and long u count as one letter** (ு = ூ, only for comparing): on the 1,901 real words of part 3 above, ூ is the letter that is
+  misread most often (11 % are read as ு), and every fifth town in the lists ends in -ூர். No two towns of the lists become the same by this.
+- Real test photos: Coonoor, Papanasam and the long name திருச்சிராப்பள்ளி are recognised too.
+
 ## Limits
 - Only 7 real Tamil photos, so 6/7 is a sign that it helps, not proof.
 - The first try used 0.75, and its test-photo result was seen before the final limits were set. The limits come
   from the synthetic table, but the own iPhone photos (task 1.10) should be used as a fresh check.
 - The 0.85 and short-word rules were set and measured on the same synthetic images, so real errors will be higher.
-- The synthetic names come from the same list, so every one can be matched. A real place outside the list can't be corrected.
+- The synthetic names come from the same list, so every one can be matched. A real place outside both lists can't be corrected.
 - "Wrong name" is not counted on bus boards that also show an origin or via place, as labels.csv does not list those.
