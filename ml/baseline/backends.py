@@ -3,12 +3,21 @@
 Backends:
   transformers  - Hugging Face Transformers (Mac MPS, Kaggle/Colab GPU, or CPU)
   mlx           - Apple MLX via mlx-vlm (fastest on Apple Silicon Macs)
+  llamacpp      - GGUF files with llama.cpp, the same engine as on the phones
   dummy         - fake model that returns canned text; used to test the pipeline
 """
 
 from __future__ import annotations
 
+import atexit
+import base64
+import io
+import json
+import os
+import socket
+import subprocess
 import time
+import urllib.request
 
 
 class Backend:
@@ -123,10 +132,64 @@ class MLXBackend(Backend):
         return (getattr(out, "text", out) or "").strip()
 
 
+class LlamaCppBackend(Backend):
+    """Starts llama-server on this computer only and asks it one photo at a time.
+
+    model_id is the GGUF of the language part, mmproj the GGUF of the picture part.
+    The program is found through the LLAMA_SERVER variable, or as "llama-server" on the PATH.
+    """
+
+    name = "llamacpp"
+
+    def __init__(self, model_id: str, mmproj: str | None = None, device: str = "auto", **_):
+        if not mmproj:
+            raise ValueError("The llamacpp backend also needs --mmproj (the picture part of the model).")
+        with socket.socket() as s:  # let the system choose a free port
+            s.bind(("127.0.0.1", 0))
+            port = s.getsockname()[1]
+        self.url = f"http://127.0.0.1:{port}"
+        command = [os.environ.get("LLAMA_SERVER", "llama-server"), "-m", model_id, "--mmproj", mmproj, "--jinja",
+                   "--host", "127.0.0.1", "--port", str(port), "-c", "8192", "-np", "1"]
+        if device == "cpu":
+            command += ["-ngl", "0", "--no-mmproj-offload"]
+        self.server = subprocess.Popen(command, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        atexit.register(self.server.terminate)
+        for _ in range(240):
+            if self.server.poll() is not None:
+                raise RuntimeError("llama-server stopped while loading the model.")
+            try:
+                urllib.request.urlopen(self.url + "/health", timeout=2)
+                return
+            except OSError:
+                time.sleep(0.25)
+        raise RuntimeError("llama-server did not become ready within 60 seconds.")
+
+    def answer(self, image_path, prompt, max_new_tokens=96):
+        from PIL import Image, ImageOps
+
+        data = io.BytesIO()
+        ImageOps.exif_transpose(Image.open(image_path)).convert("RGB").save(data, "PNG")
+        image = "data:image/png;base64," + base64.b64encode(data.getvalue()).decode()
+        body = {
+            "messages": [{"role": "user", "content": [
+                {"type": "image_url", "image_url": {"url": image}},
+                {"type": "text", "text": prompt},
+            ]}],
+            "temperature": 0,
+            "max_tokens": max_new_tokens,
+            "cache_prompt": False,  # every photo starts fresh, so that the times are honest
+        }
+        request = urllib.request.Request(self.url + "/v1/chat/completions", json.dumps(body).encode(),
+                                         {"Content-Type": "application/json"})
+        with urllib.request.urlopen(request, timeout=300) as reply:
+            return json.load(reply)["choices"][0]["message"]["content"].strip()
+
+
 BACKENDS = {
     "dummy": DummyBackend,
     "transformers": TransformersBackend,
     "mlx": MLXBackend,
+    "llamacpp": LlamaCppBackend,
 }
 
 

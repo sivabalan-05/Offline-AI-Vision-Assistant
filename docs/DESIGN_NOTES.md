@@ -83,7 +83,7 @@ Report experiment: accuracy vs distance, with and without crop, day vs night.
 
 ## 8. Platform
 - Flutter app, one codebase for Android, iOS and Windows.
-- VLM on phone: llama.cpp (GGUF 4-bit). Detector/depth: LiteRT / ONNX Runtime (Android GPU, Windows), Core ML (iPhone).
+- VLM on phone: llama.cpp (GGUF 8-bit, see `results/finetuned_summary.md`). Detector/depth: LiteRT / ONNX Runtime (Android GPU, Windows), Core ML (iPhone).
 - The screen is English only. The voice speaks Tamil, English, Malayalam or Hindi: first the device's own voice, else our
   recorded clips (Tamil, Malayalam), else English. Verify the Tamil voice on each device.
 - On a computer the camera stands still, so the user moves the note: "up" and "down" change places. It cannot vibrate, so it

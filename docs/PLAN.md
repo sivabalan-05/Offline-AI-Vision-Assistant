@@ -60,7 +60,8 @@ Result: all base models 18–24 % on 50 photos (23–33 % on the first 30); none
   Too weak for the app: on 62 new test photos it finds 8 of 48 boards with 11 wrong boxes (640 px), or 9 with 32 wrong boxes (960 px).
   Reading 26 test photos with OCR, whole photo → board cut out by hand: places 7 right, 5 wrong → 14 right, 0 wrong; numbers 5 right, 14 wrong → 7 right, 4 wrong
   (`results/bus_reading_whole.csv`, `results/bus_reading_marked.csv`).
-  ⬜ Next: train again with the longer photo list (384 training photos, 199 with a board). The notebook's ONNX check must use a photo where the model finds a board.
+  🔄 Second training sent to Kaggle on 2026-12-27 (version 2 of the notebook) with the longer photo list (384 training photos, 199 with a board).
+  The notebook's ONNX check now uses 3 photos where the model finds a board.
   Other way: put the drawn boards on real bus photos with other numbers around.
 - ✅ 500M model on the same data (`sivabala05/vision-assist-train`, private), 2026-12-25, a bit over 2 hours: notebook
   `sivabala05/vision-assist-500m`, sent from `data/kaggle/run500/`. Validation: 82 → 163 right of 203 (40.4 % → 80.3 %). That is better than the
@@ -75,7 +76,9 @@ Result: all base models 18–24 % on 50 photos (23–33 % on the first 30); none
   an open list. 115 new photos: 62 right, 1 wrong, 38 without a name, 14 correctly nothing. The date rule on 7 new photos: 4 right, 0 wrong.
   Not in the app yet (needs OCR on the phone first). Table and limits: `results/finetuned_summary.md`.
 - Evaluate: base vs fine-tuned vs base-paper model, per mode.
-- Export: merge LoRA → 4-bit GGUF (llama.cpp) for phones.
+- ✅ Export: merged model → GGUF for llama.cpp (2026-12-27), in `models/ft_smolvlm2_256m/gguf/`. 8-bit is chosen: 279 MB and the same score as the
+  original on the 50 photos (26 right). 4-bit is 229 MB, but gets 24 right and makes up expiry dates. Table: `results/finetuned_summary.md`.
+  ⬜ Not in the app yet, and not timed on a phone.
 - ✅ Small fast classifier for currency: `ml/train/currency_classifier.py` (MobileNetV3-Small, 7 values + "none"). Trained on our two public
   note sets; the second (`labels_currency_old_new.csv`, 315 photos, old + new designs) was added on 2026-12-25 for this classifier only.
   Test photos: 11 of 12 right, 1 "not sure", 0 wrong (first version 7 / 5 / 0; VLMs 25–50 %). Validation: 73 of 91 right, 18 "not sure",

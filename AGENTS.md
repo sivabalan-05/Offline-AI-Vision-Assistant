@@ -22,7 +22,7 @@ confidence check, hazard alerts, medicine reminders.
 |---|---|
 | VLM | SmolVLM2-256M, fine-tuned, on all phones (decided 2026-12-27: 26 of 50 real photos right, the 500M only 20) |
 | Fine-tuning | QLoRA (PEFT) on Kaggle free GPU only; never train on the Mac |
-| Phone runtime for VLM | llama.cpp (GGUF, 4-bit) — works on Android and iOS |
+| Phone runtime for VLM | llama.cpp (GGUF, 8-bit; 4-bit makes up expiry dates) — works on Android and iOS |
 | Detector / depth | YOLO26n (nano) + Depth Anything V2 Small via LiteRT / ONNX Runtime / Core ML |
 | App | Flutter (one codebase: Android, iOS, Windows). No Tamil letters on the screen |
 | Voice | Device's own TTS, else our recorded clips (Tamil, Malayalam); offline. Texts: `app/lib/words.dart`, speech: `app/assets/speech/` |

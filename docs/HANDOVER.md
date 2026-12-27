@@ -39,15 +39,16 @@ The first look of the app ("Paving") is kept in commit `6d20ae2`.
    OCR read the same photos: expiry dates 4 right and 0 wrong, and the medicine name on 12 of 13 strips, both better than the model.
    ✅ Medicine names (2026-12-26): `ml/ocr/medicine_match.py` picks the name out of the OCR text, with lists from `ml/data/make_medicine_names.py`.
    On 115 new photos: 62 right, 1 wrong, 38 without a name (`python ml/ocr/eval_medicine_match.py`). A date should need an OCR score of 0.9.
-   🔄 Bus board detector: the first Kaggle run (2026-12-26) finds only 8 of 48 boards on the test photos. **Next:** upload the longer photo list and train again
-   (see PLAN; the upload still needs Sivabalan's yes).
+   🔄 Bus board detector: the first Kaggle run (2026-12-26) finds only 8 of 48 boards on the test photos. The longer photo list is uploaded and the
+   second training was sent on 2026-12-27. **Next:** when it ends, download the models and run `ml/detect/eval_boards.py`.
+   ✅ The 256M model is converted for phones (8-bit GGUF, see PLAN). **Next:** put llama.cpp into the app.
 
 8. 🔄 Phase 4 started: first version of the app in `app/` (read `app/README.md`). The screen is English only, the voice speaks four
    languages, and there is code for Android, iPhone and Windows. 43 tests pass, but it was never built or run on a real device.
-   The glass look is built in (2026-12-27, `app/lib/design/`, `app/shaders/`). **Next:** build it on GitHub (pushing needs their yes; the model file is not in git, see `app/README.md`).
+   The glass look is built in (2026-12-27, `app/lib/design/`, `app/shaders/`). **Next:** build it on GitHub (Sivabalan said yes on 2026-12-27, but the GitHub login needs the `workflow` right first: `gh auth refresh -h github.com -s workflow`; the model file is not in git, see `app/README.md`).
 
 ## Waiting on Sivabalan
-- Yes or no: take medicine names and dates from OCR, and upload the new bus photos to the private Kaggle dataset for the second training.
+- Yes or no: take medicine names and dates from OCR.
 - Check the 10 strip labels in `data/test_set/labels.csv` against the real strips (Chymury expiry year is unclear in the photo).
 - Do not ask for more photos (they cannot take any). Use open-licence web photos or generated images.
 

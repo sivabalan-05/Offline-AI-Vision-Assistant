@@ -132,3 +132,22 @@ Limits: the list has at most 2 ingredients per medicine and lacks many vitamins 
 that every name we say is on the photo, but 3 of the 33 right answers on new strips and boxes miss an ingredient that OCR did not read.
 Only 5 of the new photos with a name on a strip or box are from Indian makers (all 5 right, two show the same box). Photo sources (CC BY 4.0):
 [boxes](https://data.mendeley.com/datasets/bjy2svvmn8), [brand names](https://data.mendeley.com/datasets/sdfcbmjfnd).
+
+## Smaller files for the phone (GGUF, 2026-12-27)
+The fine-tuned 256M model, converted with llama.cpp (build b13731) and run with llama-server on the same 50 test photos.
+A model has two files: the language part and the picture part.
+
+| Language / picture part | Size | Right | Not sure | Wrong | "No date" turned into a made-up expiry date |
+|---|---|---|---|---|---|
+| Original (Transformers) | 513 MB | 26 (52 %) | 7 | 17 | – |
+| 16-bit / 16-bit | 518 MB | 26 (52 %) | 7 | 17 | 1 photo |
+| **8-bit / 8-bit (chosen)** | **279 MB** | **26 (52 %)** | **7** | **17** | 2 photos |
+| 4-bit / 16-bit | 315 MB | 24 (48 %) | 4 | 22 | 6 photos |
+| 4-bit / 8-bit | 229 MB | 24 (48 %) | 4 | 22 | 6 photos |
+
+The last column counts medicine photos where the original says "Expiry: not visible" and the smaller file gives a date. A wrong date is dangerous,
+so 4-bit is not used. Even the 8-bit file does it sometimes: an expiry date still needs OCR to confirm it.
+The seconds in the CSV files are not a speed test: two models ran at once on a busy Mac. Speed must be measured on the phones.
+
+Repeat: `python ml/baseline/run_baseline.py --backend llamacpp --model <text>.gguf --mmproj <picture>.gguf` (`LLAMA_SERVER` = path of llama-server).
+Tables: `results/gguf_256m_*.csv`.

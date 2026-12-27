@@ -52,12 +52,13 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--labels", default="data/test_set/labels.csv")
     ap.add_argument("--model", default="HuggingFaceTB/SmolVLM2-500M-Video-Instruct")
-    ap.add_argument("--backend", default="transformers", choices=["transformers", "mlx", "dummy"])
+    ap.add_argument("--backend", default="transformers", choices=["transformers", "mlx", "llamacpp", "dummy"])
     ap.add_argument("--out", default=None, help="Output CSV (default: results/<model>_<backend>.csv)")
     ap.add_argument("--modes", default=",".join(MODES), help="Comma-separated modes to run")
     ap.add_argument("--limit", type=int, default=0, help="Only run the first N images (0 = all)")
     ap.add_argument("--max-new-tokens", type=int, default=96)
-    ap.add_argument("--device", default="auto", help="transformers only: auto, mps, cuda or cpu")
+    ap.add_argument("--device", default="auto", help="transformers: auto, mps, cuda or cpu; llamacpp: auto or cpu")
+    ap.add_argument("--mmproj", default=None, help="llamacpp only: GGUF file of the picture part")
     args = ap.parse_args()
 
     labels_path = Path(args.labels).resolve()
@@ -74,7 +75,7 @@ def main() -> None:
 
     print(f"Loading {args.model} with the {args.backend} backend ...", flush=True)
     t0 = time.perf_counter()
-    backend = make_backend(args.backend, args.model, device=args.device)
+    backend = make_backend(args.backend, args.model, device=args.device, mmproj=args.mmproj)
     print(f"Loaded in {time.perf_counter() - t0:.1f} s. Running {len(rows)} images.", flush=True)
 
     machine = f"{platform.system()} {platform.machine()}"

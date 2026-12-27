@@ -25,7 +25,7 @@ Live camera ─► tiny detector + quality check ─► beep/vibration guidance 
 ```
 
 The VLM is a compact model (SmolVLM2 family) fine-tuned with **QLoRA** on an Indian-context dataset,
-then quantized to 4-bit for phones. Base paper: *Small yet Assistive: Spatially-Aware Post-Training
+then quantized to 8-bit for phones. Base paper: *Small yet Assistive: Spatially-Aware Post-Training
 for Low Vision* (arXiv:2609.28757, 2026).
 
 ## Project layout
