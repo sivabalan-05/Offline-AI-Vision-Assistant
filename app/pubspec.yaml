@@ -1,0 +1,42 @@
+name: vision_assist
+description: Offline vision assistant for blind and low-vision people in India. English on the screen, a voice in four languages.
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.14.0                      # Flutter's widget set
+  camera: ^0.12.2                       # live camera on Android and iPhone
+  camera_desktop: 2.1.0                 # the same camera code on Windows. Exact version: from 3.0 on it mirrors the frames
+  flutter_tts: ^4.2.5                   # the device's own voice
+  audioplayers: ^6.8.1                  # our own voice clips, and the tones on a computer
+  flutter_onnxruntime: ^1.10.0          # runs the rupee-note model
+  image: ^4.14.0                        # opens and resizes the captured photo
+  sqflite_common_ffi: ^2.4.8            # tablet times and settings, on all three systems
+  path: ^1.9.1
+  path_provider: ^2.1.5                 # the private folder of the app
+  flutter_local_notifications: ^23.2.0  # tablet reminders
+  timezone: ^0.11.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/models/
+    - assets/speech/
+    - assets/speech/ta/
+    - assets/speech/ml/
+    - assets/fonts/OFL.txt
+  fonts:
+    - family: Anek
+      fonts:
+        - asset: assets/fonts/AnekTamil.ttf

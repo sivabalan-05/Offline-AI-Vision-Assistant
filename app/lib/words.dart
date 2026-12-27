@@ -1,0 +1,98 @@
+import 'modes.dart';
+
+/// Every text the app shows. The screen is always in English.
+///
+/// Each text here is also a key in assets/speech/sentences.json, which says it in Tamil, Malayalam and
+/// Hindi. So a new text needs a new line there too. {x} is filled with a word or a name.
+abstract final class Words {
+  // Home
+  static String mode(Mode m) => switch (m) {
+        Mode.currency => 'Money',
+        Mode.bus => 'Bus',
+        Mode.medicine => 'Medicine',
+        Mode.text => 'Read',
+        Mode.scene => 'Around me',
+      };
+  static String hint(Mode m) => switch (m) {
+        Mode.currency => 'Tells you the value of a note',
+        Mode.bus => 'Tells you the bus number and where it goes',
+        Mode.medicine => 'Reads the name on a medicine strip',
+        Mode.text => 'Reads signs and papers',
+        Mode.scene => 'Tells you what is in front of you',
+      };
+  static const notReady = 'Not ready yet';
+  static const notReadyHelp = '{x} does not work yet. Money works now.';
+  static const settings = 'Settings';
+  static const home = 'Home';
+
+  // Camera
+  static const findNote = 'Show the note';
+  static const left = 'Left';
+  static const right = 'Right';
+  static const up = 'Up';
+  static const down = 'Down';
+  static const holdStill = 'Hold still';
+  static const tooDark = 'Too dark';
+  static const reading = 'Reading';
+  static const stop = 'Stop';
+  static const lightOn = 'Light on';
+  static const lightOff = 'Light off';
+  static const takeNow = 'Take the photo now';
+  static const noCamera = 'Camera is off';
+  static const noCameraHelp = 'Open Settings and allow this app to use the camera.';
+
+  // Answers
+  static String rupees(int value) => '$value rupees';
+  static const notSure = 'Not sure';
+  static const notSureHelp = 'Open out one note, hold it in good light and try again.';
+  static const noModel = 'Money reader is missing';
+  static const noModelHelp = 'Install the app again to get it back.';
+  static const again = 'Again';
+
+  // Tablet times
+  static const tabletTimes = 'Tablet times';
+  static const noTablets = 'No times yet';
+  static const noTabletsHelp = 'Add a tablet and you will be reminded when to take it.';
+  static const addTablet = 'Add a tablet';
+  static const tabletName = 'Name of the tablet';
+  static const nameMissing = 'Write the name first';
+  static const timeMissing = 'Choose at least one time';
+  static const save = 'Save';
+  static const saved = 'Saved';
+  static const savedNoReminder = 'Saved, but reminders are off. Allow notifications in Settings.';
+  static const taken = 'Taken';
+  static const notTaken = 'Not taken';
+  static const remove = 'Remove';
+  static const removed = 'Removed';
+  static const keep = 'Keep it';
+  static const removeQuestion = 'Remove {x}?';
+  static const timeFor = 'Time for {x}';
+  static const changeTime = 'Change the time';
+
+  /// Morning, noon and night, as in a "1-0-1" prescription.
+  static const dayParts = ['Morning', 'Noon', 'Night'];
+
+  /// 1200 minutes after midnight -> "8:00 pm".
+  static String clock(int minutes) {
+    final hour = minutes ~/ 60;
+    return '${hour % 12 == 0 ? 12 : hour % 12}:${(minutes % 60).toString().padLeft(2, '0')} ${hour < 12 ? 'am' : 'pm'}';
+  }
+
+  // Settings and the first screen
+  static const voice = 'Voice';
+  static const chooseVoice = 'Choose the voice';
+  static const chosen = 'I will speak this language';
+  static const touchCorner = 'Touch this corner for this language';
+  static const pressKey = 'Press this key for this language';
+  static const speed = 'Speaking speed';
+  static const slower = 'Slower';
+  static const faster = 'Faster';
+  static const speedSample = 'I will speak at this speed';
+  static const screen = 'Screen';
+  static const lightScreen = 'Light';
+  static const darkScreen = 'Dark';
+
+  /// The only text without a translation: it is needed when that voice is missing.
+  static String noVoice(String language) =>
+      'This device has no $language voice. Add it in the speech settings of the device.';
+}

@@ -1,0 +1,51 @@
+# Checks and builds the app on GitHub's computers, so the Mac does not have to.
+# Results (Android app, Windows app, pictures of every screen) are under "Artifacts" of each run.
+name: App
+
+on:
+  push:
+    paths: ["app/**", ".github/workflows/app.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: app
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - uses: subosito/flutter-action@v2
+        with: { flutter-version: "3.50.4", channel: stable, cache: true }
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test
+      - name: Draw every screen
+        run: flutter test --update-goldens tool/screenshots_test.dart
+      - uses: actions/upload-artifact@v4
+        with: { name: screens, path: app/tool/shots }
+      - run: python3 tool/setup_platforms.py
+      - run: flutter build apk --release --target-platform android-arm64
+      - uses: actions/upload-artifact@v4
+        with: { name: vision-assist-android, path: app/build/app/outputs/flutter-apk/app-release.apk }
+
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with: { flutter-version: "3.50.4", channel: stable, cache: true }
+      - run: flutter pub get
+      - run: python tool/setup_platforms.py
+      - run: flutter build windows --release
+      # The whole folder is the app: vision_assist.exe does not run without the files next to it.
+      - uses: actions/upload-artifact@v4
+        with: { name: vision-assist-windows, path: app/build/windows/x64/runner/Release }
