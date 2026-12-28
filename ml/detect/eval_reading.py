@@ -56,11 +56,11 @@ def main():
             continue
         photo = Image.open(PHOTOS / row["photo"]).convert("RGB")
         texts = [text for picture in pictures(way, photo, row, finder) for text in read_texts(ocr, picture)]
-        number, found = route_number(texts), names(" / ".join(text for text, _ in texts))
+        number, found = route_number(texts), names(" / ".join(item.text for item in texts))
         truth = set().union(*(names(place) for place in row["places"].split(";")))
         results.append({"photo": row["photo"], "number": row["number"], "number_read": number, "number_result": judge_number(row["number"], number),
                         "places": "; ".join(sorted(truth)), "places_read": "; ".join(sorted(found)), "places_result": judge_places(truth, found),
-                        "ocr": " / ".join(text for text, _ in texts)})
+                        "ocr": " / ".join(item.text for item in texts)})
     with open(ROOT / "results" / f"bus_reading_{way}.csv", "w", newline="", encoding="utf-8") as f:
         table = csv.DictWriter(f, list(results[0]))
         table.writeheader()

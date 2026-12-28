@@ -14,7 +14,7 @@ from bus_boards import part_of, problems, read_list, yolo_lines  # noqa: E402
 from eval_boards import average_precision, best_limit, hits  # noqa: E402
 from eval_reading import judge_number, judge_places  # noqa: E402
 from find_board import BoardFinder, cut_out, overlap, to_square  # noqa: E402
-from read_board import route_number  # noqa: E402
+from read_board import Text, names_company, route_number, without_company  # noqa: E402
 
 
 class FakeModel:
@@ -63,11 +63,22 @@ assert overlap((0, 0, 10, 10), (5, 0, 15, 10)) == 50 / 150
 assert overlap((0, 0, 10, 10), (20, 20, 30, 30)) == 0
 
 # The route number is the largest text that looks like one. Texts come from the OCR with their height in the picture.
-assert route_number([("காஞ்சிபுரம்", 40), ("157", 60), ("EXP", 60), ("21", 12)]) == "157"
-assert route_number([("T60 தாம்பரம்", 50)]) == "T60" and route_number([("588b", 30)]) == "588B"
-assert route_number([("TN 21 N 1082", 30), ("94450 30516", 30), ("KL.15", 30), ("4330", 30)]) == "", "number plates and phone numbers"
-assert route_number([("சென்னை", 40), ("3.33", 40), ("10:45", 40)]) == "", "times are no route numbers"
+assert route_number([Text("காஞ்சிபுரம்", 40), Text("157", 60), Text("EXP", 60), Text("21", 12)]) == "157"
+assert route_number([Text("T60 தாம்பரம்", 50)]) == "T60" and route_number([Text("588b", 30)]) == "588B"
+assert route_number([Text("TN 21 N 1082", 30), Text("94450 30516", 30), Text("KL.15", 30), Text("4330", 30)]) == "", "number plates and phone numbers"
+assert route_number([Text("சென்னை", 40), Text("3.33", 40), Text("10:45", 40)]) == "", "times are no route numbers"
 assert route_number([]) == ""
+assert route_number([Text("85", 60, score=0.96)]) == "", "a doubtful number is not said"
+assert route_number([Text("391", 60, score=0.8), Text("7", 10)]) == "", "and no smaller number instead of it"
+
+# The company name on the bus also holds a town (its head office). That town is not where the bus goes. The spellings are real OCR mistakes.
+for text in ("தமிழ்நாடு அரெசுப்பேருந்து விழுப்பும்", "ரசுப்பேடுந்து விழுப்பும்", "அரசு போக்துவரத்துக்கழகம் - மதுரை", "TNSTC - MADURAI", "கழகம்"):
+    assert names_company(text), text
+for text in ("மத்திய பேருந்து நிலையம்", "இப்பேருந்தில்", "விழுப்புரம்", "சிதம்பரம்", "விரைவுப்பேருந்து", "சொகுசுப் பேருந்து", "BUS STAND", "157", ""):
+    assert not names_company(text), text
+line = lambda text, left, top: Text(text, 20, (left, top, left + 100, top + 20))  # noqa: E731
+kept = without_company([line("அரசு", 0, 0), line("கழகம்", 110, 2), line("கோவை", 220, 0), line("157", 330, 0), line("சென்னை", 600, 0), line("சேலம்", 110, 60)])
+assert [item.text for item in kept] == ["157", "சென்னை", "சேலம்"], "numbers, texts far away and other lines stay"
 
 # Judging what was read. Saying a wrong number or place is worse than saying nothing, so it is counted separately.
 assert judge_number("157", "157") == "right" and judge_number("ML-75", "ML75") == "right"

@@ -1,30 +1,30 @@
 photo,number,number_read,number_result,places,places_read,places_result,ocr
 bus_boards/bstd_D232.jpg,ML-75,,not found,,,nothing to read,
-bus_boards/bstd_L104.jpg,620K,620K,right,Kanchipuram,Kanchipuram,right,620K / காதசியும் / KANCHIPURAM
-bus_boards/cc_0217141552.jpg,,,nothing to read,Puducherry,Puducherry; Villupuram,wrong,அரசுப்பேருந்து / விழுப்பும் / தமிழ்நாடு / EXP / பச்சர / PUDUCHERRY / ரந்க-விுப்புறம்
+bus_boards/bstd_L104.jpg,620K,,not found,Kanchipuram,Kanchipuram,right,620K / காதசியும் / KANCHIPURAM
+bus_boards/cc_0217141552.jpg,,,nothing to read,Puducherry,Puducherry; Villupuram,wrong,EXP / பச்சர / PUDUCHERRY / ரந்க-விுப்புறம்
 bus_boards/cc_0314e80d12.jpg,82C,,not found,Chengalpattu; Tiruvallur,,not found,C
 bus_boards/cc_0542eac68b.jpg,54,,not found,Poonamallee,,not found,IR
 bus_boards/cc_2a0fb8629f.jpg,,,nothing to read,Bengaluru; Coimbatore,Bengaluru,right,dorlded / BANGALORE
-bus_boards/cc_4808e561e1.jpg,56N,156N,wrong,Broadway; Ennore,Broadway; Ennore,right,எண்ணூார் / பிராட்வே / 156N / ENNORE / BROADWAY
-bus_boards/cc_55cf03eab2.jpg,T60,160,wrong,Chengalpattu; Tambaram,Chengalpattu,right,160 / காம்பறம் / செொங்கல்பட்டு
+bus_boards/cc_4808e561e1.jpg,56N,,not found,Broadway; Ennore,Broadway; Ennore,right,எண்ணூார் / பிராட்வே / 156N / ENNORE / BROADWAY
+bus_boards/cc_55cf03eab2.jpg,T60,,not found,Chengalpattu; Tambaram,Chengalpattu,right,160 / காம்பறம் / செொங்கல்பட்டு
 bus_boards/cc_56b07211c5.jpg,295UD,295,wrong,Nagercoil; Valliyur,Nagercoil; Valliyur,right,நாகர்கோவி / 295 / 295 / வள்ளியூர் / UD / UD / VALLIVOOR / வள்ளியூர் / 295 / UD / VALLIYOOR / தமிழ்தாடு / ரூுச் / விரைவப்பேருந்து / ULTRA D'SLUXE / AIR BUS / VIDEO COACH
-bus_boards/cc_6154395abf.jpg,,,nothing to read,Chennai; Kanchipuram,Villupuram,wrong,ி: மதுருவாாுயல் / EXP / BYPASS / கரஷ்சிபம் / தமிழ்நாடு ஆரசுப்பேருந்து - விழுப்பும் / BY / PASS / ALL / amd: / மதரவயல்
+bus_boards/cc_6154395abf.jpg,,,nothing to read,Chennai; Kanchipuram,,not found,ி: மதுருவாாுயல் / EXP / BYPASS / கரஷ்சிபம் / BY / PASS / ALL / amd: / மதரவயல்
 bus_boards/cc_6719c09b22.jpg,,,nothing to read,,,nothing to read,ELECTRIC BUS
 bus_boards/cc_6f7710e5d2.jpg,157,157,right,Chengalpattu; Kanchipuram,Kanchipuram,right,காஞ்சிபுரம் / EXP / 157 / enfanadoo
-bus_boards/cc_7d74c00597.jpg,102,102,right,Chennai; Vellore,Chennai; Vellore; Villupuram,wrong,சென்னை / 102 / சென்னை / EXP / அரசுப்பேருந்து-விழுப்புாம் / தமிழ்நாடு / வேலுூர் / Tைன / சென்னை / EXP
+bus_boards/cc_7d74c00597.jpg,102,102,right,Chennai; Vellore,Chennai; Vellore,right,சென்னை / 102 / சென்னை / EXP / வேலுூர் / Tைன / சென்னை / EXP
 bus_boards/cc_87994ca440.jpg,,,nothing to read,Chennai; Trichy,Chennai; Trichy,right,விரைவுப்பேருந்து / திருச்சி / EXP / திருச்சி / சென்னை
 bus_boards/cc_920d63d206.jpg,576,,not found,,,nothing to read,.சளிர்காதன சொகுசுப் பேருந்து / மாந்கர்
 bus_boards/cc_9c2deaa414.jpg,A18,A18,right,,,nothing to read,BUS / A.18 / AIR / A18 / CBELOVE / BSIII / சொகுசுப்பேருந்து
 bus_boards/cc_aa746081c9.jpg,1B,,not found,,,nothing to read,
 bus_boards/cc_af8f333522.jpg,,,nothing to read,Villupuram,Villupuram,right,விழுப்புரம் / EXP
-bus_boards/cc_b71f021f17.jpg,52B,5,wrong,,,nothing to read,5 / மாநக்பபேந்ந்து
+bus_boards/cc_b71f021f17.jpg,52B,,not found,,,nothing to read,5 / மாநக்பபேந்ந்து
 bus_boards/cc_cf4afb1e3e.jpg,588B,,not found,,,nothing to read,
 bus_boards/cc_d8a9c04cde.jpg,,,nothing to read,Pollachi,,not found,
 bus_boards/cc_d8fc9aaa76.jpg,4,,not found,,,nothing to read,
-bus_boards/cc_e1126fe3c5.jpg,11A,11A,right,T. Nagar,T. Nagar,right,"11A / வள்ளலார் நகர் - தி.நதர் / ஸ்டேசன், / பாரிமுனை, / சென்டீரல், L.I.C, / D.M.S, / தேனாம்பேட்டை, பாண்டபவார்"
+bus_boards/cc_e1126fe3c5.jpg,11A,,not found,T. Nagar,T. Nagar,right,"11A / வள்ளலார் நகர் - தி.நதர் / ஸ்டேசன், / பாரிமுனை, / சென்டீரல், L.I.C, / D.M.S, / தேனாம்பேட்டை, பாண்டபவார்"
 bus_boards/cc_e4153c63e5.jpg,,,nothing to read,,,nothing to read,ANG
 bus_boards/cc_e4b68c7680.jpg,A35,,not found,Pattukkottai,,not found,
-bus_boards/cc_ebc1776d20.jpg,303,3OS,wrong,Chennai; Hosur; Vellore,Chennai; Vellore; Villupuram,wrong,வேல்ுசர் / வேல்ூசர் / செல்னை / 3OS / சென்னை / தமிழ்நாடு அரெசுப்பேருந்து /  விழுப்பும்
+bus_boards/cc_ebc1776d20.jpg,303,,not found,Chennai; Hosur; Vellore,Chennai; Vellore,right,வேல்ுசர் / வேல்ூசர் / செல்னை / 3OS / சென்னை
 bus_boards/cc_f3113fb094.jpg,303,,not found,Chennai; Hosur,Chennai,right,EXPRESS / சென்னை / ஓசர்
 bus_boards/cc_fb556da690.jpg,,,nothing to read,Gobichettipalayam; Madurai; Sivaganga; Tiruppur,Sivaganga,right,கேபி / பத் / சிவகங்கை / அரசு /  கோலை / கோப் / மதஒ
 bus_boards/flickr_2225259927.jpg,88C,88C,right,Kundrathur,,not found,88C / உயர்துன்றம் / MUNDNOATHURFNUROGSNTENT / HIGH COURT

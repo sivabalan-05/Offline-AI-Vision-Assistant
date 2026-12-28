@@ -66,10 +66,14 @@ Result: all base models 18–24 % on 50 photos (23–33 % on the first 30); none
   |---|---|---|
   | whole photo | 6 / 19 / 3 | 9 / 7 / 5 |
   | boards found by the detector | 7 / 5 / 10 | 11 / 4 / 5 |
-  | boards marked by hand (best possible) | 11 / 3 / 8 | 15 / 1 / 4 |
+  | boards found, with the two rules below | **5 / 1 / 16** | **13 / 1 / 6** |
+  | boards marked by hand, with the two rules | 5 / 2 / 15 | 15 / 1 / 4 |
 
-  So the detector mainly stops wrong route numbers (19 → 5). ⬜ All 4 wrong places are "Villupuram" from the company name on the bus
-  ("தமிழ்நாடு அரசுப்பேருந்து - விழுப்புரம்"): leave out places in the line with the company name, and check this on photos that are not in the test.
+  ✅ Two rules (2026-12-28, `ml/detect/read_board.py`), both set on training and validation photos, not on the test photos:
+  1. The town beside the bus company's name ("தமிழ்நாடு அரசுப்பேருந்து - விழுப்புரம்", "TNSTC - MADURAI") is the head office, so it is left out.
+     The mistake was first seen on the test photos, so the places row is a little too good; the rule was made with 11 other photos.
+  2. A route number needs an OCR score of 0.97. Of 21 numbers checked by eye this keeps 10 of 13 right ones and none of 8 wrong ones.
+     It says "not found" more often, but a wrong bus number is worse. The last wrong one is 295 for "295 UD".
   ⬜ Not in the app yet.
   Other way: put the drawn boards on real bus photos with other numbers around.
 - ✅ 500M model on the same data (`sivabala05/vision-assist-train`, private), 2026-12-25, a bit over 2 hours: notebook
