@@ -3,7 +3,7 @@
 Usage: python app/tool/make_clips.py ml ml_IN-google-medium.onnx mlf_06469
 Needs:  pip install piper-tts lameenc, and the voice file with its .json from huggingface.co/rhasspy/piper-voices
 
-It reads every sentence from assets/speech/sentences.json and writes one small MP3 per sentence.
+It reads every sentence from assets/speech/sentences.json and writes one small MP3 for each sentence that has none yet.
 Nothing is trained here: a finished voice only reads the sentences aloud.
 """
 
@@ -58,6 +58,8 @@ def main(lang, model, speaker=None):
     folder.mkdir(exist_ok=True)
     seconds = size = 0
     for english, spoken in sentences.items():
+        if (folder / file_name(english)).exists():
+            continue  # delete a recording to make it again
         text = spoken[lang].replace("{x}", "").strip()  # a name is spoken separately
         sound = np.concatenate([part.audio_float_array for part in voice.synthesize(text, settings)])
         sound = tidy(sound, voice.config.sample_rate)
@@ -65,7 +67,7 @@ def main(lang, model, speaker=None):
         (folder / file_name(english)).write_bytes(data)
         seconds += len(sound) / voice.config.sample_rate
         size += len(data)
-    print(f"{lang}: {len(sentences)} clips, {seconds:.0f} seconds, {size // 1024} KB")
+    print(f"{lang}: {len(sentences)} sentences, new recordings: {seconds:.0f} seconds, {size // 1024} KB")
 
 
 if __name__ == "__main__":

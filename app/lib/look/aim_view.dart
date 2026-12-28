@@ -6,15 +6,17 @@ import '../design/palette.dart';
 import '../design/pressable.dart';
 import '../design/sea.dart';
 import '../design/signs.dart';
+import '../modes.dart';
 import '../speech.dart';
 import '../words.dart';
 import 'aimer.dart';
 
-/// The camera picture with one round lens in the middle: bring the note into it. A dark drop on its edge points
+/// The camera picture with one round lens in the middle: bring the note or the bus into it. A dark drop on its edge points
 /// where to go. When the aim is right, the lens fills with light.
 class AimView extends StatelessWidget {
   const AimView({
     super.key,
+    this.mode = Mode.currency,
     required this.aim,
     required this.preview,
     required this.lightOn,
@@ -23,6 +25,7 @@ class AimView extends StatelessWidget {
     required this.onLight,
   });
 
+  final Mode mode;
   final Aim aim;
   final Widget preview;
   final bool lightOn;
@@ -32,8 +35,8 @@ class AimView extends StatelessWidget {
   /// null on a computer, which has no light. There the button takes the photo instead.
   final VoidCallback? onLight;
 
-  static String textFor(Aim aim) => switch (aim) {
-        Aim.searching => Words.findNote,
+  static String textFor(Aim aim, Mode mode) => switch (aim) {
+        Aim.searching => mode == Mode.bus ? Words.findBus : Words.findNote,
         Aim.tooDark => Words.tooDark,
         Aim.left => Words.left,
         Aim.right => Words.right,
@@ -45,7 +48,7 @@ class AimView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final word = textFor(aim);
+    final word = textFor(aim, mode);
     final lens = LayoutBuilder(
       builder: (context, box) => Center(child: _Lens(aim: aim, size: (box.biggest.shortestSide * .82).clamp(0.0, 420.0))),
     );

@@ -26,13 +26,16 @@ enum Lang {
 
 /// One thing to show and to say: a sentence from `Words`, sometimes with a word or a name for its {x}.
 class Line {
-  const Line(this.sentence, [this.x]);
+  const Line(this.sentence, [this.x, this.tamil]);
 
   /// Only a name that the user wrote, such as "Dolo 650".
   const Line.name(String name) : this('{x}', name);
 
   final String sentence;
   final String? x;
+
+  /// How the name for {x} is written in Tamil, for the Tamil voice.
+  final String? tamil;
 
   /// The English text for the screen.
   String get text => x == null ? sentence : sentence.replaceFirst('{x}', x!);
@@ -53,7 +56,7 @@ class Sentences {
   String text(List<Line> lines, Lang lang) {
     final said = [
       for (final line in lines)
-        line.x == null ? _say(line.sentence, lang) : _say(line.sentence, lang).replaceFirst('{x}', _say(line.x!, lang)),
+        line.x == null ? _say(line.sentence, lang) : _say(line.sentence, lang).replaceFirst('{x}', lang == Lang.tamil && line.tamil != null ? line.tamil! : _say(line.x!, lang)),
     ];
     // A full stop between two sentences, so that the voice makes a pause.
     return [

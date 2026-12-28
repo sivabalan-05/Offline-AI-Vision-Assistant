@@ -11,6 +11,8 @@ import 'device/pulse.dart';
 import 'device/reminders.dart';
 import 'device/store.dart';
 import 'device/voice.dart';
+import 'read/bus/bus_reader.dart';
+import 'read/models.dart';
 import 'read/money_reader.dart';
 import 'screens/home_screen.dart';
 import 'screens/voice_screen.dart';
@@ -30,6 +32,7 @@ Future<void> main() async {
     pulse: pulseForThisDevice(),
     reminders: reminders,
     money: OnnxMoneyReader(),
+    bus: OnDeviceBusReader(OnnxModels()),
   );
   await model.load();
   await Sea.load();

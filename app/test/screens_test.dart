@@ -4,7 +4,9 @@ import 'package:vision_assist/app_model.dart';
 import 'package:vision_assist/device/voice.dart';
 import 'package:vision_assist/main.dart';
 import 'package:vision_assist/screens/add_tablet_screen.dart';
+import 'package:vision_assist/read/bus/bus_reader.dart';
 import 'package:vision_assist/screens/answer_screen.dart';
+import 'package:vision_assist/screens/bus_screen.dart';
 import 'package:vision_assist/screens/home_screen.dart';
 import 'package:vision_assist/screens/settings_screen.dart';
 import 'package:vision_assist/screens/tablets_screen.dart';
@@ -40,9 +42,9 @@ void main() {
   testWidgets('a mode without a model says so and never gives an answer', (tester) async {
     final app = await fakeApp();
     await show(tester, app);
-    await tester.tap(find.bySemanticsLabel('Bus'));
+    await tester.tap(find.bySemanticsLabel('Medicine'));
     await tester.pumpAndSettle();
-    expect(app.said.last, 'Not ready yet Bus does not work yet. Money works now.');
+    expect(app.said.last, 'Not ready yet Medicine does not work yet. Money and Bus work now.');
     expect(app.felt.soft, 4);
     await tester.tap(find.text('Home'));
     await tester.pumpAndSettle();
@@ -70,6 +72,15 @@ void main() {
     await tester.tap(find.bySemanticsLabel('500 rupees'));
     await tester.pump(const Duration(seconds: 3));
     expect(app.said, ['500 rupees', '500 rupees']);
+  });
+
+  testWidgets('a bus answer says the number, the places and to ask someone; a doubtful number is not guessed', (tester) async {
+    final app = await fakeApp();
+    await show(tester, app, BusScreen(answer: BusAnswer('157', [vellore]), again: (_) {}));
+    expect(app.said, ['Bus number 157 On the board: Vellore Ask someone to be sure']);
+    expect(find.text('157'), findsOneWidget);
+    await show(tester, app, BusScreen(key: UniqueKey(), answer: BusAnswer(null, [vellore]), again: (_) {}));
+    expect(app.said.last, 'Number not clear On the board: Vellore Ask someone to be sure');
   });
 
   testWidgets('a 1-0-1 tablet gives a morning and a night reminder', (tester) async {

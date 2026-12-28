@@ -21,7 +21,7 @@ abstract final class Words {
         Mode.scene => 'Tells you what is in front of you',
       };
   static const notReady = 'Not ready yet';
-  static const notReadyHelp = '{x} does not work yet. Money works now.';
+  static const notReadyHelp = '{x} does not work yet. Money and Bus work now.';
   static const settings = 'Settings';
   static const home = 'Home';
 
@@ -48,6 +48,15 @@ abstract final class Words {
   static const noModel = 'Money reader is missing';
   static const noModelHelp = 'Install the app again to get it back.';
   static const again = 'Again';
+
+  // Bus
+  static const findBus = 'Show the front of the bus';
+  static const busNumber = 'Bus number {x}';
+  static const noNumber = 'Number not clear';
+  static const onTheBoard = 'On the board: {x}';
+  static const askToBeSure = 'Ask someone to be sure';
+  static const busNotSureHelp = 'Point at the front of the bus and try again.';
+  static const noBusModel = 'Bus reader is missing';
 
   // Tablet times
   static const tabletTimes = 'Tablet times';

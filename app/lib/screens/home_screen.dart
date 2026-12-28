@@ -75,7 +75,7 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver, Ro
   void _push(Widget screen) => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => screen));
 
   void _open(Mode mode) => _push(mode.ready
-      ? const LookScreen()
+      ? LookScreen(mode: mode)
       : MessageScreen(title: Words.notReady, help: Line(Words.notReadyHelp, Words.mode(mode)), sign: signOf(mode)));
 
   /// Without a screen reader, sliding a finger over the glass says each word. Lifting it opens nothing.

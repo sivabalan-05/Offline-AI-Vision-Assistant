@@ -10,7 +10,10 @@ import 'package:vision_assist/design/sea.dart';
 import 'package:vision_assist/look/aim_view.dart';
 import 'package:vision_assist/look/aimer.dart';
 import 'package:vision_assist/screens/add_tablet_screen.dart';
+import 'package:vision_assist/read/bus/bus_reader.dart';
+import 'package:vision_assist/read/bus/place_match.dart';
 import 'package:vision_assist/screens/answer_screen.dart';
+import 'package:vision_assist/screens/bus_screen.dart';
 import 'package:vision_assist/screens/home_screen.dart';
 import 'package:vision_assist/screens/message_screen.dart';
 import 'package:vision_assist/screens/settings_screen.dart';
@@ -60,6 +63,7 @@ void main() {
       );
 
   void again(BuildContext _) {}
+  final chennai = Place('Chennai', '', .8, const []);
 
   shot('voice', const VoiceScreen());
   shot('home', const HomeScreen());
@@ -70,6 +74,8 @@ void main() {
   for (final value in [10, 20, 50, 100, 200, 500, 2000]) {
     shot('note_$value', AnswerScreen(value: value, again: again));
   }
+  shot('bus', BusScreen(answer: BusAnswer('102', [vellore, chennai]), again: again));
+  shot('bus_no_number', BusScreen(answer: BusAnswer(null, [vellore, chennai]), again: again), dark: true);
   shot('not_sure', MessageScreen(title: Words.notSure, help: const Line(Words.notSureHelp), again: again));
   shot('tablets', const TabletsScreen());
   shot('add_tablet', const AddTabletScreen());

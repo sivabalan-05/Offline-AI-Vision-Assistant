@@ -79,6 +79,13 @@ void main() {
     }
   });
 
+  test('the Tamil voice gets the Tamil name of a place, the screen and the other voices the English one', () {
+    final line = Line(Words.onTheBoard, vellore.english, vellore.tamil);
+    expect(line.text, 'On the board: Vellore');
+    expect(sentences.text([line], Lang.tamil), startsWith(vellore.tamil));
+    expect(sentences.text([line], Lang.hindi), startsWith('Vellore'));
+  });
+
   test('there is a pause between two sentences', () {
     expect(sentences.text(const [Line(Words.notSure), Line(Words.notSureHelp)], Lang.english),
         'Not sure. Open out one note, hold it in good light and try again.');

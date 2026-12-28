@@ -6,13 +6,25 @@ Malayalam or Hindi. Everything runs on the device, without internet.
 ## What works in the code
 - **Money:** live camera, spoken aiming, automatic photo, rupee-note model (`assets/models/currency_mobilenet.onnx`), "not sure" below 80 %.
 - **Tablet times:** daily reminders entered like a "1-0-1" prescription, and "taken" marks.
-- **Bus, Medicine, Read, Around me:** say "Not ready yet". The app never makes up an answer. When a model is ready, change `lib/modes.dart` and `lib/look/look_screen.dart`.
+- **Bus:** the detector looks for the route board in the live picture and guides to it, then the app takes the photo, cuts the boards out, reads
+  them (Tamil and English) and says the number and the places. A doubtful number is not said, and it always adds "Ask someone to be sure".
+- **Medicine, Read, Around me:** say "Not ready yet". The app never makes up an answer. When a model is ready, change `lib/modes.dart` and `lib/look/look_screen.dart`.
+
+## How Bus reads a board (for the viva)
+1. `lib/read/bus/board_finder.dart`: YOLO26n finds the boards. Each board is cut out and enlarged.
+2. `text_finder.dart`: the first PaddleOCR model marks where text is; we put the smallest turned box around each text.
+3. `text_reader.dart`: the second model reads each strip letter by letter and says how sure it is.
+4. `bus_texts.dart`: leaves out the bus company with its town, and takes the largest text that looks like a number, only if the OCR is 97 % sure.
+5. `place_match.dart`: compares the words with 1,337 known places, so small reading mistakes do not matter.
+
+These are the same steps and limits as in `ml/detect/`. `tool/bus_check_test.dart` runs this code with the real models on the 33 test photos:
+the same number as Python on 30 and the same places on 30 (`results/bus_reading_app.csv`).
 
 ## The voice (for the viva)
 1. Every text on the screen is an English sentence in `lib/words.dart`.
 2. `assets/speech/sentences.json` says how each one sounds in Tamil, Malayalam and Hindi. A test checks that none is missing.
 3. The app first looks for the **device's own voice**. If the device has none, it plays **our recordings** (Tamil and Malayalam,
-   115 short clips each). Names such as "Dolo 650" are then read by the English voice.
+   122 short clips each). Names such as "Dolo 650" are then read by the English voice.
 4. Hindi has no recordings, so it needs a Hindi voice on the device. If there is none, the app says so and speaks English.
 5. TalkBack and VoiceOver get the labels in the language of the voice. With a screen reader on, the app does not read titles a second time.
 
@@ -51,7 +63,7 @@ computer-made for this app. The first look ("Paving") is in git, commit `6d20ae2
 | `lib/device/` | voice, vibration, storage, reminders |
 | `shaders/`, `assets/sea/` | the glass program, and the pictures behind it (each also as a small blurred copy) |
 | `lib/look/` | camera, `frame_meter.dart` (light, detail, position), `aimer.dart` (left / right / hold still) |
-| `lib/read/` | prepares the photo and runs the rupee model |
+| `lib/read/` | prepares the photo and runs the rupee model; `bus/` reads bus boards |
 | `lib/tablets/`, `lib/screens/` | tablet times; the screens |
 | `test/` | tests; `tool/screenshots_test.dart` draws every screen |
 
@@ -61,7 +73,7 @@ computer-made for this app. The first look ("Paving") is in git, commit `6d20ae2
 With Flutter installed: `python3 tool/setup_platforms.py` makes the Android, iPhone and Windows folders, then `flutter run`.
 A Windows computer also needs Visual Studio with "Desktop development with C++", and NuGet (`winget install Microsoft.NuGet`).
 
-The rupee-note model `assets/models/currency_mobilenet.onnx` (6 MB) is in git, so that the builds have it. It is the only model there; all others stay
-out of git. After a new training, copy it again from `models/` and add it with `git add -f`. Without it the app says "Money reader is missing".
+The rupee-note model `assets/models/currency_mobilenet.onnx` (6 MB) is in git, so that the builds have it. It is the only model in git; all others stay
+out of git. Bus needs three more (22 MB): `python ml/detect/export_app.py` puts them there. Without them the app says "Bus reader is missing". After a new training, copy it again from `models/` and add it with `git add -f`. Without it the app says "Money reader is missing".
 It was trained on photos from two open sets, both CC BY 4.0, which must be named in the report: "Indian Currency Dataset", Mendeley Data 8ckhkssyn3,
 and "Indian Currency Dataset", doi 10.17632/48ympv8jjf.1.

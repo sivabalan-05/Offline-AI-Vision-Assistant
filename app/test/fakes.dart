@@ -1,12 +1,16 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:math';
 
 import 'package:vision_assist/app_model.dart';
 import 'package:vision_assist/device/pulse.dart';
 import 'package:vision_assist/device/reminders.dart';
 import 'package:vision_assist/device/store.dart';
 import 'package:vision_assist/device/voice.dart';
+import 'package:vision_assist/read/bus/bus_reader.dart';
+import 'package:vision_assist/read/bus/place_match.dart';
 import 'package:vision_assist/read/money_reader.dart';
+import 'package:vision_assist/read/picture.dart';
 import 'package:vision_assist/speech.dart';
 import 'package:vision_assist/tablets/dose.dart';
 
@@ -87,6 +91,18 @@ class FakeMoney implements MoneyReader {
   Future<int?> read(File photo) async => 500;
 }
 
+/// A place with its Tamil name.
+final vellore = Place('Vellore', '\u0BB5\u0BC7\u0BB2\u0BC2\u0BB0\u0BCD', .8, const ['vellore']);
+
+class FakeBus implements BusReader {
+  @override
+  Future<bool> prepare() async => true;
+  @override
+  Future<Point<double>?> find(Picture frame) async => null;
+  @override
+  Future<BusAnswer?> read(File photo) async => null;
+}
+
 Future<AppModel> fakeApp({
   Lang? lang = Lang.english,
   VoiceKind kind = VoiceKind.device,
@@ -101,6 +117,7 @@ Future<AppModel> fakeApp({
     pulse: FakePulse(),
     reminders: reminders ?? FakeReminders(),
     money: FakeMoney(),
+    bus: FakeBus(),
     now: () => DateTime(2026, 12, 25, 10),
   );
   if (lang != null) await app.chooseLang(lang);

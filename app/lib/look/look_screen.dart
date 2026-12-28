@@ -8,17 +8,22 @@ import 'package:material_ui/material_ui.dart';
 import '../app_model.dart';
 import '../design/signs.dart';
 import '../device/device.dart';
+import '../modes.dart';
 import '../screens/answer_screen.dart';
+import '../screens/bus_screen.dart';
 import '../screens/message_screen.dart';
 import '../speech.dart';
 import '../words.dart';
 import 'aim_view.dart';
 import 'aimer.dart';
 import 'frame_meter.dart';
+import 'frame_picture.dart';
 
 /// The live camera. It guides the user by voice and by touch, then takes the photo by itself.
 class LookScreen extends StatefulWidget {
-  const LookScreen({super.key});
+  const LookScreen({super.key, this.mode = Mode.currency});
+
+  final Mode mode;
 
   @override
   State<LookScreen> createState() => _LookScreenState();
@@ -30,15 +35,19 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
 
   late final AppModel _app = App.read(context);
   CameraController? _camera;
-  Aimer _aimer = Aimer();
+  late Aimer _aimer = _newAimer();
   Aim _aim = Aim.searching;
   bool _light = false;
   bool _triedLight = false;
   bool _starting = false;
   bool _busy = false;
+  bool _finding = false; // the detector is looking at a frame
   DateTime _lastFrame = DateTime(0);
   DateTime _lastSpeech = DateTime(0);
   Aim? _spoken;
+
+  bool get _bus => widget.mode == Mode.bus;
+  Aimer _newAimer() => _bus ? Aimer.forBoards() : Aimer();
 
   @override
   void initState() {
@@ -74,8 +83,8 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
     if (_starting) return;
     _starting = true;
     try {
-      if (!await _app.money.prepare()) {
-        _replace(const MessageScreen(title: Words.noModel, help: Line(Words.noModelHelp)));
+      if (!await (_bus ? _app.bus.prepare() : _app.money.prepare())) {
+        _replace(MessageScreen(title: _bus ? Words.noBusModel : Words.noModel, help: const Line(Words.noModelHelp)));
         return;
       }
       final cameras = await availableCameras();
@@ -89,7 +98,7 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
         await camera.dispose();
         return;
       }
-      _aimer = Aimer();
+      _aimer = _newAimer();
       _busy = false;
       setState(() => _camera = camera);
       await camera.startImageStream(_onFrame);
@@ -107,9 +116,30 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
 
   void _onFrame(CameraImage image) {
     final now = DateTime.now();
-    if (_busy || !mounted || now.difference(_lastFrame) < _frameGap) return;
+    if (_busy || _finding || !mounted || now.difference(_lastFrame) < _frameGap) return;
     _lastFrame = now;
-    final aim = _aimer.step(_measure(image));
+    _bus ? _findBoard(image, _measure(image).light) : _follow(_measure(image));
+  }
+
+  /// Follows the board that the detector finds. Frames that come meanwhile are left out.
+  Future<void> _findBoard(CameraImage image, double light) async {
+    _finding = true;
+    final camera = _camera!;
+    final onSide = image.format.group == ImageFormatGroup.bgra8888 ? 0 : camera.description.sensorOrientation ~/ 90;
+    try {
+      final board = await _app.bus.find(await compute(framePicture, FrameCopy.of(image, quarters: onSide)));
+      if (!mounted || _busy || camera != _camera) return; // stopped meanwhile
+      _follow(FrameReading(light: light, detail: board == null ? 0 : 1, x: board?.x ?? 0, y: board?.y ?? 0));
+    } catch (e) {
+      debugPrint('Frame not searched: $e'); // the user can still take the photo by hand
+    } finally {
+      _finding = false;
+    }
+  }
+
+  void _follow(FrameReading reading) {
+    final now = DateTime.now();
+    final aim = _aimer.step(reading);
     if (aim != _aim) setState(() => _aim = aim);
     if (aim == Aim.ready) {
       _takePhoto();
@@ -141,7 +171,7 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
     if (quietFor < _speechGap || (aim == _spoken && quietFor < _speechGap * 3)) return;
     _lastSpeech = now;
     _spoken = aim;
-    _app.say(AimView.textFor(aim));
+    _app.say(AimView.textFor(aim, widget.mode));
     aim == Aim.tooDark ? _app.pulse.care() : _app.pulse.edge();
   }
 
@@ -166,9 +196,14 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
     try {
       if (camera.value.isStreamingImages) await camera.stopImageStream();
       photo = File((await camera.takePicture()).path);
-      final value = await _app.money.read(photo);
       picture = photo.readAsBytesSync();
-      _replace(value == null ? _notSure(picture) : AnswerScreen(value: value, photo: picture, again: _again));
+      if (_bus) {
+        final answer = await _app.bus.read(photo);
+        _replace(answer == null ? _notSure(picture) : BusScreen(answer: answer, photo: picture, again: _again));
+      } else {
+        final value = await _app.money.read(photo);
+        _replace(value == null ? _notSure(picture) : AnswerScreen(value: value, photo: picture, again: _again));
+      }
     } catch (e) {
       debugPrint('Photo not read: $e');
       _replace(_notSure(picture));
@@ -178,11 +213,14 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
     }
   }
 
-  static MessageScreen _notSure(Uint8List? photo) =>
-      MessageScreen(title: Words.notSure, help: const Line(Words.notSureHelp), photo: photo, again: _again);
+  MessageScreen _notSure(Uint8List? photo) =>
+      MessageScreen(title: Words.notSure, help: Line(_bus ? Words.busNotSureHelp : Words.notSureHelp), photo: photo, again: _again);
 
-  static void _again(BuildContext context) =>
-      Navigator.of(context).pushReplacement(MaterialPageRoute<void>(builder: (_) => const LookScreen()));
+  void Function(BuildContext) get _again {
+    final mode = widget.mode; // this screen is gone when the button is pressed
+    return (context) =>
+        Navigator.of(context).pushReplacement(MaterialPageRoute<void>(builder: (_) => LookScreen(mode: mode)));
+  }
 
   Widget _preview() {
     final camera = _camera;
@@ -200,6 +238,7 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
   @override
   Widget build(BuildContext context) => Scaffold(
         body: AimView(
+          mode: widget.mode,
           aim: _aim,
           preview: _preview(),
           lightOn: _light,

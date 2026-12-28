@@ -1,7 +1,7 @@
 /// The five things the camera can read. The names match `ml/baseline/prompts.py`.
 enum Mode {
   currency(ready: true),
-  bus(ready: false),
+  bus(ready: true),
   medicine(ready: false),
   text(ready: false),
   scene(ready: false);

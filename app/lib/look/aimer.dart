@@ -5,14 +5,20 @@ enum Aim { searching, tooDark, left, right, up, down, holdStill, ready }
 
 /// Turns frame readings into calm guidance. It takes the photo when several good frames follow each other.
 ///
-/// It follows the most detailed part of the picture. The YOLO detector will give the real object later;
-/// only this class has to change then. The limits below are first guesses, to be tuned on the three phones.
+/// For money it follows the most detailed part of the picture, for a bus the board that the detector found.
+/// The limits below are first guesses, to be tuned on the three phones.
 class Aimer {
+  Aimer() : offCentre = .28, stillness = .12, goodFramesNeeded = 5;
+
+  /// The detector needs longer for each frame, and a board can be read anywhere in the photo, not only in the middle.
+  Aimer.forBoards() : offCentre = .7, stillness = .3, goodFramesNeeded = 2;
+
   static const darkest = 0.12;
   static const leastDetail = 0.012;
-  static const offCentre = 0.28;
-  static const goodFramesNeeded = 5;
   static const framesToChange = 2;
+
+  final double offCentre, stillness;
+  final int goodFramesNeeded;
 
   int _good = 0;
   int _sameSeen = 0;
@@ -41,7 +47,7 @@ class Aimer {
       return r.y < 0 ? Aim.up : Aim.down;
     }
     final before = _previous;
-    final moving = before == null || (r.x - before.x).abs() + (r.y - before.y).abs() > 0.12;
+    final moving = before == null || (r.x - before.x).abs() + (r.y - before.y).abs() > stillness;
     return moving ? Aim.searching : Aim.holdStill;
   }
 }

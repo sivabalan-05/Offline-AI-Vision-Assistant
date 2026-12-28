@@ -7,6 +7,7 @@ import 'device/pulse.dart';
 import 'device/reminders.dart';
 import 'device/store.dart';
 import 'device/voice.dart';
+import 'read/bus/bus_reader.dart';
 import 'read/money_reader.dart';
 import 'speech.dart';
 import 'tablets/dose.dart';
@@ -21,6 +22,7 @@ class AppModel extends ChangeNotifier {
     required this.pulse,
     required this.reminders,
     required this.money,
+    required this.bus,
     DateTime Function()? now,
   }) : _now = now ?? DateTime.now;
 
@@ -30,6 +32,7 @@ class AppModel extends ChangeNotifier {
   final Pulse pulse;
   final Reminders reminders;
   final MoneyReader money;
+  final BusReader bus;
   final DateTime Function() _now;
 
   static const slowest = 0.2, fastest = 0.9;

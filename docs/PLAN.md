@@ -74,7 +74,7 @@ Result: all base models 18–24 % on 50 photos (23–33 % on the first 30); none
      The mistake was first seen on the test photos, so the places row is a little too good; the rule was made with 11 other photos.
   2. A route number needs an OCR score of 0.97. Of 21 numbers checked by eye this keeps 10 of 13 right ones and none of 8 wrong ones.
      It says "not found" more often, but a wrong bus number is worse. The last wrong one is 295 for "295 UD".
-  ⬜ Not in the app yet.
+  ✅ In the app since 2026-12-28 (see Phase 4).
   Other way: put the drawn boards on real bus photos with other numbers around.
 - ✅ 500M model on the same data (`sivabala05/vision-assist-train`, private), 2026-12-25, a bit over 2 hours: notebook
   `sivabala05/vision-assist-500m`, sent from `data/kaggle/run500/`. Validation: 82 → 163 right of 203 (40.4 % → 80.3 %). That is better than the
@@ -100,7 +100,7 @@ Result: all base models 18–24 % on 50 photos (23–33 % on the first 30); none
 
 ## Phase 4 — Flutter app, core (Weeks 10–13) 🔄
 - 🔄 First version written (2026-12-25), see `app/README.md`: home, voice choice, settings, camera guidance by voice and vibration,
-  rupee-note answer, tablet times with daily reminders. The other four modes say "Not ready yet". Photo preparation
+  rupee-note answer, tablet times with daily reminders. Medicine, Read and Around me say "Not ready yet". Photo preparation
   gives the same answer as Python on 12 of 12 test notes.
 - ✅ English only on the screen; the voice speaks Tamil, English, Malayalam or Hindi. ✅ Code for Windows next to Android and iPhone.
 - ✅ Code check clean, 43 app tests pass on the Mac (pretend phone and pretend Windows computer). ✅ Android and Windows apps built on GitHub (2026-12-27), with the rupee-note model inside. ⬜ Not yet tried on a real device.
@@ -108,7 +108,11 @@ Result: all base models 18–24 % on 50 photos (23–33 % on the first 30); none
   screens. The pieces do not flow from one screen to the next as on the preview page; the screens fade. ⬜ Time the glass on the Samsung M31.
 - ⬜ Tamil, Malayalam and Hindi sentences (`app/assets/speech/sentences.json`) need a check by people who speak them.
 - ⬜ Next: install it on the Samsung M31 (files: GitHub → Actions → newest App run → Artifacts), then tune the limits in `app/lib/look/aimer.dart` on the three phones.
-- ⬜ Still missing: YOLO detector (aiming now follows the most detailed part of the picture), volume button, voice commands.
+- ✅ Bus in the app (2026-12-28, `app/lib/read/bus/`): the detector guides to the board, then OCR reads it on the device. The app's own code on the 33
+  test photos: numbers 6 right, 1 wrong, 15 not found; places 13 right, 2 wrong, 5 not found (`results/bus_reading_app.csv`). 59 app tests pass.
+  ⬜ Not tried on a phone: how long one photo takes on the Samsung M31, and the live aiming at a moving bus.
+  ⬜ The three bus models (22 MB) are not in git, so the builds on GitHub do not have them yet.
+- ⬜ Still missing: volume button, voice commands.
 - One Flutter codebase for Android (Samsung M31), iPhone (17 Pro, 12) and Windows.
 - Live camera, tiny detector + quality check, beep/vibration guidance, auto-capture.
 - Mode router, on-device VLM (llama.cpp), confidence/safety check, TTS in four languages.

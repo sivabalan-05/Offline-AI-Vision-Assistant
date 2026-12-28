@@ -46,10 +46,11 @@ void main() {
   onWindows('Tab says where you are, Enter opens it, Escape goes back', (tester) async {
     final app = await fakeApp();
     await open(tester, app);
-    await tester.sendKeyEvent(LogicalKeyboardKey.tab);
-    await tester.sendKeyEvent(LogicalKeyboardKey.tab);
+    for (var i = 0; i < 3; i++) {
+      await tester.sendKeyEvent(LogicalKeyboardKey.tab);
+    }
     await tester.pumpAndSettle();
-    expect(app.said, ['Money', 'Bus']);
+    expect(app.said, ['Money', 'Bus', 'Medicine']);
     await tester.sendKeyEvent(LogicalKeyboardKey.enter);
     await tester.pumpAndSettle();
     expect(find.byType(MessageScreen), findsOneWidget);
