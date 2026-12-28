@@ -20,7 +20,8 @@ For the next session or model taking over. First read `CLAUDE.md` (project conte
 
 ## In git
 Everything up to 2026-12-27 is committed. Models, photos and the Kaggle packs are ignored by git on purpose.
-One exception (Sivabalan, 2026-12-27): the small rupee-note model in `app/assets/models/`, so that the GitHub builds can read money.
+One exception (Sivabalan, 2026-12-27 and 2026-12-28): the four small models in `app/assets/models/` (rupee notes, bus board, two text readers),
+so that the GitHub builds can read money and buses. The repo is public, licence AGPL-3.0 (`LICENSE`; parts by others: README).
 The first look of the app ("Paving") is kept in commit `6d20ae2`.
 
 ## Next steps (in order)
@@ -41,9 +42,9 @@ The first look of the app ("Paving") is kept in commit `6d20ae2`.
    ✅ Medicine names (2026-12-26): `ml/ocr/medicine_match.py` picks the name out of the OCR text, with lists from `ml/data/make_medicine_names.py`.
    On 115 new photos: 62 right, 1 wrong, 38 without a name (`python ml/ocr/eval_medicine_match.py`). A date should need an OCR score of 0.9.
    ✅ Bus board detector, second Kaggle run (2026-12-27): 22 of 48 test boards found (first run 8). Model: `models/bus_board_yolo26n.onnx` (640 px,
-   not in git, download it from the Kaggle notebook). With it and two safety rules (2026-12-28) the
+   in git only as `app/assets/models/bus_board_yolo26n.onnx`). With it and two safety rules (2026-12-28) the
    reading of 33 test photos gives 1 wrong route number and 1 wrong place; from the whole photo it was 19 and 7 (table in PLAN).
-   ✅ Bus works in the app's code (2026-12-28, `app/README.md`). **Next:** try it on the M31; the builds need the three bus models.
+   ✅ Bus works in the app's code (2026-12-28, `app/README.md`). The builds have the models. **Next:** try it on the M31.
    ✅ The 256M model is converted for phones (8-bit GGUF, see PLAN). **Next:** put llama.cpp into the app.
 
 8. 🔄 Phase 4 started: first version of the app in `app/` (read `app/README.md`). The screen is English only, the voice speaks four
@@ -60,7 +61,7 @@ The first look of the app ("Paving") is kept in commit `6d20ae2`.
 - After changing `ml/baseline/`, run `python ml/tests/test_pipeline.py`. It must print ALL CHECKS PASSED.
   After changing the medicine matcher or its lists: `python ml/tests/test_medicine_match.py`.
 - Never train on `data/test_set/`.
-- Models, raw photos and GGUF files stay out of git (one exception: the rupee-note model of the app).
+- Models, raw photos and GGUF files stay out of git (one exception: the four small models of the app).
 - Keep code simple and explainable for the viva.
 - Update `docs/PLAN.md` when a task is finished.
 - Python env: `conda activate vision-assist` (Python 3.11).

@@ -73,7 +73,11 @@ computer-made for this app. The first look ("Paving") is in git, commit `6d20ae2
 With Flutter installed: `python3 tool/setup_platforms.py` makes the Android, iPhone and Windows folders, then `flutter run`.
 A Windows computer also needs Visual Studio with "Desktop development with C++", and NuGet (`winget install Microsoft.NuGet`).
 
-The rupee-note model `assets/models/currency_mobilenet.onnx` (6 MB) is in git, so that the builds have it. It is the only model in git; all others stay
-out of git. Bus needs three more (22 MB): `python ml/detect/export_app.py` puts them there. Without them the app says "Bus reader is missing". After a new training, copy it again from `models/` and add it with `git add -f`. Without it the app says "Money reader is missing".
-It was trained on photos from two open sets, both CC BY 4.0, which must be named in the report: "Indian Currency Dataset", Mendeley Data 8ckhkssyn3,
+The four small models in `assets/models/` (29 MB) are in git, so that the builds have them; all other models stay out of git.
+- Money: `currency_mobilenet.onnx`. After a new training, copy it from `models/`.
+- Bus: `bus_board_yolo26n.onnx`, `ocr_find.onnx` and `ocr_read_ta.onnx`. `python ml/detect/export_app.py` puts them there.
+
+Add a new version with `git add -f`. If a model is not in the app, it says "Money reader is missing" or "Bus reader is missing".
+
+The rupee-note model was trained on photos from two open sets, both CC BY 4.0, which must be named in the report: "Indian Currency Dataset", Mendeley Data 8ckhkssyn3,
 and "Indian Currency Dataset", doi 10.17632/48ympv8jjf.1.

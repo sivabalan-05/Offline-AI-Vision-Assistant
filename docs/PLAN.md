@@ -111,7 +111,7 @@ Result: all base models 18–24 % on 50 photos (23–33 % on the first 30); none
 - ✅ Bus in the app (2026-12-28, `app/lib/read/bus/`): the detector guides to the board, then OCR reads it on the device. The app's own code on the 33
   test photos: numbers 6 right, 1 wrong, 15 not found; places 13 right, 2 wrong, 5 not found (`results/bus_reading_app.csv`). 59 app tests pass.
   ⬜ Not tried on a phone: how long one photo takes on the Samsung M31, and the live aiming at a moving bus.
-  ⬜ The three bus models (22 MB) are not in git, so the builds on GitHub do not have them yet.
+  ✅ The three bus models (22 MB) are in git for the builds (approved 2026-12-28), and the repo has a licence: AGPL-3.0, because of YOLO26.
 - ⬜ Still missing: volume button, voice commands.
 - One Flutter codebase for Android (Samsung M31), iPhone (17 Pro, 12) and Windows.
 - Live camera, tiny detector + quality check, beep/vibration guidance, auto-capture.

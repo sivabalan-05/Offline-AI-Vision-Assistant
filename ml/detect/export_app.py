@@ -1,7 +1,7 @@
 """Everything the app needs to read buses: the three models and the lists of letters, places and company names.
 
 Usage: python ml/detect/export_app.py [folder with the two OCR models as .onnx]
-Writes app/assets/bus/bus.json and copies the models to app/assets/models/ (not in git, see app/README.md).
+Writes app/assets/bus/bus.json and copies the models to app/assets/models/ (add new ones with git add -f, see app/README.md).
 
 The OCR models are PaddleOCR's own (Apache 2.0). They were changed to ONNX, without any training, like this:
     paddle2onnx.export("inference.json", "inference.pdiparams", "name.onnx", opset_version=17)

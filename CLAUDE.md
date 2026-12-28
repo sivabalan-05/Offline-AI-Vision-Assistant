@@ -58,6 +58,6 @@ Phase 4: first app version in `app/`, with the glass look chosen by Sivabalan (2
 ## Working rules
 - Run `python ml/tests/test_pipeline.py` after changing anything in `ml/baseline/`.
 - Keep the test set separate from training data.
-- Large files (models, raw photos, GGUF) stay out of git (see .gitignore).
+- Large files (models, raw photos, GGUF) stay out of git (see .gitignore); only the four small models in `app/assets/models/` are in it.
 - Sivabalan must be able to explain every part in the viva: explain changes simply, keep code readable.
 - Update `docs/PLAN.md` status when a task is finished.
