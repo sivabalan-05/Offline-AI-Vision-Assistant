@@ -42,9 +42,9 @@ void main() {
   testWidgets('a mode without a model says so and never gives an answer', (tester) async {
     final app = await fakeApp();
     await show(tester, app);
-    await tester.tap(find.bySemanticsLabel('Medicine'));
+    await tester.tap(find.bySemanticsLabel('Read'));
     await tester.pumpAndSettle();
-    expect(app.said.last, 'Not ready yet Medicine does not work yet. Money and Bus work now.');
+    expect(app.said.last, 'Not ready yet Read does not work yet. Money, Bus and Medicine work now.');
     expect(app.felt.soft, 4);
     await tester.tap(find.text('Home'));
     await tester.pumpAndSettle();

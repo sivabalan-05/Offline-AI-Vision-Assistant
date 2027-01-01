@@ -27,6 +27,26 @@ class Picture {
     return piece;
   }
 
+  /// The same picture, made smaller if its longer side has more than [most] pixels.
+  Picture within(int most) {
+    final long = max(width, height);
+    return long <= most ? this : resize((width * most / long).round(), (height * most / long).round(), cubic: true);
+  }
+
+  /// Turned by a quarter to the left: the right edge becomes the top edge.
+  Picture quarterLeft() {
+    final turned = Picture(height, width);
+    for (var y = 0; y < width; y++) {
+      for (var x = 0; x < height; x++) {
+        final from = (x * width + width - 1 - y) * 3, to = (y * height + x) * 3;
+        turned.bytes[to] = bytes[from];
+        turned.bytes[to + 1] = bytes[from + 1];
+        turned.bytes[to + 2] = bytes[from + 2];
+      }
+    }
+    return turned;
+  }
+
   /// Changes the size as Pillow does in Python, so that the models see the same picture as in our tests.
   /// When it shrinks, every point is an average of all points it covers.
   Picture resize(int toWidth, int toHeight, {bool cubic = false}) {

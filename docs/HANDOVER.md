@@ -1,4 +1,4 @@
-# Handover — Vision Assist (2026-12-27)
+# Handover — Vision Assist (2027-01-01)
 
 For the next session or model taking over. First read `CLAUDE.md` (project context and rules), then `docs/PLAN.md`
 (task status) and `docs/DESIGN_NOTES.md` (why the design is the way it is).
@@ -45,21 +45,23 @@ The first look of the app ("Paving") is kept in commit `6d20ae2`.
    in git only as `app/assets/models/bus_board_yolo26n.onnx`). With it and two safety rules (2026-12-28) the
    reading of 33 test photos gives 1 wrong route number and 1 wrong place; from the whole photo it was 19 and 7 (table in PLAN).
    ✅ Bus works in the app's code (2026-12-28, `app/README.md`). The builds have the models. **Next:** try it on the M31.
+   ✅ Medicine works in the app's code (2027-01-01): name and expiry date from OCR (`ml/ocr/read_medicine.py`, `app/lib/read/medicine/`). **Next:** try it
+   on the M31, then Read (Tamil and English signs) with the same text readers.
    ✅ The 256M model is converted for phones (8-bit GGUF, see PLAN). **Next:** put llama.cpp into the app.
 
 8. 🔄 Phase 4 started: first version of the app in `app/` (read `app/README.md`). The screen is English only, the voice speaks four
-   languages, and there is code for Android, iPhone and Windows. 59 tests pass and the Android and Windows apps build on GitHub (2026-12-27), but it was never run on a real device.
+   languages, and there is code for Android, iPhone and Windows. 67 tests pass and the Android and Windows apps build on GitHub (2026-12-27), but it was never run on a real device.
    The glass look is built in (2026-12-27, `app/lib/design/`, `app/shaders/`). **Next:** try it on the Samsung M31 (the branch is pushed since 2026-12-27; every push that changes `app/` starts the builds).
 
 ## Waiting on Sivabalan
-- Yes or no: take medicine names and dates from OCR.
 - Check the 10 strip labels in `data/test_set/labels.csv` against the real strips (Chymury expiry year is unclear in the photo).
 - Do not ask for more photos (they cannot take any). Use open-licence web photos or generated images.
 
 ## Rules to keep
 - **Never train a model on the Mac**, not even a small one: it overloaded it (2026-12-25). Kaggle only. Ask before other heavy jobs there.
 - After changing `ml/baseline/`, run `python ml/tests/test_pipeline.py`. It must print ALL CHECKS PASSED.
-  After changing the medicine matcher or its lists: `python ml/tests/test_medicine_match.py`.
+  After changing the medicine matcher or its lists: `python ml/tests/test_medicine_match.py`, then `python ml/ocr/export_medicine.py`.
+  After changing the date rule or the reading of strips: `python ml/tests/test_medicine_reading.py`.
 - Never train on `data/test_set/`.
 - Models, raw photos and GGUF files stay out of git (one exception: the four small models of the app).
 - Keep code simple and explainable for the viva.

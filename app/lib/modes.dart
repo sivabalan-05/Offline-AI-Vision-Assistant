@@ -2,7 +2,7 @@
 enum Mode {
   currency(ready: true),
   bus(ready: true),
-  medicine(ready: false),
+  medicine(ready: true),
   text(ready: false),
   scene(ready: false);
 

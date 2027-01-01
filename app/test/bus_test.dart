@@ -11,8 +11,8 @@ import 'package:vision_assist/read/bus/board_finder.dart';
 import 'package:vision_assist/read/bus/bus_reader.dart';
 import 'package:vision_assist/read/bus/bus_texts.dart';
 import 'package:vision_assist/read/bus/place_match.dart';
-import 'package:vision_assist/read/bus/text_finder.dart';
-import 'package:vision_assist/read/bus/text_reader.dart';
+import 'package:vision_assist/read/ocr/text_finder.dart';
+import 'package:vision_assist/read/ocr/text_reader.dart';
 import 'package:vision_assist/read/picture.dart';
 
 final lists = BusLists(jsonDecode(File('assets/bus/bus.json').readAsStringSync()) as Map<String, dynamic>);

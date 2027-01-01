@@ -31,6 +31,7 @@ MIN_ALONE = 6   # a brand without its ingredient needs at least so many letters
 METALS = {"Calcium", "Magnesium"}  # "Atorvastatin Calcium" is atorvastatin, not a calcium tablet
 SEPARATORS = {"and", "with", "each", "contains", "equivalent", "to", "ip", "bp", "usp", "mg", "mcg", "g", "gm", "ml", "iu",
               "tablet", "tablets", "capsule", "capsules"}  # never part of an ingredient's name
+FORMS = ("tablet", "tablets", "capsule", "capsules")  # "Rablet" is a brand, but alone it is rather a misread "tablet"
 NOT_MEDICINES = ["tartrazine", "quinoline yellow", "quinoline", "titanium dioxide", "titanium", "ferric oxide",
                  "magnesium stearate", "calcium stearate", "zinc stearate", "lactose", "ethyl cellulose",
                  "analgesic", "biohexol"]  # colours, fillers, other words on strips and a company
@@ -194,6 +195,7 @@ class MedicineMatcher:
             return {"brand": "", "ingredients": names, "sure": set(names) <= exact}
 
         alone = {line_names[i] for i in brand_lines if len(line_names[i]) >= MIN_ALONE}
+        alone = {name for name in alone if min(distance(name, word, 1) for word in FORMS) > 1}
         if len(alone) != 1:
             return {"brand": "", "ingredients": [], "sure": False}
         brand, sets = self.brands[alone.pop()]

@@ -87,7 +87,7 @@ Result: all base models 18–24 % on 50 photos (23–33 % on the first 30); none
   (model 8), bus places 3 of 5 (model 1). Suggested: medicine from OCR on the whole photo, bus from the model and OCR on the cut-out board.
 - ✅ List of medicine names (2026-12-26): `ml/ocr/medicine_match.py` picks the name out of the OCR text, with 1,651 ingredients and 179,907 brands from
   an open list. 115 new photos: 62 right, 1 wrong, 38 without a name, 14 correctly nothing. The date rule on 7 new photos: 4 right, 0 wrong.
-  Not in the app yet (needs OCR on the phone first). Table and limits: `results/finetuned_summary.md`.
+  In the app since 2027-01-01. Table and limits: `results/finetuned_summary.md`.
 - Evaluate: base vs fine-tuned vs base-paper model, per mode.
 - ✅ Export: merged model → GGUF for llama.cpp (2026-12-27), in `models/ft_smolvlm2_256m/gguf/`. 8-bit is chosen: 279 MB and the same score as the
   original on the 50 photos (26 right). 4-bit is 229 MB, but gets 24 right and makes up expiry dates. Table: `results/finetuned_summary.md`.
@@ -100,7 +100,7 @@ Result: all base models 18–24 % on 50 photos (23–33 % on the first 30); none
 
 ## Phase 4 — Flutter app, core (Weeks 10–13) 🔄
 - 🔄 First version written (2026-12-25), see `app/README.md`: home, voice choice, settings, camera guidance by voice and vibration,
-  rupee-note answer, tablet times with daily reminders. Medicine, Read and Around me say "Not ready yet". Photo preparation
+  rupee-note answer, tablet times with daily reminders. Read and Around me say "Not ready yet". Photo preparation
   gives the same answer as Python on 12 of 12 test notes.
 - ✅ English only on the screen; the voice speaks Tamil, English, Malayalam or Hindi. ✅ Code for Windows next to Android and iPhone.
 - ✅ Code check clean, 43 app tests pass on the Mac (pretend phone and pretend Windows computer). ✅ Android and Windows apps built on GitHub (2026-12-27), with the rupee-note model inside. ⬜ Not yet tried on a real device.
@@ -112,6 +112,13 @@ Result: all base models 18–24 % on 50 photos (23–33 % on the first 30); none
   test photos: numbers 6 right, 1 wrong, 15 not found; places 13 right, 2 wrong, 5 not found (`results/bus_reading_app.csv`). 59 app tests pass.
   ⬜ Not tried on a phone: how long one photo takes on the Samsung M31, and the live aiming at a moving bus.
   ✅ The three bus models (22 MB) are in git for the builds (approved 2026-12-28), and the repo has a licence: AGPL-3.0, because of YOLO26.
+- ✅ Medicine in the app (2027-01-01, `app/lib/read/medicine/`): name and expiry date with OCR, never from the VLM. Measured with
+  `ml/ocr/eval_medicine_reading.py` (`results/medicine_reading.csv`): 15 test strips: name 12 right, 0 wrong, 1 silent; date 2 right, 0 wrong, 4 silent.
+  33 strips from the web: name 15, 0, 4; date 2, 0, 2. 80 drawn strips, turned in all directions: name 65, 0, 1; date 48, 0, 1.
+  The app's own code gives the same names on all 48 real strips and the same date on 47 (on the other one the app is right). 67 app tests pass.
+  The first OCR test found 4 dates on the test strips, because it read the photo in four directions; two looks are quicker but miss some stamps.
+  ⬜ Not tried on a phone: how long a strip takes on the M31. ⬜ The strength (500 mg) is not said yet.
+- ✅ Fixed (2027-01-01): in the build of 2026-12-28 Bus did not work ("Camera is off"), because `assets/bus/` was not in `pubspec.yaml`. A test checks it now.
 - ⬜ Still missing: volume button, voice commands.
 - One Flutter codebase for Android (Samsung M31), iPhone (17 Pro, 12) and Windows.
 - Live camera, tiny detector + quality check, beep/vibration guidance, auto-capture.

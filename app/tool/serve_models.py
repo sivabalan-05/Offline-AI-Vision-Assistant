@@ -1,4 +1,4 @@
-"""Runs the app's models for tool/bus_check_test.dart, which has no phone to run them on. Only for this computer (127.0.0.1).
+"""Runs the app's models for tool/bus_check_test.dart and tool/medicine_check_test.dart, which have no phone to run them on. Only for this computer (127.0.0.1).
 
 Usage: python app/tool/serve_models.py     then, in another window:  cd app && flutter test tool/bus_check_test.dart
 """

@@ -16,12 +16,12 @@ abstract final class Words {
   static String hint(Mode m) => switch (m) {
         Mode.currency => 'Tells you the value of a note',
         Mode.bus => 'Tells you the bus number and where it goes',
-        Mode.medicine => 'Reads the name on a medicine strip',
+        Mode.medicine => 'Reads the name and the expiry date of a medicine',
         Mode.text => 'Reads signs and papers',
         Mode.scene => 'Tells you what is in front of you',
       };
   static const notReady = 'Not ready yet';
-  static const notReadyHelp = '{x} does not work yet. Money and Bus work now.';
+  static const notReadyHelp = '{x} does not work yet. Money, Bus and Medicine work now.';
   static const settings = 'Settings';
   static const home = 'Home';
 
@@ -34,6 +34,7 @@ abstract final class Words {
   static const holdStill = 'Hold still';
   static const tooDark = 'Too dark';
   static const reading = 'Reading';
+  static const stillReading = 'Still reading';
   static const stop = 'Stop';
   static const lightOn = 'Light on';
   static const lightOff = 'Light off';
@@ -57,6 +58,19 @@ abstract final class Words {
   static const askToBeSure = 'Ask someone to be sure';
   static const busNotSureHelp = 'Point at the front of the bus and try again.';
   static const noBusModel = 'Bus reader is missing';
+
+  // Medicine
+  static const findStrip = 'Show the medicine';
+  static const maybe = 'Maybe {x}';
+  static const noName = 'Name not clear';
+  static const expires = 'Expires in {x}';
+  static const expired = 'Expired in {x}. Do not take it.';
+  static const noExpiry = 'Expiry date not clear';
+  static const medicineNotSureHelp = 'Lay the strip flat in good light and try again.';
+  static const noMedicineModel = 'Medicine reader is missing';
+  static const months = [
+    'January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December', //
+  ];
 
   // Tablet times
   static const tabletTimes = 'Tablet times';

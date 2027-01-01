@@ -70,6 +70,7 @@ Parts made by others keep their own licence:
 | Text readers `ocr_find.onnx`, `ocr_read_ta.onnx` | PaddleOCR PP-OCRv5 | Apache 2.0 |
 | Photos for the bus board detector | Wikimedia Commons, Flickr, Open Images; authors in `data/bus_boards.csv` | mostly CC BY and CC BY-SA, see the list |
 | Photos for the rupee-note model | two sets on Mendeley Data, see `app/README.md` | CC BY 4.0 |
+| Medicine names | Indian Medicine Dataset | MIT |
 | Town names | GeoNames; Wikidata | CC BY 4.0; CC0 |
 | Recorded Tamil and Malayalam voice clips | Piper voices from Google recordings (OpenSLR 65, 63) | CC BY-SA 4.0 |
 | Signs in the app | Framework7 Icons | MIT |

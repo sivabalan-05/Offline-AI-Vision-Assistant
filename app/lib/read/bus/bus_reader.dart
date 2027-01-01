@@ -6,12 +6,11 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
 import '../models.dart';
+import '../ocr/ocr.dart';
 import '../picture.dart';
 import 'board_finder.dart';
 import 'bus_texts.dart';
 import 'place_match.dart';
-import 'text_finder.dart';
-import 'text_reader.dart';
 
 /// What stands on the boards of a bus. The number is null when we are not sure of it.
 class BusAnswer {
@@ -56,11 +55,12 @@ class OnDeviceBusReader implements BusReader {
 
   final Models _models;
   BusLists? _lists;
+  Ocr get _ocr => Ocr(_models, _lists!.letters);
 
   @override
   Future<bool> prepare() async {
     _lists ??= BusLists(jsonDecode(await rootBundle.loadString('assets/bus/bus.json')) as Map<String, dynamic>);
-    return _models.load([boardModel, textFinderModel, textReaderModel]);
+    return _models.load([boardModel, ...Ocr.models]);
   }
 
   @override
@@ -88,7 +88,6 @@ class OnDeviceBusReader implements BusReader {
   // The slow steps, as functions that can run off the main thread.
   static Picture _cut((Picture, Board) x) => cutOut(x.$1, x.$2);
   static List<Place> _named((String, List<Place>) x) => findPlaces(x.$1, x.$2);
-  static List<List<Dot>> _boxes((List<double>, List<int>, Picture) x) => textBoxes(x.$1, x.$2[3], x.$2[2], x.$3);
 
   Future<List<Board>> _boards(Picture picture) async {
     final input = await compute(BoardInput.new, picture); // off the main thread, so speech stays smooth
@@ -97,13 +96,9 @@ class OnDeviceBusReader implements BusReader {
   }
 
   Future<List<BusText>> _texts(Picture piece) async {
-    final (input, shape) = await compute(textFinderInput, piece);
-    final (map, _) = await _models.run(textFinderModel, input, shape);
     final texts = <BusText>[];
-    for (final box in await compute(_boxes, (map, shape, piece))) {
-      final (strip, size) = textReaderInput(piece, box);
-      final (answer, [_, _, kinds]) = await _models.run(textReaderModel, strip, size);
-      final (text, score) = textFrom(answer, kinds, _lists!.letters);
+    for (final box in await _ocr.find(piece)) {
+      final (text, score) = await _ocr.read(piece, box);
       if (score < sureText) continue;
       final xs = box.map((p) => p.x), ys = box.map((p) => p.y);
       final (left, top) = (xs.reduce(min), ys.reduce(min));

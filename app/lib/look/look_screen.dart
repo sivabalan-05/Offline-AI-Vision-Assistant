@@ -11,6 +11,7 @@ import '../device/device.dart';
 import '../modes.dart';
 import '../screens/answer_screen.dart';
 import '../screens/bus_screen.dart';
+import '../screens/medicine_screen.dart';
 import '../screens/message_screen.dart';
 import '../speech.dart';
 import '../words.dart';
@@ -83,13 +84,19 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
     if (_starting) return;
     _starting = true;
     try {
-      if (!await (_bus ? _app.bus.prepare() : _app.money.prepare())) {
-        _replace(MessageScreen(title: _bus ? Words.noBusModel : Words.noModel, help: const Line(Words.noModelHelp)));
+      final (ready, missing) = switch (widget.mode) {
+        Mode.bus => (await _app.bus.prepare(), Words.noBusModel),
+        Mode.medicine => (await _app.medicine.prepare(), Words.noMedicineModel),
+        _ => (await _app.money.prepare(), Words.noModel),
+      };
+      if (!ready) {
+        _replace(MessageScreen(title: missing, help: const Line(Words.noModelHelp)));
         return;
       }
       final cameras = await availableCameras();
       final back = cameras.firstWhere((c) => c.lensDirection == CameraLensDirection.back, orElse: () => cameras.first);
-      final camera = CameraController(back, ResolutionPreset.high,
+      final small = widget.mode == Mode.medicine; // the print on a strip is tiny, so the photo needs more points
+      final camera = CameraController(back, small ? ResolutionPreset.veryHigh : ResolutionPreset.high,
           enableAudio: false,
           imageFormatGroup:
               defaultTargetPlatform == TargetPlatform.android ? ImageFormatGroup.yuv420 : ImageFormatGroup.bgra8888);
@@ -191,30 +198,48 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
     setState(() => _aim = Aim.ready);
     unawaited(_app.pulse.go());
     unawaited(_app.say(Words.reading));
+    // A weak phone needs some seconds: say so, because a blind user cannot see that the app is still busy.
+    final waiting = Timer.periodic(const Duration(seconds: 5), (_) => _app.say(Words.stillReading));
     File? photo;
     Uint8List? picture; // shown behind the answer, only from memory
     try {
       if (camera.value.isStreamingImages) await camera.stopImageStream();
       photo = File((await camera.takePicture()).path);
       picture = photo.readAsBytesSync();
-      if (_bus) {
-        final answer = await _app.bus.read(photo);
-        _replace(answer == null ? _notSure(picture) : BusScreen(answer: answer, photo: picture, again: _again));
-      } else {
-        final value = await _app.money.read(photo);
-        _replace(value == null ? _notSure(picture) : AnswerScreen(value: value, photo: picture, again: _again));
-      }
+      _replace(await _answer(photo, picture) ?? _notSure(picture));
     } catch (e) {
       debugPrint('Photo not read: $e');
       _replace(_notSure(picture));
     } finally {
+      waiting.cancel();
       // The photo is private: the file is deleted as soon as it has been read.
       if (photo != null && photo.existsSync()) photo.deleteSync();
     }
   }
 
-  MessageScreen _notSure(Uint8List? photo) =>
-      MessageScreen(title: Words.notSure, help: Line(_bus ? Words.busNotSureHelp : Words.notSureHelp), photo: photo, again: _again);
+  /// The screen with the answer, or null when the app is not sure.
+  Future<Widget?> _answer(File photo, Uint8List picture) async {
+    switch (widget.mode) {
+      case Mode.bus:
+        final answer = await _app.bus.read(photo);
+        return answer == null ? null : BusScreen(answer: answer, photo: picture, again: _again);
+      case Mode.medicine:
+        final answer = await _app.medicine.read(photo);
+        return answer == null ? null : MedicineScreen(answer: answer, today: _app.now, photo: picture, again: _again);
+      default:
+        final value = await _app.money.read(photo);
+        return value == null ? null : AnswerScreen(value: value, photo: picture, again: _again);
+    }
+  }
+
+  MessageScreen _notSure(Uint8List? photo) {
+    final help = switch (widget.mode) {
+      Mode.bus => Words.busNotSureHelp,
+      Mode.medicine => Words.medicineNotSureHelp,
+      _ => Words.notSureHelp,
+    };
+    return MessageScreen(title: Words.notSure, help: Line(help), photo: photo, again: _again);
+  }
 
   void Function(BuildContext) get _again {
     final mode = widget.mode; // this screen is gone when the button is pressed

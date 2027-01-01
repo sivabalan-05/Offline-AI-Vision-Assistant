@@ -8,6 +8,7 @@ import 'device/reminders.dart';
 import 'device/store.dart';
 import 'device/voice.dart';
 import 'read/bus/bus_reader.dart';
+import 'read/medicine/medicine_reader.dart';
 import 'read/money_reader.dart';
 import 'speech.dart';
 import 'tablets/dose.dart';
@@ -23,6 +24,7 @@ class AppModel extends ChangeNotifier {
     required this.reminders,
     required this.money,
     required this.bus,
+    required this.medicine,
     DateTime Function()? now,
   }) : _now = now ?? DateTime.now;
 
@@ -33,6 +35,7 @@ class AppModel extends ChangeNotifier {
   final Reminders reminders;
   final MoneyReader money;
   final BusReader bus;
+  final MedicineReader medicine;
   final DateTime Function() _now;
 
   static const slowest = 0.2, fastest = 0.9;
@@ -45,6 +48,7 @@ class AppModel extends ChangeNotifier {
   Set<int> taken = {};
 
   Dose? get next => nextDose(doses, taken);
+  DateTime get now => _now();
   String get _today => dayKey(_now());
 
   Future<void> load() async {

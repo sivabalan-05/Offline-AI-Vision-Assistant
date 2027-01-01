@@ -3,6 +3,8 @@ import 'dart:ui' show Locale;
 
 import 'package:flutter/services.dart';
 
+import 'words.dart';
+
 /// The languages of the voice, in the order of the four corners on the first screen.
 enum Lang {
   tamil('ta', 'Tamil', ['ta-IN'], clips: true),
@@ -78,8 +80,11 @@ class Sentences {
   /// A name is not in the table, so it stays as it is.
   String _word(String english, Lang lang) => (_table[english] as Map<String, dynamic>?)?[lang.code] as String? ?? english;
 
+  /// A month and its year are said one after the other: "June 2027" is "June", "2027".
   /// A time is put together from parts: "8:05 pm" is said as "Night", "8 o'clock and", "5 minutes".
   static List<String> _split(String english) {
+    final month = RegExp(r'^([A-Z][a-z]+) (20\d\d)$').firstMatch(english);
+    if (month != null && Words.months.contains(month[1])) return [month[1]!, month[2]!];
     final time = RegExp(r'^(\d+):(\d\d) (am|pm)$').firstMatch(english);
     if (time == null) return [english];
     final hour = int.parse(time[1]!), minutes = int.parse(time[2]!);

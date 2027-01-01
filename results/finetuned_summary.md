@@ -133,6 +133,25 @@ that every name we say is on the photo, but 3 of the 33 right answers on new str
 Only 5 of the new photos with a name on a strip or box are from Indian makers (all 5 right, two show the same box). Photo sources (CC BY 4.0):
 [boxes](https://data.mendeley.com/datasets/bjy2svvmn8), [brand names](https://data.mendeley.com/datasets/sdfcbmjfnd).
 
+## Test: the whole medicine mode, as in the app (2027-01-01)
+
+`ml/ocr/read_medicine.py` uses the same model files as the app. It looks at the photo twice (as it is and turned by a quarter), not four times.
+Table made by `ml/ocr/eval_medicine_reading.py`, answers in `medicine_reading.csv`:
+
+| Photos | | Right | Wrong | Silent | Not on the photo, not said |
+|---|---|---|---|---|---|
+| Our 15 test strips | name | 12 | 0 | 1 | 2 |
+| | expiry | 2 | 0 | 4 | 9 |
+| 33 strips from the web (`data/medicine_strips.csv`) | name | 15 | 0 | 4 | 14 |
+| | expiry | 2 | 0 | 2 | 29 |
+| 80 drawn strips, turned in all directions | name | 65 | 0 | 1 | 14 |
+| | expiry | 48 | 0 | 1 | 31 |
+
+- **Date rule made stricter:** never the date after "MFG"; two dates without "EXP" must be a year apart; "05/06/2027" is June, because in India the
+  day comes first. The first came from a drawn strip on which the date of making was said, the second from two strips in one test photo.
+- **Names:** the brand "Rablet" alone is rather a misread "tablet". The 208 photos above still give the same names.
+- **Few real dates:** only 10 of the 48 real photos show one, so "0 wrong" is a good sign but no proof. The app always adds "Ask someone to be sure".
+
 ## Smaller files for the phone (GGUF, 2026-12-27)
 The fine-tuned 256M model, converted with llama.cpp (build b13731) and run with llama-server on the same 50 test photos.
 A model has two files: the language part and the picture part.

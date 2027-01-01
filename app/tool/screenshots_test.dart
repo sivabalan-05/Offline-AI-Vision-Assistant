@@ -13,7 +13,11 @@ import 'package:vision_assist/screens/add_tablet_screen.dart';
 import 'package:vision_assist/read/bus/bus_reader.dart';
 import 'package:vision_assist/read/bus/place_match.dart';
 import 'package:vision_assist/screens/answer_screen.dart';
+import 'package:vision_assist/read/medicine/expiry.dart';
+import 'package:vision_assist/read/medicine/medicine_match.dart';
+import 'package:vision_assist/read/medicine/medicine_reader.dart';
 import 'package:vision_assist/screens/bus_screen.dart';
+import 'package:vision_assist/screens/medicine_screen.dart';
 import 'package:vision_assist/screens/home_screen.dart';
 import 'package:vision_assist/screens/message_screen.dart';
 import 'package:vision_assist/screens/settings_screen.dart';
@@ -75,6 +79,12 @@ void main() {
     shot('note_$value', AnswerScreen(value: value, again: again));
   }
   shot('bus', BusScreen(answer: BusAnswer('102', [vellore, chennai]), again: again));
+  const eldoper = Medicine('Eldoper', ['Loperamide'], sure: true);
+  const maybe = Medicine('', ['Paracetamol', 'Thiocolchicoside', 'Aceclofenac'], sure: false);
+  final today = DateTime(2027, 1, 1);
+  shot('medicine', MedicineScreen(answer: const MedicineAnswer(eldoper, Expiry(2029, 10)), today: today, again: again));
+  shot('medicine_expired', MedicineScreen(answer: const MedicineAnswer(eldoper, Expiry(2026, 12)), today: today, again: again));
+  shot('medicine_maybe', MedicineScreen(answer: const MedicineAnswer(maybe, null), today: today, again: again), dark: true);
   shot('bus_no_number', BusScreen(answer: BusAnswer(null, [vellore, chennai]), again: again), dark: true);
   shot('not_sure', MessageScreen(title: Words.notSure, help: const Line(Words.notSureHelp), again: again));
   shot('tablets', const TabletsScreen());
