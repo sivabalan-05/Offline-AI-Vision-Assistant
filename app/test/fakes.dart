@@ -12,6 +12,8 @@ import 'package:vision_assist/read/bus/place_match.dart';
 import 'package:vision_assist/read/medicine/medicine_reader.dart';
 import 'package:vision_assist/read/money_reader.dart';
 import 'package:vision_assist/read/picture.dart';
+import 'package:vision_assist/read/text/arrange.dart';
+import 'package:vision_assist/read/text/sign_reader.dart';
 import 'package:vision_assist/speech.dart';
 import 'package:vision_assist/tablets/dose.dart';
 
@@ -111,6 +113,13 @@ class FakeMedicine implements MedicineReader {
   Future<MedicineAnswer?> read(File photo) async => null;
 }
 
+class FakeSigns implements SignReader {
+  @override
+  Future<bool> prepare() async => true;
+  @override
+  Future<SignText?> read(File photo) async => null;
+}
+
 Future<AppModel> fakeApp({
   Lang? lang = Lang.english,
   VoiceKind kind = VoiceKind.device,
@@ -127,6 +136,7 @@ Future<AppModel> fakeApp({
     money: FakeMoney(),
     bus: FakeBus(),
     medicine: FakeMedicine(),
+    signs: FakeSigns(),
     now: () => DateTime(2026, 12, 25, 10),
   );
   if (lang != null) await app.chooseLang(lang);

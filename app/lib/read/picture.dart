@@ -1,7 +1,7 @@
 import 'dart:math';
-import 'dart:typed_data';
+import 'dart:ui' show ImageByteFormat, instantiateImageCodec;
 
-import 'package:image/image.dart' as img;
+import 'package:flutter/foundation.dart';
 
 /// A photo as plain bytes: red, green, blue for each point, row after row.
 class Picture {
@@ -10,12 +10,27 @@ class Picture {
   final int width, height;
   final Uint8List bytes;
 
-  /// Opens a photo file and turns it upright.
-  factory Picture.open(Uint8List file) {
-    final decoded = img.decodeImage(file);
-    if (decoded == null) throw const FormatException('The photo could not be opened');
-    final upright = img.bakeOrientation(decoded).convert(format: img.Format.uint8, numChannels: 3);
-    return Picture(upright.width, upright.height, upright.getBytes(order: img.ChannelOrder.rgb));
+  /// Opens a photo file, upright, and makes it smaller if its longer side has more than [most] pixels.
+  /// Flutter's own decoder gives the same colours as Python. With the one of package:image, coloured letters were misread more often.
+  static Future<Picture> open(Uint8List file, {int? most}) async {
+    final codec = await instantiateImageCodec(file);
+    final image = (await codec.getNextFrame()).image;
+    final points = (await image.toByteData(format: ImageByteFormat.rawStraightRgba))!;
+    final given = (image.width, image.height, points.buffer.asUint8List(), most);
+    image.dispose();
+    codec.dispose();
+    return compute(_withoutAlpha, given); // off the main thread, so speech stays smooth
+  }
+
+  static Picture _withoutAlpha((int, int, Uint8List, int?) given) {
+    final (width, height, points, most) = given;
+    final picture = Picture(width, height);
+    for (var i = 0; i < width * height; i++) {
+      picture.bytes[i * 3] = points[i * 4];
+      picture.bytes[i * 3 + 1] = points[i * 4 + 1];
+      picture.bytes[i * 3 + 2] = points[i * 4 + 2];
+    }
+    return most == null ? picture : picture.within(most);
   }
 
   Picture crop(int left, int top, int right, int bottom) {
@@ -78,7 +93,42 @@ class Picture {
     return result;
   }
 
-  /// One colour (0, 1, 2) between the points, for turned text.
+  /// The part inside four corners (top left, top right, bottom right, bottom left) as a straight picture. Each new point is mixed
+  /// from the 16 points around its place, so that small letters stay smooth.
+  Picture straighten(List<Point<double>> corners, int toWidth, int toHeight) {
+    final [topLeft, topRight, bottomRight, bottomLeft] = corners;
+    final result = Picture(toWidth, toHeight);
+    for (var y = 0; y < toHeight; y++) {
+      final v = y / toHeight;
+      final left = topLeft * (1 - v) + bottomLeft * v, right = topRight * (1 - v) + bottomRight * v;
+      for (var x = 0; x < toWidth; x++) {
+        final from = left * (1 - x / toWidth) + right * (x / toWidth);
+        final px = from.x.floor(), py = from.y.floor();
+        final wx = _mix(from.x - px), wy = _mix(from.y - py);
+        for (var c = 0; c < 3; c++) {
+          var sum = 0.0;
+          for (var i = 0; i < 4; i++) {
+            final row = (py + i - 1).clamp(0, height - 1) * width;
+            for (var j = 0; j < 4; j++) {
+              sum += wy[i] * wx[j] * bytes[(row + (px + j - 1).clamp(0, width - 1)) * 3 + c];
+            }
+          }
+          result.bytes[(y * toWidth + x) * 3 + c] = sum.round().clamp(0, 255);
+        }
+      }
+    }
+    return result;
+  }
+
+  /// How much the points before, at, after and two after a place count (cubic, as in OpenCV). [f] is the way to the next point.
+  static List<double> _mix(double f) {
+    const a = -.75;
+    double near(double d) => ((a + 2) * d - (a + 3)) * d * d + 1;
+    double far(double d) => ((a * d - 5 * a) * d + 8 * a) * d - 4 * a;
+    return [far(1 + f), near(f), near(1 - f), far(2 - f)];
+  }
+
+  /// One colour (0, 1, 2) between the points.
   double at(double x, double y, int colour) {
     final cx = x.clamp(0.0, width - 1.0), cy = y.clamp(0.0, height - 1.0);
     final left = cx.floor(), top = cy.floor();

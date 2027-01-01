@@ -1,4 +1,7 @@
+import 'dart:convert';
+
 import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 
 import '../models.dart';
 import '../picture.dart';
@@ -13,6 +16,13 @@ class Ocr {
   final List<String> _letters; // all letters that the reader knows, in its own order
 
   static const models = [textFinderModel, textReaderModel];
+
+  /// null if a model is not inside the app.
+  static Future<Ocr?> load(Models models) async {
+    if (!await models.load(Ocr.models)) return null;
+    final lists = jsonDecode(await rootBundle.loadString('assets/bus/bus.json')) as Map<String, dynamic>;
+    return Ocr(models, (lists['letters'] as List).cast<String>());
+  }
 
   /// The four corners of every line of text.
   Future<List<List<Dot>>> find(Picture picture) async {

@@ -9,7 +9,8 @@ const textReaderModel = 'ocr_read_ta';
 const _high = 48; // the model sees strips of this height
 const _shortest = 320, _longest = 3200;
 
-/// Straightens the text inside the four corners into a strip.
+/// Straightens the text inside the four corners into a strip, in two steps as OpenCV does in Python: first a smooth cut in the size
+/// of the photo, then a change to the height of the model. With a quick cut in one step, small letters were misread more often.
 (Float32List, List<int>) textReaderInput(Picture picture, List<Dot> corners) {
   var [topLeft, topRight, bottomRight, bottomLeft] = corners;
   var wide = max(topLeft.distanceTo(topRight), bottomLeft.distanceTo(bottomRight)).floor();
@@ -20,14 +21,14 @@ const _shortest = 320, _longest = 3200;
     (wide, high) = (high, wide);
   }
   final text = min((_high * wide / max(1, high)).ceil(), _longest), width = max(_shortest, text);
+  final cut = picture.straighten([topLeft, topRight, bottomRight, bottomLeft], max(1, wide), max(1, high));
   final values = Float32List(3 * _high * width); // the rest of the strip stays grey (0)
   for (var y = 0; y < _high; y++) {
-    final v = (y + .5) / _high;
-    final left = topLeft * (1 - v) + bottomLeft * v, right = topRight * (1 - v) + bottomRight * v;
+    final fromY = (y + .5) * cut.height / _high - .5;
     for (var x = 0; x < text; x++) {
-      final from = left * (1 - (x + .5) / text) + right * ((x + .5) / text);
+      final fromX = (x + .5) * cut.width / text - .5;
       for (var c = 0; c < 3; c++) {
-        values[(c * _high + y) * width + x] = picture.at(from.x - .5, from.y - .5, 2 - c) / 127.5 - 1; // blue first
+        values[(c * _high + y) * width + x] = cut.at(fromX, fromY, 2 - c) / 127.5 - 1; // blue first
       }
     }
   }

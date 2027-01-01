@@ -7,6 +7,8 @@ import 'package:vision_assist/read/medicine/expiry.dart';
 import 'package:vision_assist/read/medicine/medicine_match.dart';
 import 'package:vision_assist/read/medicine/medicine_reader.dart';
 import 'package:vision_assist/read/models.dart';
+import 'package:vision_assist/read/ocr/lines.dart';
+import 'package:vision_assist/read/ocr/text_finder.dart';
 import 'package:vision_assist/read/picture.dart';
 import 'package:vision_assist/screens/medicine_screen.dart';
 import 'package:vision_assist/screens/reading_screen.dart';
@@ -80,7 +82,7 @@ void main() {
   });
 
   test('lines are sorted as a person reads them', () {
-    StripLine line(String text, int turn, double down, double along) => StripLine(text, 1, turn, down, along);
+    TextLine line(String text, int turn, double down, double along) => TextLine(text, 1, turn, [Dot(along, down)]);
     final lines = inReadingOrder([line('d', 2, 0, 0), line('b', 0, 12, 90), line('c', 0, 60, 5), line('a', 0, 15, 10)]);
     expect([for (final l in lines) l.text].join(), 'abcd');
   });

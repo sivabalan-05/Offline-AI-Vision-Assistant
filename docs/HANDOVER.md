@@ -46,11 +46,12 @@ The first look of the app ("Paving") is kept in commit `6d20ae2`.
    reading of 33 test photos gives 1 wrong route number and 1 wrong place; from the whole photo it was 19 and 7 (table in PLAN).
    ✅ Bus works in the app's code (2026-12-28, `app/README.md`). The builds have the models. **Next:** try it on the M31.
    ✅ Medicine works in the app's code (2027-01-01): name and expiry date from OCR (`ml/ocr/read_medicine.py`, `app/lib/read/medicine/`). **Next:** try it
-   on the M31, then Read (Tamil and English signs) with the same text readers.
+   on the M31.
+   ✅ Read works in the app's code too (2027-01-01): Tamil and English signs (`ml/ocr/read_text.py`, `app/lib/read/text/`). **Next:** Around me (the 256M VLM).
    ✅ The 256M model is converted for phones (8-bit GGUF, see PLAN). **Next:** put llama.cpp into the app.
 
 8. 🔄 Phase 4 started: first version of the app in `app/` (read `app/README.md`). The screen is English only, the voice speaks four
-   languages, and there is code for Android, iPhone and Windows. 67 tests pass and the Android and Windows apps build on GitHub (2026-12-27), but it was never run on a real device.
+   languages, and there is code for Android, iPhone and Windows. 84 tests pass and the Android and Windows apps build on GitHub (2027-01-01), but it was never run on a real device.
    The glass look is built in (2026-12-27, `app/lib/design/`, `app/shaders/`). **Next:** try it on the Samsung M31 (the branch is pushed since 2026-12-27; every push that changes `app/` starts the builds).
 
 ## Waiting on Sivabalan
@@ -62,6 +63,7 @@ The first look of the app ("Paving") is kept in commit `6d20ae2`.
 - After changing `ml/baseline/`, run `python ml/tests/test_pipeline.py`. It must print ALL CHECKS PASSED.
   After changing the medicine matcher or its lists: `python ml/tests/test_medicine_match.py`, then `python ml/ocr/export_medicine.py`.
   After changing the date rule or the reading of strips: `python ml/tests/test_medicine_reading.py`.
+  After changing how signs are read: `python ml/tests/test_text_reading.py`. The checks with the real models: see `app/tool/serve_models.py`.
 - Never train on `data/test_set/`.
 - Models, raw photos and GGUF files stay out of git (one exception: the four small models of the app).
 - Keep code simple and explainable for the viva.

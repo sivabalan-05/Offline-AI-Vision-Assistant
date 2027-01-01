@@ -13,7 +13,7 @@ import '../words.dart';
 import 'message_screen.dart';
 import 'page_frame.dart';
 
-/// The answer for a bus or a medicine: a large glass card above the photo. The glass is bright only when the answer is sure.
+/// The answer for a bus, a medicine or a sign: a large glass card above the photo. The glass is bright only when the answer is sure.
 /// Touching the card says the answer again.
 class ReadingScreen extends StatefulWidget {
   const ReadingScreen({super.key, required this.lines, required this.sure, required this.words, this.photo, required this.again});

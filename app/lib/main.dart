@@ -13,6 +13,7 @@ import 'device/store.dart';
 import 'device/voice.dart';
 import 'read/bus/bus_reader.dart';
 import 'read/medicine/medicine_reader.dart';
+import 'read/text/sign_reader.dart';
 import 'read/models.dart';
 import 'read/money_reader.dart';
 import 'screens/home_screen.dart';
@@ -36,6 +37,7 @@ Future<void> main() async {
     money: OnnxMoneyReader(),
     bus: OnDeviceBusReader(models),
     medicine: OnDeviceMedicineReader(models),
+    signs: OnDeviceSignReader(models),
   );
   await model.load();
   await Sea.load();

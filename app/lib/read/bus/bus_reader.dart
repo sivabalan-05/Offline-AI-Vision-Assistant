@@ -73,7 +73,7 @@ class OnDeviceBusReader implements BusReader {
 
   @override
   Future<BusAnswer?> read(File photo) async {
-    final picture = await compute(Picture.open, await photo.readAsBytes());
+    final picture = await Picture.open(await photo.readAsBytes());
     final texts = <BusText>[];
     for (final board in await _boards(picture)) {
       final piece = await compute(_cut, (picture, board));

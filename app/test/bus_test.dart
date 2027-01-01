@@ -4,6 +4,7 @@ import 'dart:math';
 import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:image/image.dart' as img;
 import 'package:vision_assist/look/aimer.dart';
 import 'package:vision_assist/look/frame_meter.dart';
 import 'package:vision_assist/look/frame_picture.dart';
@@ -55,6 +56,31 @@ void main() {
       expect(small.bytes.take(3), [200, 100, 50]);
       expect(small.bytes.skip(small.bytes.length - 3), [200, 100, 50]);
     }
+  });
+
+  testWidgets('a photo file is opened upright', (tester) async {
+    // Lying on its side, as phones save it: the left half is red, the note "turn a quarter to the right" stands in the file.
+    final lying = img.Image(width: 64, height: 32);
+    img.fill(lying, color: img.ColorRgb8(0, 0, 255));
+    img.fillRect(lying, x1: 0, y1: 0, x2: 31, y2: 31, color: img.ColorRgb8(255, 0, 0));
+    lying.exif.imageIfd.orientation = 6;
+    final picture = (await tester.runAsync(() => Picture.open(img.encodeJpg(lying, quality: 100))))!;
+    expect((picture.width, picture.height), (32, 64));
+    final top = (8 * 32 + 16) * 3, bottom = (56 * 32 + 16) * 3;
+    expect([picture.bytes[top] > 200, picture.bytes[top + 2] < 50], [true, true], reason: 'red is on top');
+    expect([picture.bytes[bottom] < 50, picture.bytes[bottom + 2] > 200], [true, true], reason: 'blue is below');
+  });
+
+  test('a turned text is cut out straight', () {
+    final picture = Picture(40, 40); // black, with a white field from (10, 5) to (20, 25)
+    for (var y = 5; y < 25; y++) {
+      picture.bytes.fillRange((y * 40 + 10) * 3, (y * 40 + 20) * 3, 255);
+    }
+    // The text reads downwards: its top left corner is at the top right.
+    final cut = picture.straighten(const [Dot(20, 5), Dot(20, 25), Dot(10, 25), Dot(10, 5)], 20, 10);
+    expect((cut.width, cut.height), (20, 10));
+    expect(cut.bytes[(5 * 20 + 10) * 3], 255);
+    expect([for (var x = 0; x < 20; x++) cut.bytes[(5 * 20 + x) * 3]], everyElement(255));
   });
 
   test('a turned line of text is found with its four corners', () {

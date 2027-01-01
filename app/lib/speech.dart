@@ -3,6 +3,7 @@ import 'dart:ui' show Locale;
 
 import 'package:flutter/services.dart';
 
+import 'read/text/roman.dart';
 import 'words.dart';
 
 /// The languages of the voice, in the order of the four corners on the first screen.
@@ -28,16 +29,24 @@ enum Lang {
 
 /// One thing to show and to say: a sentence from `Words`, sometimes with a word or a name for its {x}.
 class Line {
-  const Line(this.sentence, [this.x, this.tamil]);
+  const Line(this.sentence, [this.x, this.tamil]) : written = false;
 
   /// Only a name that the user wrote, such as "Dolo 650".
   const Line.name(String name) : this('{x}', name);
+
+  /// Text from a sign. It is said in the language in which it is written, whatever language the user has chosen.
+  Line.written(String text)
+      : sentence = '{x}',
+        x = romanOf(text),
+        tamil = isTamil(text) ? text : null,
+        written = true;
 
   final String sentence;
   final String? x;
 
   /// How the name for {x} is written in Tamil, for the Tamil voice.
   final String? tamil;
+  final bool written;
 
   /// The English text for the screen.
   String get text => x == null ? sentence : sentence.replaceFirst('{x}', x!);

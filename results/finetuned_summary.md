@@ -152,6 +152,21 @@ Table made by `ml/ocr/eval_medicine_reading.py`, answers in `medicine_reading.cs
 - **Names:** the brand "Rablet" alone is rather a misread "tablet". The 208 photos above still give the same names.
 - **Few real dates:** only 10 of the 48 real photos show one, so "0 wrong" is a good sign but no proof. The app always adds "Ask someone to be sure".
 
+## Test: the whole read mode, as in the app (2027-01-01)
+
+Made by `ml/ocr/eval_text_reading.py`; answers in `text_reading.csv`, the app's own answers in `text_reading_app.csv`.
+
+| Photos | Result |
+|---|---|
+| 9 test signs | main word right on 7. Nothing said on the curved blue sign, a misspelled name on the Trichy board |
+| 7 drawn signs (words not used in training) | 7 right |
+| 30 web signs (`data/sign_photos.csv`), 96 English rows | 83 exact, 12 with a letter wrong, 1 wrong |
+| the same signs, 86 Tamil rows | 38 exact, 43 with a letter wrong, 5 wrong |
+
+- **Limits:** chosen on the 30 web signs, not on the test signs: a score of 0.92 for Tamil and 0.95 for English. Below them every third text was wrong.
+- **The app read worse than Python at first** (107 exact rows, 10 wrong), because it opened JPEG photos with coarser colours. Now 121 exact, 7 wrong.
+- Six more web photos have too much small print to check by eye, or none that can be read. They are in the files but not counted.
+
 ## Smaller files for the phone (GGUF, 2026-12-27)
 The fine-tuned 256M model, converted with llama.cpp (build b13731) and run with llama-server on the same 50 test photos.
 A model has two files: the language part and the picture part.

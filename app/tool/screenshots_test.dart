@@ -16,6 +16,7 @@ import 'package:vision_assist/screens/answer_screen.dart';
 import 'package:vision_assist/read/medicine/expiry.dart';
 import 'package:vision_assist/read/medicine/medicine_match.dart';
 import 'package:vision_assist/read/medicine/medicine_reader.dart';
+import 'package:vision_assist/read/text/arrange.dart';
 import 'package:vision_assist/screens/bus_screen.dart';
 import 'package:vision_assist/screens/medicine_screen.dart';
 import 'package:vision_assist/screens/home_screen.dart';
@@ -23,6 +24,7 @@ import 'package:vision_assist/screens/message_screen.dart';
 import 'package:vision_assist/screens/settings_screen.dart';
 import 'package:vision_assist/screens/tablets_screen.dart';
 import 'package:vision_assist/screens/voice_screen.dart';
+import 'package:vision_assist/screens/text_screen.dart';
 import 'package:vision_assist/speech.dart';
 import 'package:vision_assist/words.dart';
 
@@ -85,6 +87,11 @@ void main() {
   shot('medicine', MedicineScreen(answer: const MedicineAnswer(eldoper, Expiry(2029, 10)), today: today, again: again));
   shot('medicine_expired', MedicineScreen(answer: const MedicineAnswer(eldoper, Expiry(2026, 12)), today: today, again: again));
   shot('medicine_maybe', MedicineScreen(answer: const MedicineAnswer(maybe, null), today: today, again: again), dark: true);
+  const shopSign = SignText(['\u0B95\u0BCB\u0BB5\u0BBF\u0BB2\u0BCD\u0BB5\u0BC6\u0BA3\u0BCD\u0BA3\u0BBF', 'KOVILVENNI', 'NH-67']);
+  const notice = SignText(['PLEASE TAKE CARE OF INTREST', 'ON YOUR BAGS, JEWELS & BELONGS,', 'WHEN YOU ARE IN A SURGING CROWD.',
+    'TRICHY CITY POLICE REQUEST YOU', '100', '200'], missing: true);
+  shot('read', TextScreen(answer: shopSign, again: again));
+  shot('read_notice', TextScreen(answer: notice, again: again), dark: true);
   shot('bus_no_number', BusScreen(answer: BusAnswer(null, [vellore, chennai]), again: again), dark: true);
   shot('not_sure', MessageScreen(title: Words.notSure, help: const Line(Words.notSureHelp), again: again));
   shot('tablets', const TabletsScreen());

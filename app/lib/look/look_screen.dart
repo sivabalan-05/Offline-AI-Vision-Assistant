@@ -13,6 +13,7 @@ import '../screens/answer_screen.dart';
 import '../screens/bus_screen.dart';
 import '../screens/medicine_screen.dart';
 import '../screens/message_screen.dart';
+import '../screens/text_screen.dart';
 import '../speech.dart';
 import '../words.dart';
 import 'aim_view.dart';
@@ -87,6 +88,7 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
       final (ready, missing) = switch (widget.mode) {
         Mode.bus => (await _app.bus.prepare(), Words.noBusModel),
         Mode.medicine => (await _app.medicine.prepare(), Words.noMedicineModel),
+        Mode.text => (await _app.signs.prepare(), Words.noTextModel),
         _ => (await _app.money.prepare(), Words.noModel),
       };
       if (!ready) {
@@ -95,7 +97,7 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
       }
       final cameras = await availableCameras();
       final back = cameras.firstWhere((c) => c.lensDirection == CameraLensDirection.back, orElse: () => cameras.first);
-      final small = widget.mode == Mode.medicine; // the print on a strip is tiny, so the photo needs more points
+      final small = widget.mode == Mode.medicine || widget.mode == Mode.text; // small print needs a photo with more points
       final camera = CameraController(back, small ? ResolutionPreset.veryHigh : ResolutionPreset.high,
           enableAudio: false,
           imageFormatGroup:
@@ -226,6 +228,9 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
       case Mode.medicine:
         final answer = await _app.medicine.read(photo);
         return answer == null ? null : MedicineScreen(answer: answer, today: _app.now, photo: picture, again: _again);
+      case Mode.text:
+        final answer = await _app.signs.read(photo);
+        return answer == null ? null : TextScreen(answer: answer, photo: picture, again: _again);
       default:
         final value = await _app.money.read(photo);
         return value == null ? null : AnswerScreen(value: value, photo: picture, again: _again);
@@ -236,6 +241,7 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
     final help = switch (widget.mode) {
       Mode.bus => Words.busNotSureHelp,
       Mode.medicine => Words.medicineNotSureHelp,
+      Mode.text => Words.textNotSureHelp,
       _ => Words.notSureHelp,
     };
     return MessageScreen(title: Words.notSure, help: Line(help), photo: photo, again: _again);

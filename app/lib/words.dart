@@ -21,7 +21,7 @@ abstract final class Words {
         Mode.scene => 'Tells you what is in front of you',
       };
   static const notReady = 'Not ready yet';
-  static const notReadyHelp = '{x} does not work yet. Money, Bus and Medicine work now.';
+  static const notReadyHelp = '{x} does not work yet. Money, Bus, Medicine and Read work now.';
   static const settings = 'Settings';
   static const home = 'Home';
 
@@ -71,6 +71,12 @@ abstract final class Words {
   static const months = [
     'January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December', //
   ];
+
+  // Read
+  static const findText = 'Show the sign or paper';
+  static const someNotClear = 'Some words are not clear';
+  static const textNotSureHelp = 'Go closer, hold still and try again.';
+  static const noTextModel = 'Text reader is missing';
 
   // Tablet times
   static const tabletTimes = 'Tablet times';

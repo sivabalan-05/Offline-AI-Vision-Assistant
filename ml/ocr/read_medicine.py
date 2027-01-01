@@ -35,6 +35,7 @@ class Line(NamedTuple):
     score: float
     turn: int     # how the text lies: 0 upright, 1 reads downwards, 2 upside down, 3 reads upwards
     place: tuple  # (down, along) in the direction of reading
+    corners: tuple = ()  # the four corners as (along, down): top left, top right, bottom right, bottom left
 
 
 def load(name, threads):
@@ -108,9 +109,9 @@ def in_order(lines):
     return lines
 
 
-def read_lines(finder, reader, picture):
+def read_lines(finder, reader, picture, looks=(0, 1)):
     lines, seen = [], Counter()  # seen: how many texts lie in each direction
-    for look in (0, 1):
+    for look in looks:
         turned = np.rot90(picture, look).copy()  # 1: a quarter to the left, so text that reads downwards becomes level
         for box in finder.find(turned):
             if np.linalg.norm(box[0] - box[3]) >= 1.5 * np.linalg.norm(box[0] - box[1]):
@@ -125,8 +126,8 @@ def read_lines(finder, reader, picture):
             text, score, half = best
             if text.strip() and score >= SURE_TEXT:
                 seen[look + half] += 1
-                x, y = box[half].tolist()
-                lines.append(Line(text, score, look + half, (y, x) if half == 0 else (-y, -x)))
+                corners = (np.roll(box, -half, axis=0) * (1 if half == 0 else -1)).tolist()  # upside down: count from the other end
+                lines.append(Line(text, score, look + half, tuple(corners[0][::-1]), tuple(map(tuple, corners))))
     return in_order(lines)
 
 

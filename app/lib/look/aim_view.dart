@@ -11,7 +11,7 @@ import '../speech.dart';
 import '../words.dart';
 import 'aimer.dart';
 
-/// The camera picture with one round lens in the middle: bring the note, the bus or the medicine into it. A dark drop on its edge points
+/// The camera picture with one round lens in the middle: bring the note, the bus, the medicine or the sign into it. A dark drop on its edge points
 /// where to go. When the aim is right, the lens fills with light.
 class AimView extends StatelessWidget {
   const AimView({
@@ -36,7 +36,7 @@ class AimView extends StatelessWidget {
   final VoidCallback? onLight;
 
   static String textFor(Aim aim, Mode mode) => switch (aim) {
-        Aim.searching => switch (mode) { Mode.bus => Words.findBus, Mode.medicine => Words.findStrip, _ => Words.findNote },
+        Aim.searching => switch (mode) { Mode.bus => Words.findBus, Mode.medicine => Words.findStrip, Mode.text => Words.findText, _ => Words.findNote },
         Aim.tooDark => Words.tooDark,
         Aim.left => Words.left,
         Aim.right => Words.right,

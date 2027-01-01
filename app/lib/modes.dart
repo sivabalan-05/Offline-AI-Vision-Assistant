@@ -3,7 +3,7 @@ enum Mode {
   currency(ready: true),
   bus(ready: true),
   medicine(ready: true),
-  text(ready: false),
+  text(ready: true),
   scene(ready: false);
 
   const Mode({required this.ready});
