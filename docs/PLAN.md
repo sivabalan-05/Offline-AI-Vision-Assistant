@@ -127,7 +127,7 @@ Result: all base models 18–24 % on 50 photos (23–33 % on the first 30); none
 - ✅ Fixed (2027-01-01): the Android build failed at random, because Flutter sometimes writes the package name with two extra marks.
 - ✅ Around me in the app (2027-01-01, `app/lib/read/scene/`): the 256M model in 8-bit with llama.cpp (package llamadart). It only names things from a
   fixed list. Smaller picture size: 6 times faster, as many things named. On 42 new web photos 103 things were named, about 2 of them wrong (checked by
-  eye). Main thing found on 3 of 7 test photos. 99 app tests pass.
+  eye). Main thing found on 3 of 7 test photos. 100 app tests pass.
   ⬜ It misses things, also people and cars. ⬜ The speed on the M31 is not known. ⬜ Words in Tamil, Malayalam and Hindi not checked by speakers.
 - ⬜ Still missing: volume button, voice commands.
 - One Flutter codebase for Android (Samsung M31), iPhone (17 Pro, 12) and Windows.

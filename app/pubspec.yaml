@@ -45,6 +45,7 @@ flutter:
     - assets/models/
     - assets/bus/
     - assets/medicine/
+    - assets/scene/
     - assets/speech/
     - assets/speech/ta/
     - assets/speech/ml/
