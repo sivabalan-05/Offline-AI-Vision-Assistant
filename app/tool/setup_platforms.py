@@ -57,6 +57,10 @@ def android():
     change(manifest, 'android:label="vision_assist"', f'android:label="{NAME}"')
 
     gradle = "android/app/build.gradle.kts"
+    # "in" is a special word in Kotlin, so Flutter writes `in` in the Kotlin file. It forgets to take the two marks away again:
+    # if it writes this file later, they end up here too, and the build stops. The order is different on each computer.
+    file = APP / gradle
+    file.write_text(file.read_text(encoding="utf-8").replace("`in`.", "in."), encoding="utf-8")
     change(gradle, "compileSdk = flutter.compileSdkVersion", "compileSdk = 37")
     change(gradle, "    compileOptions {\n", "    compileOptions {\n        isCoreLibraryDesugaringEnabled = true\n")
     change(gradle, 'flutter {\n    source = "../.."\n}\n',
