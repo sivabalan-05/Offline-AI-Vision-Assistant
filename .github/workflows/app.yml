@@ -32,6 +32,12 @@ jobs:
         run: flutter test --update-goldens tool/screenshots_test.dart
       - uses: actions/upload-artifact@v4
         with: { name: screens, path: app/tool/shots }
+      # The scene model (279 MB) is too large for git, so it is kept under "Releases". Without it the app still works, and
+      # "Around me" says that its reader is missing.
+      - name: Get the scene model
+        shell: bash
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh release download scene-model-1 --pattern "*.gguf" --dir assets/scene || echo "::warning::Built without the scene model"
       - run: python3 tool/setup_platforms.py
       - run: flutter build apk --release --target-platform android-arm64
       - uses: actions/upload-artifact@v4
@@ -45,6 +51,12 @@ jobs:
       - uses: subosito/flutter-action@v2
         with: { flutter-version: "3.50.4", channel: stable, cache: true }
       - run: flutter pub get
+      # The scene model (279 MB) is too large for git, so it is kept under "Releases". Without it the app still works, and
+      # "Around me" says that its reader is missing.
+      - name: Get the scene model
+        shell: bash
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh release download scene-model-1 --pattern "*.gguf" --dir assets/scene || echo "::warning::Built without the scene model"
       - run: python tool/setup_platforms.py
       - run: flutter build windows --release
       # The whole folder is the app: vision_assist.exe does not run without the files next to it.

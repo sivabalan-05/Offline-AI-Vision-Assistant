@@ -1,7 +1,6 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vision_assist/modes.dart';
 import 'package:vision_assist/read/note_model.dart';
 import 'package:vision_assist/speech.dart';
 import 'package:vision_assist/words.dart';
@@ -74,8 +73,8 @@ void main() {
     expect(sentences.pieces(ask), ['Dolo 650', Words.removeQuestion]); // the name comes first
     for (final lang in others) {
       expect(sentences.text(ask, lang), allOf(startsWith('Dolo 650 '), isNot(contains('{x}'))));
-      final bus = sentences.text([Line(Words.notReadyHelp, Words.mode(Mode.bus))], lang);
-      expect(bus, startsWith(sentences.text([Line(Words.mode(Mode.bus))], lang)));
+      final month = sentences.text(const [Line(Words.expires, 'June 2027')], lang);
+      expect(month, startsWith(sentences.text(const [Line('June')], lang)));
     }
   });
 

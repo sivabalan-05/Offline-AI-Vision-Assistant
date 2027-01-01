@@ -16,6 +16,7 @@ dependencies:
   flutter_tts: ^4.2.5                   # the device's own voice
   audioplayers: ^6.8.1                  # our own voice clips, and the tones on a computer
   flutter_onnxruntime: ^1.10.0          # runs the rupee-note model
+  llamadart: 0.39.0                     # runs the scene model with llama.cpp. Exact version: it brings its own llama.cpp
   image: ^4.14.0                        # opens and resizes the captured photo
   sqflite_common_ffi: ^2.4.8            # tablet times and settings, on all three systems
   path: ^1.9.1
@@ -27,6 +28,16 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
+
+# Only llama.cpp on the processor: no graphics driver that may fail on an old phone, and a smaller app.
+hooks:
+  user_defines:
+    llamadart:
+      llamadart_native_runtimes: [llama_cpp]
+      llamadart_native_backends:
+        platforms:
+          android-arm64: [cpu]
+          windows-x64: [cpu]
 
 flutter:
   uses-material-design: true

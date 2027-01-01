@@ -13,6 +13,9 @@ class Aimer {
   /// The detector needs longer for each frame, and a board can be read anywhere in the photo, not only in the middle.
   Aimer.forBoards() : offCentre = .7, stillness = .3, goodFramesNeeded = 2;
 
+  /// For the whole view there is no middle to find, so no directions are given. Only the light and a still hand count.
+  Aimer.forScene() : offCentre = 2, stillness = .3, goodFramesNeeded = 5;
+
   static const darkest = 0.12;
   static const leastDetail = 0.012;
   static const framesToChange = 2;

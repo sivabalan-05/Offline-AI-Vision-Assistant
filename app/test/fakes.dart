@@ -12,6 +12,7 @@ import 'package:vision_assist/read/bus/place_match.dart';
 import 'package:vision_assist/read/medicine/medicine_reader.dart';
 import 'package:vision_assist/read/money_reader.dart';
 import 'package:vision_assist/read/picture.dart';
+import 'package:vision_assist/read/scene/scene_reader.dart';
 import 'package:vision_assist/read/text/arrange.dart';
 import 'package:vision_assist/read/text/sign_reader.dart';
 import 'package:vision_assist/speech.dart';
@@ -120,12 +121,24 @@ class FakeSigns implements SignReader {
   Future<SignText?> read(File photo) async => null;
 }
 
+class FakeScene implements SceneReader {
+  FakeScene({this.inside = true});
+  final bool inside;
+  @override
+  bool get ready => false;
+  @override
+  Future<bool> prepare() async => inside;
+  @override
+  Future<List<String>> read(File photo) async => [];
+}
+
 Future<AppModel> fakeApp({
   Lang? lang = Lang.english,
   VoiceKind kind = VoiceKind.device,
   bool dark = false,
   bool tablets = false,
   Reminders? reminders,
+  SceneReader? scene,
 }) async {
   final app = AppModel(
     sentences: sentences,
@@ -137,6 +150,7 @@ Future<AppModel> fakeApp({
     bus: FakeBus(),
     medicine: FakeMedicine(),
     signs: FakeSigns(),
+    scene: scene ?? FakeScene(),
     now: () => DateTime(2026, 12, 25, 10),
   );
   if (lang != null) await app.chooseLang(lang);

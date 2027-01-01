@@ -20,8 +20,6 @@ abstract final class Words {
         Mode.text => 'Reads signs and papers',
         Mode.scene => 'Tells you what is in front of you',
       };
-  static const notReady = 'Not ready yet';
-  static const notReadyHelp = '{x} does not work yet. Money, Bus, Medicine and Read work now.';
   static const settings = 'Settings';
   static const home = 'Home';
 
@@ -77,6 +75,14 @@ abstract final class Words {
   static const someNotClear = 'Some words are not clear';
   static const textNotSureHelp = 'Go closer, hold still and try again.';
   static const noTextModel = 'Text reader is missing';
+
+  // Around me. The things themselves are in read/scene/things.dart.
+  static const pointAhead = 'Point the camera ahead';
+  static const thereMayBe = 'There may be';
+  static const onlyGuess = 'This is a guess and can miss things. Check the way yourself.';
+  static const sceneNotSureHelp = 'Hold it still, in good light, and try again.';
+  static const gettingReady = 'Getting ready. This takes longer the first time.';
+  static const noSceneModel = 'Scene reader is missing';
 
   // Tablet times
   static const tabletTimes = 'Tablet times';

@@ -61,7 +61,9 @@ def android():
     # if it writes this file later, they end up here too, and the build stops. The order is different on each computer.
     file = APP / gradle
     file.write_text(file.read_text(encoding="utf-8").replace("`in`.", "in."), encoding="utf-8")
-    change(gradle, "compileSdk = flutter.compileSdkVersion", "compileSdk = 37")
+    change(gradle, "compileSdk = flutter.compileSdkVersion", "compileSdk = 37\n"
+           # The scene model is packed as it is: squeezing saves little, and unpacking 279 MB in memory could stop a small phone.
+           '    androidResources { noCompress += "gguf" }')
     change(gradle, "    compileOptions {\n", "    compileOptions {\n        isCoreLibraryDesugaringEnabled = true\n")
     change(gradle, 'flutter {\n    source = "../.."\n}\n',
            'flutter {\n    source = "../.."\n}\n\ndependencies {\n'
@@ -76,11 +78,11 @@ def iphone():
     start = "    return super.application(application, didFinishLaunchingWithOptions: launchOptions)\n"
     change("ios/Runner/AppDelegate.swift", start,
            "    UNUserNotificationCenter.current().delegate = self as? UNUserNotificationCenterDelegate\n" + start)
-    # The rupee-note runtime needs iOS 16.
+    # llama.cpp needs iOS 16.4.
     project = APP / "ios/Runner.xcodeproj/project.pbxproj"
     lines = project.read_text(encoding="utf-8").splitlines(keepends=True)
     project.write_text("".join(
-        line.split("=")[0] + "= 16.0;\n" if "IPHONEOS_DEPLOYMENT_TARGET" in line else line for line in lines), encoding="utf-8")
+        line.split("=")[0] + "= 16.4;\n" if "IPHONEOS_DEPLOYMENT_TARGET" in line else line for line in lines), encoding="utf-8")
 
 
 def windows():

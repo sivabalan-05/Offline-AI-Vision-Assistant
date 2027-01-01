@@ -100,7 +100,7 @@ Result: all base models 18–24 % on 50 photos (23–33 % on the first 30); none
 
 ## Phase 4 — Flutter app, core (Weeks 10–13) 🔄
 - 🔄 First version written (2026-12-25), see `app/README.md`: home, voice choice, settings, camera guidance by voice and vibration,
-  rupee-note answer, tablet times with daily reminders. Around me says "Not ready yet". Photo preparation
+  rupee-note answer, tablet times with daily reminders. Photo preparation
   gives the same answer as Python on 12 of 12 test notes.
 - ✅ English only on the screen; the voice speaks Tamil, English, Malayalam or Hindi. ✅ Code for Windows next to Android and iPhone.
 - ✅ Code check clean, 43 app tests pass on the Mac (pretend phone and pretend Windows computer). ✅ Android and Windows apps built on GitHub (2026-12-27), with the rupee-note model inside. ⬜ Not yet tried on a real device.
@@ -125,6 +125,10 @@ Result: all base models 18–24 % on 50 photos (23–33 % on the first 30); none
   ⬜ About half of the Tamil rows have a letter wrong: a list of common sign words could correct them. ⬜ Hindi is not read. ⬜ Not tried on a phone.
 - ✅ Fixed (2027-01-01): photos are opened with Flutter's own decoder and lines are cut out more smoothly. Before, the app read worse than our Python tests.
 - ✅ Fixed (2027-01-01): the Android build failed at random, because Flutter sometimes writes the package name with two extra marks.
+- ✅ Around me in the app (2027-01-01, `app/lib/read/scene/`): the 256M model in 8-bit with llama.cpp (package llamadart). It only names things from a
+  fixed list. Smaller picture size: 6 times faster, as many things named. On 42 new web photos 103 things were named, about 2 of them wrong (checked by
+  eye). Main thing found on 3 of 7 test photos. 99 app tests pass.
+  ⬜ It misses things, also people and cars. ⬜ The speed on the M31 is not known. ⬜ Words in Tamil, Malayalam and Hindi not checked by speakers.
 - ⬜ Still missing: volume button, voice commands.
 - One Flutter codebase for Android (Samsung M31), iPhone (17 Pro, 12) and Windows.
 - Live camera, tiny detector + quality check, beep/vibration guidance, auto-capture.

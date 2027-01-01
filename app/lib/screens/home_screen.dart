@@ -11,7 +11,6 @@ import '../look/look_screen.dart';
 import '../modes.dart';
 import '../speech.dart';
 import '../words.dart';
-import 'message_screen.dart';
 import 'page_frame.dart';
 import 'settings_screen.dart';
 import 'tablets_screen.dart';
@@ -74,9 +73,7 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver, Ro
 
   void _push(Widget screen) => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => screen));
 
-  void _open(Mode mode) => _push(mode.ready
-      ? LookScreen(mode: mode)
-      : MessageScreen(title: Words.notReady, help: Line(Words.notReadyHelp, Words.mode(mode)), sign: signOf(mode)));
+  void _open(Mode mode) => _push(LookScreen(mode: mode));
 
   /// Without a screen reader, sliding a finger over the glass says each word. Lifting it opens nothing.
   void _slide(Offset finger) {
@@ -169,10 +166,10 @@ class _Tile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => GlassButton(
-        kind: mode.ready ? GlassKind.lit : GlassKind.dim,
+        kind: GlassKind.lit,
         radius: 36,
         lines: [Line(Words.mode(mode))],
-        hint: Line(mode.ready ? Words.hint(mode) : Words.notReady),
+        hint: Line(Words.hint(mode)),
         onTap: onTap,
         child: Padding(
           padding: const EdgeInsets.fromLTRB(18, 14, 14, 12),
@@ -185,10 +182,7 @@ class _Tile extends StatelessWidget {
                 flex: 3,
                 child: Shrink(
                   alignment: Alignment.bottomLeft,
-                  child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    Text(Words.mode(mode), style: letters(26, weight: FontWeight.w700)),
-                    if (!mode.ready) Text(Words.notReady, style: letters(17, weight: FontWeight.w500, height: 1.3)),
-                  ]),
+                  child: Text(Words.mode(mode), style: letters(26, weight: FontWeight.w700)),
                 ),
               ),
             ],

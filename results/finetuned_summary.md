@@ -185,3 +185,22 @@ The seconds in the CSV files are not a speed test: two models ran at once on a b
 
 Repeat: `python ml/baseline/run_baseline.py --backend llamacpp --model <text>.gguf --mmproj <picture>.gguf` (`LLAMA_SERVER` = path of llama-server).
 Tables: `results/gguf_256m_*.csv`.
+
+## Around me, as in the app (2027-01-01)
+
+**Picture size.** SmolVLM2 enlarges each photo to 2048 points and looks at up to 17 pieces. A smaller size is much faster. 8-bit model, 4 threads on the
+processor of the Mac; things counted on 42 web photos of streets and rooms (`data/scene_photos.csv`):
+
+| Size | Seconds per photo | Things named | of them people, animals, vehicles, stairs, fire |
+|---|---|---|---|
+| 2048 | 12.5 | 96 | 33 |
+| 1024 | 4.7 | 98 | 32 |
+| **512 (chosen)** | **2.0** (1.3 in the app) | 96 | 33 |
+
+**What the app says** (`scene_app.csv`, made by `app/tool/scene_check_test.dart`; the count differs a little because the app makes the photo smaller itself):
+- 42 web photos: 103 things named, about 2 of them wrong. Checked by eye by the developer's AI assistant, not by a second person.
+- It misses things: on one street it did not name the people and cars, next to a tea stall not the bus.
+- 7 test photos: main thing named on 3 (4 with the large size and the whole sentence). Silent on 1.
+
+**Why only names of things are said:** the free sentences had a car on the wrong side, made-up brand names and made-up words on signs. On 10 blurry VizWiz
+photos the model never said "not sure". So the app says only things from a fixed list, never a direction, and always that it is a guess.

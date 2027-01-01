@@ -44,7 +44,7 @@ void main() {
   });
 
   onWindows('Tab says where you are, Enter opens it, Escape goes back', (tester) async {
-    final app = await fakeApp();
+    final app = await fakeApp(scene: FakeScene(inside: false));
     await open(tester, app);
     for (var i = 0; i < 5; i++) {
       await tester.sendKeyEvent(LogicalKeyboardKey.tab);

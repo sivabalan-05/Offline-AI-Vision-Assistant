@@ -40,11 +40,11 @@ void main() {
   });
 
   testWidgets('a mode without a model says so and never gives an answer', (tester) async {
-    final app = await fakeApp();
+    final app = await fakeApp(scene: FakeScene(inside: false));
     await show(tester, app);
     await tester.tap(find.bySemanticsLabel('Around me'));
     await tester.pumpAndSettle();
-    expect(app.said.last, 'Not ready yet Around me does not work yet. Money, Bus, Medicine and Read work now.');
+    expect(app.said, containsAllInOrder([Words.gettingReady, '${Words.noSceneModel} ${Words.noModelHelp}']));
     expect(app.felt.soft, 4);
     await tester.tap(find.text('Home'));
     await tester.pumpAndSettle();

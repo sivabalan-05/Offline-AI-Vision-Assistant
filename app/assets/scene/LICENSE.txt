@@ -1,0 +1,8 @@
+The two model files in this folder (words-1.gguf and picture-1.gguf) are not in git. They are made by ml/train/export_scene.py.
+
+They are a changed version of SmolVLM2-256M-Video-Instruct by Hugging Face
+(https://huggingface.co/HuggingFaceTB/SmolVLM2-256M-Video-Instruct), licensed under the Apache License, Version 2.0
+(https://www.apache.org/licenses/LICENSE-2.0). Changes: fine-tuned on photos from India and from VizWiz (CC BY 4.0), converted to GGUF,
+8-bit, and set to look at a photo in 512 x 512 points.
+
+They are run by llama.cpp (MIT, https://github.com/ggml-org/llama.cpp) through llamadart (MIT, https://github.com/leehack/llamadart).

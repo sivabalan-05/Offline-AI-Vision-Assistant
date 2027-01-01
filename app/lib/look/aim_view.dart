@@ -36,7 +36,7 @@ class AimView extends StatelessWidget {
   final VoidCallback? onLight;
 
   static String textFor(Aim aim, Mode mode) => switch (aim) {
-        Aim.searching => switch (mode) { Mode.bus => Words.findBus, Mode.medicine => Words.findStrip, Mode.text => Words.findText, _ => Words.findNote },
+        Aim.searching => switch (mode) { Mode.bus => Words.findBus, Mode.medicine => Words.findStrip, Mode.text => Words.findText, Mode.scene => Words.pointAhead, _ => Words.findNote },
         Aim.tooDark => Words.tooDark,
         Aim.left => Words.left,
         Aim.right => Words.right,

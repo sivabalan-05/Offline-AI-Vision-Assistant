@@ -13,6 +13,7 @@ import 'device/store.dart';
 import 'device/voice.dart';
 import 'read/bus/bus_reader.dart';
 import 'read/medicine/medicine_reader.dart';
+import 'read/scene/scene_reader.dart';
 import 'read/text/sign_reader.dart';
 import 'read/models.dart';
 import 'read/money_reader.dart';
@@ -27,7 +28,7 @@ Future<void> main() async {
   final sentences = await Sentences.load();
   final reminders = DeviceReminders();
   await reminders.start();
-  final models = OnnxModels(); // Bus and Medicine share the text readers
+  final models = OnnxModels(); // Bus, Medicine and Read share the text readers
   final model = AppModel(
     sentences: sentences,
     store: await SqliteStore.open(),
@@ -38,6 +39,7 @@ Future<void> main() async {
     bus: OnDeviceBusReader(models),
     medicine: OnDeviceMedicineReader(models),
     signs: OnDeviceSignReader(models),
+    scene: OnDeviceSceneReader(),
   );
   await model.load();
   await Sea.load();

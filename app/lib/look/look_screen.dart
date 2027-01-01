@@ -13,6 +13,7 @@ import '../screens/answer_screen.dart';
 import '../screens/bus_screen.dart';
 import '../screens/medicine_screen.dart';
 import '../screens/message_screen.dart';
+import '../screens/scene_screen.dart';
 import '../screens/text_screen.dart';
 import '../speech.dart';
 import '../words.dart';
@@ -49,7 +50,7 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
   Aim? _spoken;
 
   bool get _bus => widget.mode == Mode.bus;
-  Aimer _newAimer() => _bus ? Aimer.forBoards() : Aimer();
+  Aimer _newAimer() => switch (widget.mode) { Mode.bus => Aimer.forBoards(), Mode.scene => Aimer.forScene(), _ => Aimer() };
 
   @override
   void initState() {
@@ -84,12 +85,14 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
   Future<void> _open() async {
     if (_starting) return;
     _starting = true;
+    if (widget.mode == Mode.scene && !_app.scene.ready) unawaited(_app.say(Words.gettingReady));
     try {
       final (ready, missing) = switch (widget.mode) {
         Mode.bus => (await _app.bus.prepare(), Words.noBusModel),
         Mode.medicine => (await _app.medicine.prepare(), Words.noMedicineModel),
         Mode.text => (await _app.signs.prepare(), Words.noTextModel),
-        _ => (await _app.money.prepare(), Words.noModel),
+        Mode.scene => (await _app.scene.prepare(), Words.noSceneModel),
+        Mode.currency => (await _app.money.prepare(), Words.noModel),
       };
       if (!ready) {
         _replace(MessageScreen(title: missing, help: const Line(Words.noModelHelp)));
@@ -231,7 +234,10 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
       case Mode.text:
         final answer = await _app.signs.read(photo);
         return answer == null ? null : TextScreen(answer: answer, photo: picture, again: _again);
-      default:
+      case Mode.scene:
+        final found = await _app.scene.read(photo);
+        return found.isEmpty ? null : SceneScreen(found: found, photo: picture, again: _again);
+      case Mode.currency:
         final value = await _app.money.read(photo);
         return value == null ? null : AnswerScreen(value: value, photo: picture, again: _again);
     }
@@ -242,7 +248,8 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
       Mode.bus => Words.busNotSureHelp,
       Mode.medicine => Words.medicineNotSureHelp,
       Mode.text => Words.textNotSureHelp,
-      _ => Words.notSureHelp,
+      Mode.scene => Words.sceneNotSureHelp,
+      Mode.currency => Words.notSureHelp,
     };
     return MessageScreen(title: Words.notSure, help: Line(help), photo: photo, again: _again);
   }

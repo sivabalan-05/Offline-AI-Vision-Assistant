@@ -21,6 +21,7 @@ import 'package:vision_assist/screens/bus_screen.dart';
 import 'package:vision_assist/screens/medicine_screen.dart';
 import 'package:vision_assist/screens/home_screen.dart';
 import 'package:vision_assist/screens/message_screen.dart';
+import 'package:vision_assist/screens/scene_screen.dart';
 import 'package:vision_assist/screens/settings_screen.dart';
 import 'package:vision_assist/screens/tablets_screen.dart';
 import 'package:vision_assist/screens/voice_screen.dart';
@@ -92,6 +93,8 @@ void main() {
     'TRICHY CITY POLICE REQUEST YOU', '100', '200'], missing: true);
   shot('read', TextScreen(answer: shopSign, again: again));
   shot('read_notice', TextScreen(answer: notice, again: again), dark: true);
+  shot('around', SceneScreen(found: const ['People', 'Bicycle', 'Road', 'Cow'], again: again));
+  shot('around_dark', SceneScreen(found: const ['Two-wheeler', 'Footpath', 'Gas cylinder', 'Tree', 'Building', 'Signboard'], again: again), dark: true);
   shot('bus_no_number', BusScreen(answer: BusAnswer(null, [vellore, chennai]), again: again), dark: true);
   shot('not_sure', MessageScreen(title: Words.notSure, help: const Line(Words.notSureHelp), again: again));
   shot('tablets', const TabletsScreen());

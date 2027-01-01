@@ -10,6 +10,7 @@ import 'device/voice.dart';
 import 'read/bus/bus_reader.dart';
 import 'read/medicine/medicine_reader.dart';
 import 'read/money_reader.dart';
+import 'read/scene/scene_reader.dart';
 import 'read/text/sign_reader.dart';
 import 'speech.dart';
 import 'tablets/dose.dart';
@@ -27,6 +28,7 @@ class AppModel extends ChangeNotifier {
     required this.bus,
     required this.medicine,
     required this.signs,
+    required this.scene,
     DateTime Function()? now,
   }) : _now = now ?? DateTime.now;
 
@@ -39,6 +41,7 @@ class AppModel extends ChangeNotifier {
   final BusReader bus;
   final MedicineReader medicine;
   final SignReader signs;
+  final SceneReader scene;
   final DateTime Function() _now;
 
   static const slowest = 0.2, fastest = 0.9;
