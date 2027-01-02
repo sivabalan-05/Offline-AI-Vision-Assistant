@@ -20,6 +20,7 @@ import 'read/money_reader.dart';
 import 'screens/home_screen.dart';
 import 'screens/voice_screen.dart';
 import 'speech.dart';
+import 'walk/way_finder.dart';
 import 'words.dart';
 
 Future<void> main() async {
@@ -40,6 +41,7 @@ Future<void> main() async {
     medicine: OnDeviceMedicineReader(models),
     signs: OnDeviceSignReader(models),
     scene: OnDeviceSceneReader(),
+    way: OnDeviceWayFinder(models),
   );
   await model.load();
   await Sea.load();

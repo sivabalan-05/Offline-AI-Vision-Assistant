@@ -38,6 +38,11 @@ jobs:
         shell: bash
         env: { GH_TOKEN: "${{ github.token }}" }
         run: gh release download scene-model-1 --pattern "*.gguf" --dir assets/scene || echo "::warning::Built without the scene model"
+      # The two models of Walk (44 MB). Without them Walk says that its helper is missing.
+      - name: Get the models of Walk
+        shell: bash
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh release download walk-models-1 --pattern "*.onnx" --dir assets/models || echo "::warning::Built without the models of Walk"
       - run: python3 tool/setup_platforms.py
       - run: flutter build apk --release --target-platform android-arm64
       - uses: actions/upload-artifact@v4
@@ -57,6 +62,11 @@ jobs:
         shell: bash
         env: { GH_TOKEN: "${{ github.token }}" }
         run: gh release download scene-model-1 --pattern "*.gguf" --dir assets/scene || echo "::warning::Built without the scene model"
+      # The two models of Walk (44 MB). Without them Walk says that its helper is missing.
+      - name: Get the models of Walk
+        shell: bash
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh release download walk-models-1 --pattern "*.onnx" --dir assets/models || echo "::warning::Built without the models of Walk"
       - run: python tool/setup_platforms.py
       - run: flutter build windows --release
       # The whole folder is the app: vision_assist.exe does not run without the files next to it.

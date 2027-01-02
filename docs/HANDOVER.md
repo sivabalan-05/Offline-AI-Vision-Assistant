@@ -1,4 +1,4 @@
-# Handover — Vision Assist (2027-01-01)
+# Handover — Vision Assist (2027-01-02)
 
 For the next session or model taking over. First read `CLAUDE.md` (project context and rules), then `docs/PLAN.md`
 (task status) and `docs/DESIGN_NOTES.md` (why the design is the way it is).
@@ -48,11 +48,13 @@ The first look of the app ("Paving") is kept in commit `6d20ae2`.
    ✅ Medicine works in the app's code (2027-01-01): name and expiry date from OCR (`ml/ocr/read_medicine.py`, `app/lib/read/medicine/`). **Next:** try it
    on the M31.
    ✅ Read works in the app's code too (2027-01-01): Tamil and English signs (`ml/ocr/read_text.py`, `app/lib/read/text/`). 
-   ✅ Around me works in the app's code too (2027-01-01, `app/lib/read/scene/`). **Next:** try all modes on the M31, then the hazard alert.
+   ✅ Around me works in the app's code too (2027-01-01, `app/lib/read/scene/`). **Next:** try all modes on the M31.
+   ✅ The obstacle alert (Walk) is in the app's code (2027-01-02, `app/lib/walk/`, `ml/walk/`, `results/walk_summary.md`). Its two models are not in git:
+   `python ml/walk/export_walk.py` makes them, and the builds look for them in the release `walk-models-1`.
    ✅ The 256M model is converted for phones (8-bit GGUF, see PLAN). It runs in the app with llama.cpp.
 
 8. 🔄 Phase 4 started: first version of the app in `app/` (read `app/README.md`). The screen is English only, the voice speaks four
-   languages, and there is code for Android, iPhone and Windows. 100 tests pass and the Android and Windows apps build on GitHub (2027-01-01), but it was never run on a real device.
+   languages, and there is code for Android, iPhone and Windows. 124 tests pass and the Android and Windows apps build on GitHub (2027-01-01), but it was never run on a real device.
    The glass look is built in (2026-12-27, `app/lib/design/`, `app/shaders/`). **Next:** try it on the Samsung M31 (the branch is pushed since 2026-12-27; every push that changes `app/` starts the builds).
 
 ## Waiting on Sivabalan
@@ -64,7 +66,8 @@ The first look of the app ("Paving") is kept in commit `6d20ae2`.
 - After changing `ml/baseline/`, run `python ml/tests/test_pipeline.py`. It must print ALL CHECKS PASSED.
   After changing the medicine matcher or its lists: `python ml/tests/test_medicine_match.py`, then `python ml/ocr/export_medicine.py`.
   After changing the date rule or the reading of strips: `python ml/tests/test_medicine_reading.py`.
-  After changing how signs are read: `python ml/tests/test_text_reading.py`. The checks with the real models: see `app/tool/serve_models.py`.
+  After changing how signs are read: `python ml/tests/test_text_reading.py`.
+  After changing how Walk finds obstacles: `python ml/tests/test_walk.py`. The checks with the real models: see `app/tool/serve_models.py`.
 - Never train on `data/test_set/`.
 - Models, raw photos and GGUF files stay out of git (one exception: the four small models of the app).
 - Keep code simple and explainable for the viva.

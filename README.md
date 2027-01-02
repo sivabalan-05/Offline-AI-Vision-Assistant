@@ -67,6 +67,9 @@ Parts made by others keep their own licence:
 
 | Part | From | Licence |
 |---|---|---|
+| Distance model of Walk, `walk_depth.onnx` | Depth Anything V2 Small, metric, indoor | Apache 2.0 |
+| Object model of Walk, `walk_things.onnx` | Ultralytics YOLO26n | AGPL-3.0 |
+| Pictures of walks, only for testing | SANPO (Google) | CC BY 4.0 |
 | Text readers `ocr_find.onnx`, `ocr_read_ta.onnx` | PaddleOCR PP-OCRv5 | Apache 2.0 |
 | Photos for the bus board detector | Wikimedia Commons, Flickr, Open Images; authors in `data/bus_boards.csv` | mostly CC BY and CC BY-SA, see the list |
 | Photos for the rupee-note model | two sets on Mendeley Data, see `app/README.md` | CC BY 4.0 |

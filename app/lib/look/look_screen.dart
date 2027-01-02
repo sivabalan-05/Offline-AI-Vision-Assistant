@@ -19,6 +19,7 @@ import '../speech.dart';
 import '../words.dart';
 import 'aim_view.dart';
 import 'aimer.dart';
+import 'camera.dart';
 import 'frame_meter.dart';
 import 'frame_picture.dart';
 
@@ -98,14 +99,8 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
         _replace(MessageScreen(title: missing, help: const Line(Words.noModelHelp)));
         return;
       }
-      final cameras = await availableCameras();
-      final back = cameras.firstWhere((c) => c.lensDirection == CameraLensDirection.back, orElse: () => cameras.first);
       final small = widget.mode == Mode.medicine || widget.mode == Mode.text; // small print needs a photo with more points
-      final camera = CameraController(back, small ? ResolutionPreset.veryHigh : ResolutionPreset.high,
-          enableAudio: false,
-          imageFormatGroup:
-              defaultTargetPlatform == TargetPlatform.android ? ImageFormatGroup.yuv420 : ImageFormatGroup.bgra8888);
-      await camera.initialize();
+      final camera = await openCamera(small ? ResolutionPreset.veryHigh : ResolutionPreset.high);
       if (!mounted) {
         await camera.dispose();
         return;
@@ -137,9 +132,8 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
   Future<void> _findBoard(CameraImage image, double light) async {
     _finding = true;
     final camera = _camera!;
-    final onSide = image.format.group == ImageFormatGroup.bgra8888 ? 0 : camera.description.sensorOrientation ~/ 90;
     try {
-      final board = await _app.bus.find(await compute(framePicture, FrameCopy.of(image, quarters: onSide)));
+      final board = await _app.bus.find(await compute(framePicture, copyOf(image, camera)));
       if (!mounted || _busy || camera != _camera) return; // stopped meanwhile
       _follow(FrameReading(light: light, detail: board == null ? 0 : 1, x: board?.x ?? 0, y: board?.y ?? 0));
     } catch (e) {
@@ -260,25 +254,12 @@ class _LookScreenState extends State<LookScreen> with WidgetsBindingObserver {
         Navigator.of(context).pushReplacement(MaterialPageRoute<void>(builder: (_) => LookScreen(mode: mode)));
   }
 
-  Widget _preview() {
-    final camera = _camera;
-    if (camera == null || !camera.value.isInitialized) return const ColoredBox(color: Colors.black);
-    final given = camera.value.previewSize!;
-    final size = onComputer ? given : given.flipped; // a phone gives the size lying on its side
-    return ClipRect(
-      child: FittedBox(
-        fit: BoxFit.cover,
-        child: SizedBox.fromSize(size: size, child: CameraPreview(camera)),
-      ),
-    );
-  }
-
   @override
   Widget build(BuildContext context) => Scaffold(
         body: AimView(
           mode: widget.mode,
           aim: _aim,
-          preview: _preview(),
+          preview: livePicture(_camera),
           lightOn: _light,
           onTakeNow: _takePhoto,
           onStop: () => Navigator.of(context).pop(),

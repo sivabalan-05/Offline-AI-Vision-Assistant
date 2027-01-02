@@ -17,6 +17,7 @@ import 'package:vision_assist/read/text/arrange.dart';
 import 'package:vision_assist/read/text/sign_reader.dart';
 import 'package:vision_assist/speech.dart';
 import 'package:vision_assist/tablets/dose.dart';
+import 'package:vision_assist/walk/way_finder.dart';
 
 /// The real table of spoken sentences.
 final sentences =
@@ -132,6 +133,15 @@ class FakeScene implements SceneReader {
   Future<List<String>> read(File photo) async => [];
 }
 
+class FakeWay implements WayFinder {
+  FakeWay({this.inside = true});
+  final bool inside;
+  @override
+  Future<bool> prepare() async => inside;
+  @override
+  Future<Sight> look(Picture picture, {required double near}) async => const Sight();
+}
+
 Future<AppModel> fakeApp({
   Lang? lang = Lang.english,
   VoiceKind kind = VoiceKind.device,
@@ -139,6 +149,7 @@ Future<AppModel> fakeApp({
   bool tablets = false,
   Reminders? reminders,
   SceneReader? scene,
+  WayFinder? way,
 }) async {
   final app = AppModel(
     sentences: sentences,
@@ -151,6 +162,7 @@ Future<AppModel> fakeApp({
     medicine: FakeMedicine(),
     signs: FakeSigns(),
     scene: scene ?? FakeScene(),
+    way: way ?? FakeWay(),
     now: () => DateTime(2026, 12, 25, 10),
   );
   if (lang != null) await app.chooseLang(lang);

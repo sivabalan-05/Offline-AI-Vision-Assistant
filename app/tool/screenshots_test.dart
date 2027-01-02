@@ -27,6 +27,8 @@ import 'package:vision_assist/screens/tablets_screen.dart';
 import 'package:vision_assist/screens/voice_screen.dart';
 import 'package:vision_assist/screens/text_screen.dart';
 import 'package:vision_assist/speech.dart';
+import 'package:vision_assist/walk/walk_screen.dart';
+import 'package:vision_assist/walk/way_finder.dart';
 import 'package:vision_assist/words.dart';
 
 import '../test/fakes.dart';
@@ -73,6 +75,13 @@ void main() {
   final chennai = Place('Chennai', '', .8, const []);
 
   shot('voice', const VoiceScreen());
+  Widget walk(Sight sight) => Scaffold(
+        body: WalkView(
+            sight: sight, picture: const ColoredBox(color: Color(0xFF55524C)), lightOn: false, onStop: () {}, onLight: () {}),
+      );
+  shot('walk', walk(const Sight()));
+  shot('walk_person', walk(const Sight(metres: 2.1, thing: 'Person')));
+  shot('walk_stop', walk(const Sight(metres: .9)));
   shot('home', const HomeScreen());
   shot('home_dark', const HomeScreen(), dark: true);
   shot('aim_left', aim(Aim.left));

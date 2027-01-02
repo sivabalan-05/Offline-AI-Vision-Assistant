@@ -19,6 +19,7 @@ dependencies:
   llamadart: 0.39.0                     # runs the scene model with llama.cpp. Exact version: it brings its own llama.cpp
   image: ^4.14.0                        # opens and resizes the captured photo
   sqflite_common_ffi: ^2.4.8            # tablet times and settings, on all three systems
+  wakelock_plus: ^1.8.2                 # keeps the screen on while Walk looks ahead
   path: ^1.9.1
   path_provider: ^2.1.5                 # the private folder of the app
   flutter_local_notifications: ^23.2.0  # tablet reminders

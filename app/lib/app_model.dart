@@ -14,6 +14,7 @@ import 'read/scene/scene_reader.dart';
 import 'read/text/sign_reader.dart';
 import 'speech.dart';
 import 'tablets/dose.dart';
+import 'walk/way_finder.dart';
 import 'words.dart';
 
 /// Everything the screens share: settings, tablet times and the parts of the device we use.
@@ -29,6 +30,7 @@ class AppModel extends ChangeNotifier {
     required this.medicine,
     required this.signs,
     required this.scene,
+    required this.way,
     DateTime Function()? now,
   }) : _now = now ?? DateTime.now;
 
@@ -42,6 +44,7 @@ class AppModel extends ChangeNotifier {
   final MedicineReader medicine;
   final SignReader signs;
   final SceneReader scene;
+  final WayFinder way;
   final DateTime Function() _now;
 
   static const slowest = 0.2, fastest = 0.9;

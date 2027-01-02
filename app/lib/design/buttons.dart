@@ -36,7 +36,7 @@ class _SignPainter extends CustomPainter {
       ..style = PaintingStyle.stroke
       ..strokeJoin = StrokeJoin.round
       ..strokeCap = StrokeCap.round;
-    if (sign == Sign.check) {
+    if (sign == Sign.check || sign == Sign.walk) {
       canvas.drawPath(sign.path, pen..strokeWidth = 6.5);
       return;
     }

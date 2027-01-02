@@ -84,6 +84,19 @@ abstract final class Words {
   static const gettingReady = 'Getting ready. This takes longer the first time.';
   static const noSceneModel = 'Scene reader is missing';
 
+  // Walk. The names of the things are in walk/way_finder.dart.
+  static const walk = 'Walk';
+  static const walkHint = 'Warns you about things in your way';
+  static const walkStart =
+      'Hold the phone upright at your chest and walk slowly. I can miss steps, holes and thin things. Always use your cane too.';
+  static const lookingAhead = 'Looking ahead';
+  static const something = 'Something in the way';
+  static const stopWalking = 'Stop walking';
+  static String metres(int count) => count <= 1 ? '1 metre' : '$count metres';
+  static const cannotSee = 'I cannot see the way';
+  static const holdUpright = 'Hold the phone upright at your chest.';
+  static const noWalkModel = 'Walk helper is missing';
+
   // Tablet times
   static const tabletTimes = 'Tablet times';
   static const noTablets = 'No times yet';

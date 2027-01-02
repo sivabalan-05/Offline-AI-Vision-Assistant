@@ -136,8 +136,12 @@ Result: all base models 18–24 % on 50 photos (23–33 % on the first 30); none
 - Triggers: voice, double-tap, volume button; TalkBack/VoiceOver support.
 - Device-tier check: the same 256M VLM everywhere, less work on weaker phones (e.g. frosted glass instead of the shader).
 
-## Phase 5 — New modules (Weeks 14–16) ⬜
-- **Obstacle & hazard alert:** detector + Depth Anything V2 (Small) → distance warnings, priority, no repeats.
+## Phase 5 — New modules (Weeks 14–16) 🔄
+- ✅ **Obstacle alert, called Walk, in the app's code** (2027-01-02, `app/lib/walk/`): Depth Anything V2 Small finds the nearest thing in the way, YOLO26n names
+  it, the app taps and says "Person, 2 metres" or "Stop walking". On pictures that it was not tuned on: 7 of 7 things nearer than 2.5 m and 10 of 14 at 2.5 to 3.5 m
+  found, 6 false warnings in 100 pictures (`results/walk_summary.md`). 124 app tests pass.
+  ⬜ It misses steps, holes, glass and thin things. ⬜ False warnings when the pictures are blurred. ⬜ Speed on the M31 not known. ⬜ Not tried while walking. ⬜ New
+  Tamil, Malayalam and Hindi sentences not checked by speakers. Idea: the tilt sensor of the phone for a surer ground.
 - **Medicine reminder & verification** (daily reminders and dose marks are written, scanning is not): voice scheduling, notifications, scan-and-match, expiry check, dose log.
 
 ## Phase 6 — Evaluation, report, demo (Weeks 17–20) ⬜
